@@ -1,0 +1,12 @@
+Here's a list of compatible and incompatible gems with mingw + the devkit:
+
+Not working: 
+
+* RubyInline. Known to not work, though this "fork":http://github.com/rogerdpack/rubyinline/tree/master does: gem install rogerdpack-RubyInline
+
+
+Known to work via local compiling
+
+* json
+* mysql 2.8.1
+* eventmachine
