@@ -57,7 +57,7 @@ Once you've installed the DevKit you'll discover there are but a few different t
 
 h3. Accessing the Full MSys/MinGW Environment
 
-%{color:red;font-weight:bold}TODO% Using the @devkitvars.bat@ helper script to update @PATH@ to give access to all the MSys/MinGW tools
+To access all of the MSYS/MinGW tools from a Command Prompt shell, run the @devkitvars.bat@ helper script (lives in @<DEVKIT_INSTALL_DIR>@) to update the shell's @PATH@ environment variable.
 
 h3. Building the DevKit
 
