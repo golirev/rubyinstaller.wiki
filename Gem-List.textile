@@ -1,10 +1,11 @@
-This page summarizes some of the RubyGems (using _*native C-based*_ extensions) various community members have found to be compatible or incompatible with One-Click Installer based Ruby environments using the MSys/MinGW based Development Kit (DevKit), both available at "rubyinstaller.org":http://rubyinstaller.org/downloads/.
+This page summarizes some of the RubyGems (using _*native C-based*_ extensions) various community members have found to be compatible with One-Click Installer (OCI) based Ruby environments using the MSys/MinGW based Development Kit (DevKit).  Both of these are available for download at "rubyinstaller.org":http://rubyinstaller.org/downloads/.
 
-If you have good experiences with other RubyGems on an OCI Ruby environment, please let us know by contributing to the following summaries.
+If you have good experiences with other RubyGems in an OCI Ruby environment, we love to hear about it!  Please let us know by adding an entry to the following summary tables.
 
 If you find that a specific RubyGem *doesn't work*, please drop us a line on the "mailing list":http://rubyforge.org/mailman/listinfo/rubyinstaller-devel before updating the summaries.  We may just be able to help you solve the issue, or help confirm that it's a real issue.
 
 Thanks!
+The OCI Team
 
 
 <!-- Add your results from using OCI 1.9.1 to new rows in the following table -->
