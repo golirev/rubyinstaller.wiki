@@ -15,6 +15,7 @@ h2{color:#990000}. General FAQs
 
 h2{color:#990000}. Development and Contributing FAQs
 
+* "How should I configure MSysGit before contributing or trying to use the project build recipes?":#git_config
 * "I've contacted the gem author but he/she can't build me a Windows binary gem. What now?":#diy_gem
 * "Why can't I just download a binary Ruby distribution from the main ruby-lang site?":#mri_binary
 * "Why should I use the RubyInstaller environment rather than downloading the free Microsoft tools and a binary Ruby distribution from the ruby-lang site?":#ms_mri
@@ -118,6 +119,14 @@ h4(#work_now). Q: Got it, but what if I want those gems to work right now?
 
 
 h3={background-color:#999;color:#fff}. Development and Contributing
+
+h4(#git_config). Q: How should I configure MSysGit before contributing or trying to use the project build recipes?
+
+*A:* Ensure your global configuration contains at least the following settings, ensure cygwin is *not* on your *PATH*, and no strange variables in your @.bashrc@ or @.bash_profile@ hidden in your *HOME* directory.
+
+bc. C:\>git config --global --list
+core.autocrlf=false
+push.default=current
 
 h4(#diy_gem). Q: I've tried to contact the gem author and he/she said doesn't have a Windows-based system on which to build a binary gem for me.
 
