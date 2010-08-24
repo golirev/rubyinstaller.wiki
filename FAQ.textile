@@ -101,7 +101,7 @@ We acknowledge that some gems will not work, and some others will not install. T
 
 We plan to offer the DevKit as a gem in the near future.  Please stay tuned for more info.
 
-For now, the Development Kit can be downloaded from "RubyInstaller Downloads":http://rubyinstaller.org/
+For now, the Development Kit can be downloaded from "RubyInstaller Downloads":http://rubyinstaller.org/downloads/
 
 h4(#bundled_scite). Q: Where is SciTE editor that was bundled before? I want it back!
 
