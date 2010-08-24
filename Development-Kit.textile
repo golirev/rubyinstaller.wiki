@@ -16,40 +16,40 @@ h3. Requirements
 
 * Window XP or greater (32 or 64-bit).
 * RubyGems v1.?.? or greater.  Update RubyGems via @gem update --system@ if needed.
-* [optional] For RubyInstaller's previous to @1.9.2-p0@ you may feel more comfortable using the @DevKit-3.4.5-CCYYMMDD-sfx.exe@ as the earlier RubyInstallers were built using MSys/MinGW v3.4.5.  Currently no issues have been reported when the 4.5.0 DevKit is used with previous RubyInstaller versions.
+* _*[optional]*_ For RubyInstaller's previous to @1.9.2-p0@ you may feel more comfortable using the @DevKit-3.4.5-CCYYMMDD-sfx.exe@ as the earlier RubyInstallers were built using MSys/MinGW v3.4.5.  Currently no issues have been reported when the 4.5.0 DevKit is used with previous RubyInstaller versions.
 
 h3. Installation Overview
 
-# Download the self-extracting @DevKit-A.B.C-CCYYMMDD-sfx.exe@ archive
+# Download the self-extracting @DevKit-A.B.C-CCYYMMDD-sfx.exe@ archive.
 # Extract the DevKit contents into a directory with no spaces, e.g. - @C:\DevKit@
-# Run the DevKit's @dk.rb@ install helper script to enhance all of your installed Rubies
-# Run the quick @gem install rdiscount --platform=ruby@ smoke test to ensure your Ruby environment is set up correctly.
+# Run the DevKit's @dk.rb@ install helper script to enhance your installed Rubies.
+# Run the @gem install rdiscount --platform=ruby@ smoke test.
 
 h3. Installation - Step 1
 
-* The current DevKit is available at the "RubyInstaller download":http://rubyinstaller.org/downloads/ page with older versions available at the "archives":http://rubyinstaller.org/downloads/archives/ page. As backup, you can check our "GitHub downloads":http://github.com/oneclick/rubyinstaller/downloads/ page
+* The current DevKit is available at the "RubyInstaller download":http://rubyinstaller.org/downloads/ page with older versions available at the "archives":http://rubyinstaller.org/downloads/archives/ page. As backup, check our "GitHub downloads":http://github.com/oneclick/rubyinstaller/downloads/ page
 
 h3. Installation - Step 2
 
-* Left double-click the self-extracting executable you downloaded from Step 1 and choose a directory (without spaces) to install the DevKit artifacts into. For example, @C:\DevKit@. In the instructions that follow, the directory that you selected will be identified as @<DEVKIT_INSTALL_DIR@.
+* Left double-click the self-extracting executable downloaded from Step 1 and choose a directory (without spaces) to install the DevKit artifacts into. For example, @C:\DevKit@. In the instructions that follow, the directory that you selected is identified as @<DEVKIT_INSTALL_DIR@.
 
 h3. Installation - Step 3
 
-* @cd <DEVKIT_INSTALL_DIR>@ from Step 2 above
-* @ruby dk.rb init@ to automagically scan for your installed Rubies
-* edit the generated @config.yml@ file to include any Rubies not automagically discovered
-* @ruby dk.rb review@ to review which of your Rubies will use the DevKit artifacts
-* @ruby dk.rb install@ to enhance your installed Rubies to use the DevKit 
+* @cd <DEVKIT_INSTALL_DIR>@ from Step 2 above.
+* @ruby dk.rb init@ to automagically scan for your installed Rubies.
+* edit the generated @config.yml@ file to include installed Rubies not automagically discovered.
+* @ruby dk.rb review@ to review your installed Rubies that will use the DevKit.
+* finally, @ruby dk.rb install@ to enhance your installed Rubies to use the DevKit.
 
 h3. Installation - Step 4
 
-* Confirm your Ruby environment is using the DevKit correctly by running @gem install rdiscount --platform=ruby@.  RDiscount should install correctly and you should see @Temporarily enhancing PATH to include DevKit...@ in the screen messages.  Then run @ruby -rubygems -e "require 'rdiscount'; puts RDiscount.new('**Hello RubyInstaller**').to_html)"@ to confirm that the rdiscount gem is working.
+* Confirm your Ruby environment is correctly using the DevKit by running @gem install rdiscount --platform=ruby@.  RDiscount should install correctly and you should see @Temporarily enhancing PATH to include DevKit...@ in the screen messages.  Next run @ruby -rubygems -e "require 'rdiscount'; puts RDiscount.new('**Hello RubyInstaller**').to_html)"@ to confirm that the rdiscount gem is working.
 
 h3. Example Native RubyGem Installations using the DevKit
 
-Once you've successfully installed the DevKit you'll discover a few different types of native installation scenarios as described below.
+Once you've installed the DevKit you'll discover there are but a few different types of native installation scenarios to deal with.
 
-* The Typical Install Scenario - most of the native RubyGems you're likely to encounter can be installed as simply as running the @gem install bson_ext --platform=ruby@ command. It's important to include the @--platform=ruby@ option to force RubyGems to build the native Gem rather than potentially getting confused and installing an incorrect binary gem.
+* The Typical Install Scenario - most of the native RubyGems you're likely to encounter can be installed by running something similar to @gem install bson_ext --platform=ruby@. It's crucial that you include the @--platform=ruby@ option to force RubyGems to build the native Gem rather than potentially installing an incorrect binary gem.
 
 * The Manual Install Scenario - sometimes a native RubyGem requires additional artifacts to be already installed on your system and usable.  One such gem is "curb":http://rubygems.org/gems/curb which requires the native header and library files in order be built and installed.  In this scenario you need to manually tell RubyGems where to find those headers and library files by using a command similar to @gem install curb --platform=ruby -- --with-curb-lib="C:\curl\bin" --with-curb-include="C:\curl\include"@.
 
