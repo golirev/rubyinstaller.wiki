@@ -10,6 +10,18 @@ Please check that no leftover of your cygwin install remains in your home direct
 
 You can read more about this issue on "this thread":http://groups.google.com/group/rubyinstaller/browse_thread/thread/4a9d77a26b8c55aa
 
+h3. Can't install gems due `Errno::EEXIST` errors under Windows 7
+
+There has been reports of users unable to install any gem unless UAC is disabled or the command prompt is executed as Administrator.
+
+Users facing this issue are Windows 7 Ultimate (32bits) that in the majority upgraded from previous Release Candidate to RTM versions.
+
+Microsoft "KB970789":http://support.microsoft.com/kb/970789 might provide some details (under the manual section) to fix the issue.
+
+Another alternative, while radical, is format the NTFS harddrive where Ruby is installed.
+
+This is not a Ruby or RubyInstaller issue but instead one from incorrect filesystem permissions.
+
 h3. For some strange reason, it fails to install gems
 
 There might be lot of reasons why it could fail. Either the gem require compilation, which means the installation of [[Development Kit]], the gem is not compatible with the platform (see [[Gem List]] for compatibility) or there is another unknown error.
