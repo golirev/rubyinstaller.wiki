@@ -39,6 +39,7 @@ table{font-size:11px}.
 |10/23/09|event_hook|1.0.1|1.3.5|NA|WinXP Pro|*{color:red}Broken* known to not be compatible yet with 1.9 at all||
 |09/02/09|RMagick|2.11.0|1.3.5|3.4.5r3|XP|*{color:red}Broken*--OK with some help -- see mailing list for directions*||
 |02/09/09|oniguruma|1.1.0|1.3.5|3.4.5r3|XP|*{color:red}Broken*||
+|12/12/09|sys-proctable|0.9.0|1.3.5|3.4.5r3|XP|*{color:green}OK*| @gem install sys-proctable --platform=mswin32@|
 |9/23/09|RubyInline||1.3.5|3.4.5r3|WinXP Pro|*{color:red}Broken* might be OK if you install an old  "devkit":http://cloud.github.com/downloads/rogerdpack/rubyinstaller/devkit-3.4.5r3-20090411.2.7z||
 |11/11/09|fxruby|1.6.20|1.3.5|NA|XP|*{color:green}OK*||
 
@@ -69,6 +70,7 @@ table{font-size:11px}.
 |11/11/09|json|1.1.0|1.3.5|3.4.5r3|XP|*{color:green}OK*|@gem install --platform=mswin32@|
 |11/11/09|fxruby|1.6.20|1.3.5|NA|XP|*{color:green}OK*||
 |02/12/09|ruby-oci8|1.0.7|1.3.5|NA|XP|*{color:green}OK*|@gem install --platform=mswin32@|
+|12/12/09|sys-proctable|0.9.0|1.3.5|3.4.5r3|XP|*{color:green}OK*| @gem install sys-proctable --platform=mswin32@|
 
 </div>
 <div style="font-size: 11px">
