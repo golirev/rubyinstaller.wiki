@@ -25,6 +25,7 @@ table{font-size:11px}.
 |7/17/09|RedCloth|4.2.2|1.3.4|3.4.5r3|WinXP Home|*{color:green}OK*||
 |8/4/09|ffi|0.3.5|1.3.5|3.4.5r3|WinXP Pro|*{color:red}Broken*|Works after patch to Ruby win32.h.  See "issue 1884":http://redmine.ruby-lang.org/issues/show/1884|
 |8/6/09|ffi|0.4.0|1.3.5|3.4.5r3|WinXP Pro|*{color:green}OK*||
+|8/27/09|ruby-debug-ide|0.4.7|1.3.5|3.4.5r3|XP|*{color:green}OK*|See http://wiki.github.com/mark-moseley/ruby-debug|
 |8/8/09|ruby-debug19|0.11.5|1.3.5|3.4.5r3|XP|*{color:green}OK*|See http://wiki.github.com/mark-moseley/ruby-debug|
 |8/11/09|pg (postgres)|0.8.0|1.3.5|3.4.5r3|WinXP Pro|*{color:green}OK*||
 |10/18/09|buildr|1.3.4|1.3.5|3.4.5r3|XP|*{color:red}Broken*||
