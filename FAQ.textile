@@ -10,6 +10,7 @@ h2{color:#990000}. General FAQs
 * "Why do I have leftover files after uninstalling?":#uninstall_chum
 * "Where are all the bundled goodies from the original (short)?":#bundled_short
 * "Where are all the bundled goodies from the original (long)?":#bundled_long
+* "Where is SciTE editor that was bundled before? I want it back!":#bundled_scite
 * "I want gem X to work right now!":#work_now
 
 h2{color:#990000}. Development and Contributing FAQs
@@ -101,6 +102,15 @@ We acknowledge that some gems will not work, and some others will not install. T
 We plan to offer the DevKit as a gem in the near future.  Please stay tuned for more info.
 
 For now, the Development Kit can be downloaded from "RubyInstaller Downloads":http://rubyinstaller.org/
+
+h4(#bundled_scite). Q: Where is SciTE editor that was bundled before? I want it back!
+
+Like you, other would like other editor instead of SciTE, or event better no editor at all. The approach of RubyInstaller project is not dictate any preference over users or usage, giving freedom to users choose what tool they want to work with.
+
+As RubyInstaller do not try to take over user's installation, we don't want to take over user's preference for editors. You can refer to [[Windows Friendly Editors]] for instructions on how to use RubyInstaller with different editors, including SciTE.
+
+If you want to read Luis Lavena's personal statement about this decision, please read "this message":http://groups.google.com/group/rubyinstaller/msg/34dd829ebe0e4567 at RubyInstaller Google group.
+
 
 h4(#work_now). Q: Got it, but what if I want those gems to work right now?
 
