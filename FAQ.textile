@@ -1,12 +1,30 @@
-*Q: Using the One-Click Installer (OCI), can I install Ruby 1.8 and 1.9 at the same time?*
+h2{color:#990000}. General FAQs
+
+* "Can I install both Ruby 1.8 and Ruby 1.9?":#dual_install
+* "Why are the installers so small?":#small_install
+* "Why do I have leftover files after uninstalling?":#uninstall_chum
+* "Where are all the bundled goodies from the original (short)?":#bundled_short
+* "Where are all the bundled goodies from the original (long)?":#bundled_long
+* "I want gem X to work right now!":#work_now
+
+h2{color:#990000}. Development and Contributing FAQs
+
+* "I've contacted the gem author but she can't build me a Windows binary gem. What now?":#diy_gem
+* "I think I've found a bug.  Where do I submit it?":#bug_submit
+* "Where do I go to contribute or make a suggestion?":#mailing_list
+
+
+h3={background-color:#F0F0F0}. General
+
+h4(#dual_install). Q: Using the One-Click Installer (OCI), can I install Ruby 1.8 and 1.9 at the same time?
 
 *A:* Yes.  By using the OCI, Ruby 1.8 will be installed by default to @C:\Ruby@, while 1.9 will be installed to @C:\Ruby19@. This is by design as Ruby 1.8 and 1.9 offer a different API that may interfere with some RubyGems.
 
-*Q: Why are the installers are so small?*
+h4(#small_install). Q: Why are the installers are so small?
 
 *A:* Because the installers contain just the baseline Ruby environment, the RubyGems package system, and key DLLs required to ensure a usable baseline Ruby installation.  This baseline Ruby installation enables you to quickly begin developing in Ruby, to quickly begin using existing Ruby applications while enabling you to customize your Ruby environment for your unique needs.
 
-*Q: When I uninstalled the OCI provided Ruby, I saw that there were some leftover files in the installation directory.  Did OCI uninstall incorrectly?  Did I do something wrong?  Should I file a bug?*
+h4(#uninstall_chum). Q: When I uninstalled the OCI provided Ruby, I saw that there were some leftover files in the installation directory.  Did OCI uninstall incorrectly?  Did I do something wrong?  Should I file a bug?
 
 *A:* Not to worry, you did nothing wrong and there's no need to file a bug report.  The OCI uninstalled correctly as we built the OCI to uninstall only the files it originally installed.  Any leftover files in the installation directory are most likely due to customizations you made to your OCI provided Ruby environment.  We do not want the OCI assuming it should delete any of your customizations.
 
@@ -16,11 +34,11 @@ Since the OCI does not blindly delete everything in the OCI Ruby install directo
 
 However, if you discover that OCI is not behaving as described, please let us know via the mailing list or the bug tracker listed later in the FAQ.
 
-*Q: What happened to all those nice things that the original One-Click Installer (OCI) bundled in for us?*
+h4(#bundled_short). Q: What happened to all those nice things that the original One-Click Installer (OCI) bundled in for us?
 
 *A:* The not-so-short answer is that while many of the original packages are no longer pre-installed by the new One-Click Installers, we believe we've integrated the right amount of core features while enabling you to easily add additional capabilities that you may need by utilizing the proven RubyGems packaging system.  As always, there's a longer answer :)
 
-*Q: OK, I get the short answer.  But I really want to know why on earth you didn't bundle all the goodies that the original OCI included?*
+h4(#bundled_long). Q: OK, I get the short answer.  But I really want to know why on earth you didn't bundle all the goodies that the original OCI included?
 
 *A:* This version of Ruby has been built with MinGW (GCC), not the 12 year old compiler in Visual Studio version (VC6) used by the original One-Click Installer.
 
@@ -34,11 +52,14 @@ We plan to offer the Development Kit as a gem in the near future.  Please stay t
 
 For now, the Development Kit can be downloaded from "RubyInstaller Downloads":http://rubyinstaller.org/downloads/
 
-*Q: Got it, but what if I want those gems to work right now?*
+h4(#work_now). Q: Got it, but what if I want those gems to work right now?
 
 *A:* If those gems don't work out of the box with Development Kit installed, please contact the gem author and make them aware of this compatibility issue with their gem.
 
-*Q: I've tried to contact the gem author and she said she doesn't have a Windows system on which to build a binary gem for me.*
+
+h3={background-color:#F0F0F0}. Development and Contributing
+
+h4(#diy_gem). Q: I've tried to contact the gem author and she said she doesn't have a Windows system on which to build a binary gem for me.
 
 *A:* That's understandable. We can't force everyone to get a Windows license, a virtual machine and take the time to develop and release Windows binaries of those gems.
 
@@ -54,13 +75,13 @@ There are already plenty of other gem authors using rake-compiler, so please giv
 
 "http://wiki.github.com/luislavena/rake-compiler/projects-using-rake-compiler":http://wiki.github.com/luislavena/rake-compiler/projects-using-rake-compiler
 
-*Q: Cool, I'm going to test it!  What do I do if I find a bug?*
+h4(#bug_submit). Q: Cool, I'm going to test it!  What do I do if I find a bug?
 
 *A:* Please submit any bugs you find to the RubyForge bug tracker at:
 
 "http://rubyforge.org/tracker/?group_id=167":http://rubyforge.org/tracker/?group_id=167
 
-*Q: Excellent!  What if I want to contribute to the project or just have a suggestion?*
+h4(#mailing_list). Q: Excellent!  What if I want to contribute to the project or just have a suggestion?
 
 *A:*  We would love to hear from you!  Documentation updates, patches, how you think we can improve the process, and anything else you would like to contribute are all really appreciated, and requested :)
 
