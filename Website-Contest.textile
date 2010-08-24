@@ -2,6 +2,12 @@ Hey!, designers that want to participate on the "Help One-Click Ruby Installer t
 
 h2. Proposals:
 
+*NO MORE PROPOSALS ARE ACCEPTED*
+
+Entry is not close and voting has started.
+
+Please go "here":http://blog.mmediasys.com/2009/06/23/rubyinstaller-get-ready-to-vote/ for details and "vote!":http://answers.polldaddy.com/poll/1728654/
+
 h3. Thuva Tharma
 
 You can see my submission "here":http://www.webability.ca/previews/ruby_installer/layout_one_preview.gif.
