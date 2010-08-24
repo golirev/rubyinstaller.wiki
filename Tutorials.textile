@@ -4,6 +4,7 @@
 
 * "How to build and compile your own sqlite3 gem on windows":http://programming-gone-awry.blogspot.com/2009/05/how-to-install-sqlite3-binaries-on-ruby.html by Roger Pack
 * "How to build and compile your own mysql gem on windows":http://programming-gone-awry.blogspot.com/2009/05/mingw-ruby-1918-how-to-install-mysql.html by Roger Pack
+* "RubyInstaller: Getting mysql gem to build its native extensions":http://humanzz.spaces.live.com/blog/cns!82322F9506CB0449!1744.entry?&_c02_vws=1
 * "How to install the mingw devkit":http://programming-gone-awry.blogspot.com/2009/05/ruby-19-one-click-installer.html by Roger Pack
 
 * "Installing Ruby 1.9.1 and Development Kit on Windows 7":http://geeksharp.com/2010/01/18/windows-ruby-native-gems-1-9-1/ by Scott W. Anderson
