@@ -27,7 +27,7 @@ For now, the Development Kit can be downloaded from "RubyInstaller Downloads":ht
 
 *Q: Got it, but what if I want those gems to work right now?*
 
-A: If they don't work out of the box with Development Kit installed, please contact the gem Author and make them aware of this compatibility issue with their gem.
+*A:* If they don't work out of the box with Development Kit installed, please contact the gem Author and make them aware of this compatibility issue with their gem.
 
 *Q: I've tried to contact the gem author and she said she doesn't have a Windows system on which to build a binary gem for me.*
 
