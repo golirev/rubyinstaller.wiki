@@ -156,9 +156,9 @@ h4(#ms_mri). Q: Now that Microsoft is providing its free Visual C++ Express edit
 
 h4(#bug_submit). Q: Cool, I'm going to test it!  What do I do if I find a bug?
 
-*A:* Please submit any bugs you find to the RubyForge bug tracker at:
+*A:* Please submit any bugs you find to the Issues tracker at GitHub:
 
-"RubyInstaller GitHub Issues tracker":http://github.com/oneclick/rubyinstaller/issues
+"RubyInstaller issues tracker":http://github.com/oneclick/rubyinstaller/issues
 
 h4(#mailing_list). Q: Excellent!  What if I want to contribute to the project or just have a suggestion?
 
