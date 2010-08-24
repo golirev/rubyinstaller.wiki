@@ -4,7 +4,7 @@ h2. Proposals:
 
 *NO MORE PROPOSALS ARE ACCEPTED*
 
-Entry is not close and voting has started.
+Entry is now closed and voting has started.
 
 Please go "here":http://blog.mmediasys.com/2009/06/23/rubyinstaller-get-ready-to-vote/ for details and "vote!":http://answers.polldaddy.com/poll/1728654/
 
