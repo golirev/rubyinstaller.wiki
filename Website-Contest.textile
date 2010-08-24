@@ -25,8 +25,8 @@ Here you can see, how would the web look like in your browser "http://www.matche
 
 I divided web into five sections and each could have own subpages. I include context navigation in footer for quick navigating from bottom of the page.
 
-I apologize to the author of logo for redesigning it. I like it, but I was not sure about the shape of ruby gem and I also adjusted logotype. Of course, original logo can be used, if decided.
+About the logo: I like it, but I was not sure about the shape of ruby gem. So I tried to make better shape and I also adjusted type little bit. Of course, original logo can be used if decided.
 
-All the icons and illustration (in the header), is my own work. The wooden box with gems and papers (documentation, code ...) should show, that RubyInstaller package all stuff needed for installation of Ruby.
+All the icons and illustration (in the header), is my own work. The wooden box with gems and papers (documentation, code ...) should show, that RubyInstaller packages all stuff needed for installation of Ruby.
 
 It was fun doing this. I hope you will like it. Kind regards, Pavel.
