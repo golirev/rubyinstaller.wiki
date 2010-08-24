@@ -23,7 +23,9 @@ The contents can change, i have made some examples.
 
 h3. Pavel Maček
 
-Hi, I didn't insert mockup images here on GitHub. I uploaded them on my ftp, hope you don't mind. I tried to keep it simple, however visually appealing and well organized in the first place. I paid attention to good typography and information value. The text content is only illustrational.
+Hi, I didn't insert mockup images here on GitHub. I uploaded them on my ftp, hope you don't mind.
+
+I tried to keep it simple, however visually appealing and well organized in the first place. I paid attention to good typography and information value. The text content is only illustrational.
 
 I did mockup for "homepage":http://www.matcheck.cz/rubyinstaller/rubyinstaller_homepage.png and for one of the subpages, "about page":http://www.matcheck.cz/rubyinstaller/rubyinstaller_about.png with subnavigation, breadcrumbs (maybe not necessesary for this small web)  etc. to show how subpage could look like.
 
