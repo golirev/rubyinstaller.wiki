@@ -1,23 +1,3 @@
-Here is a list of editors known to have a reasonable experience for authors in windows.  Also lists pros and cons.
-
-h3. Netbeans
-
-Netbeans has an integrated debugger, works in windows.  Somewhat slow and kludgey.
-
-h3. Arcadia
-
-Though still in alpha, this ruby editor works in windows "windows install instructions":http://wiki.github.com/angal/arcadia/windows-users
-pros: written in ruby, has an integrated debugger. cons: still buggy
-
-h3. e-text editor
-
-pros: full featured, compatible with textmate plugins (though you're forced to use the cygwin version of ruby for running ruby files)
-cons: costs $35
-"some instructions":http://akitaonrails.com/2009/1/13/the-best-environment-for-rails-on-windows
-
-h3. rubymine
-
-pros: has ruby refactoring, intelligent tab completion
-cons: costs $79 (free for open source)
+Here is a "list of editors":http://spreadsheets.google.com/ccc?key=0Al_hzYODcgxwdG9tUFhqcVVoUDVaLTlqT2YtNjV1N0E&hl=en look for windows compatible, and have fun!
 
 More are listed "here":http://stackoverflow.com/questions/1013270/developing-in-ruby-on-windows and "here":http://ifakedit.com/log/2006/01/17/best-ideeditor-for-ruby-on-rails
