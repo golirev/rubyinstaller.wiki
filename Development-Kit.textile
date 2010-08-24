@@ -1,6 +1,8 @@
-%{color:red;font-weight:bold;font-size:1.2em}Note:% This page is in the process of being updated to reflect the ease-of-use enhancements made to the current DevKit. For information about the legacy DevKit, please see the legacy [[Development Kit (legacy)]] wiki page.
-
 h3. DevKit Overview
+
+The DevKit is a toolkit that makes it easy to build and use native C extensions such as RDiscount and RedCloth for Ruby on Windows. Instructions for using the legacy DevKit are available at [[Development Kit (legacy)]]
+
+h3. DevKit Background
 
 One of the challenges many RubyInstaller for Windows users have is easily using native RubyGems from the community such as the "rdiscount":http://rubygems.org/gems/rdiscount or "curb":http://rubygems.org/gems/curb gems. In many cases this isn't an issue because the extension author has provided a binary RubyGem compatible with the MinGW-based RubyInstaller.  In other cases, only the extension source code is available as part of the gem and the user is expected to have a "sane" build environment, typically meaning a system with @make, gcc, sh@ and other typical *nix build tools available.
 
