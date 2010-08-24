@@ -17,8 +17,7 @@ After you've "downloaded":http://rubyforge.org/frs/download.php/62353/devkit-3.4
 
 h3. Details
 
-If you have ruby installed somewhere other than the default location, you'll need to change devkit/msys/1.0.11/etc/fstab to properly point to the right 
-directories for mingw and /usr/local
+If you have ruby installed somewhere other than the default location, you'll need to change @devkit/msys/1.0.11/etc/fstab@ to properly point to the right directories for mingw and @/usr/local@
 
 The batch files in devkit/bin allow GCC, make and sh to be used in the extension compilation process without havign to add additional directories into 
 the path.  MsysGit does the same thing with the "git command-line" option.
