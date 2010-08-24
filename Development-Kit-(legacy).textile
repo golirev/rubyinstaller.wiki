@@ -19,12 +19,12 @@ To install the Development Kit, you'll need to have "7-Zip":http://www.7-zip.org
 
 After you've "downloaded":http://rubyinstaller.org/downloads/ the DevKit, extract its contents into your RubyInstaller installation directory (@C:\Ruby@ for example).  This process results in the key files from DevKit's @bin@ directory (eg - @gcc.bat@, @make.bat@, @sh.bat@) being extracted into your Ruby installations @bin@ directory and a (potentially partially) configured MSys/MinGW environment. Your RubyInstaller installation directory should now look like:
 
-<pre><code>    |-- bin
-    |-- devkit
-    |-- include
-    |-- lib
-    |-- share
-    |-- INSTALL.txt
+<pre><code>    |-- bin/
+    |-- devkit/
+    |-- include/
+    |-- lib/
+    |-- share/
+    \-- INSTALL.txt
 </code></pre>
 
 h3. Installation - Step 2
