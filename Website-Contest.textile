@@ -23,7 +23,7 @@ The contents can change, i have made some examples.
 
 h3. Pavel Maček
 
-Hi, I didn't insert mockup images here on GitHub. I uploaded them on my ftp, hope you don't mind. 
+Hi, I didn't insert mockup images here on GitHub. I uploaded them on my ftp, hope you don't mind. I tried to keep it simple, however visually appealing and well organized in the first place. I paid attention to good typography and information value. The text content is only illustrational.
 
 I did mockup for "homepage":http://www.matcheck.cz/rubyinstaller/rubyinstaller_homepage.png and for one of the subpages, "about page":http://www.matcheck.cz/rubyinstaller/rubyinstaller_about.png with subnavigation, breadcrumbs (maybe not necessesary for this small web)  etc. to show how subpage could look like.
 
@@ -33,6 +33,11 @@ I divided web into five sections and each could have own subpages. I include con
 
 About the logo: I like it, but I was not sure about the shape of ruby gem. So I tried to make better shape and I also adjusted type little bit. Of course, original logo can be used if decided.
 
-All the icons and illustration (in the header), is my own work. The wooden box with gems and papers (documentation, code ...) should show, that RubyInstaller packages all stuff needed for installation of Ruby.
+All the icons and illustration (in the header), is my own work. The wooden box with gems and papers (documentation, code ...) should show, that RubyInstaller packages all stuff needed for installation of Ruby. I tried to keep these illustrations decent and not glossy.
+
+Design is based on grid, so I can code it real quite using Blueprint CSS Framework in case the design will be selected.
+
+EDIT: I add few words about the design, to explain my 	intention clearly.
 
 It was fun doing this. I hope you will like it. Kind regards, Pavel.
+
