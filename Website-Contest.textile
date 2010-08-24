@@ -7,3 +7,9 @@ h3. Silviu Postavaru
 I wrote about the process "here":http://bellowingandgroaning.com/articles/4-ruby-installer-design-proposal
 
 The proposal is a webby generated page(haml + sass) and can be seen "here":http://bellowingandgroaning.com/clients/roci/index.html
+
+h3. Francesco Agnoletto
+
+I have uploaded the .jpg preview "here":http://share.betadesignstudio.com/oneClick/
+
+The contents can change, i have made some examples. 
