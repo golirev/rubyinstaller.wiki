@@ -22,6 +22,7 @@ h3. Requirements
 
 h3. Installation Overview
 
+# Remove any artifacts installed by the legacy DevKit @devkit-3.4.5r3-20091110.7z@.
 # Download the self-extracting @DevKit-A.B.C-CCYYMMDD-sfx.exe@ archive.
 # Extract the DevKit contents into a directory with no spaces, e.g. - @C:\DevKit@.
 # Run the DevKit's @dk.rb@ install helper script to enhance your installed Rubies.
@@ -29,21 +30,25 @@ h3. Installation Overview
 
 h3. Installation - Step 1
 
-* The current DevKit is available at the "RubyInstaller download":http://rubyinstaller.org/downloads/ page with older versions available at the "archives":http://rubyinstaller.org/downloads/archives/ page. As backup, check our "GitHub downloads":http://github.com/oneclick/rubyinstaller/downloads/ page.
+* If you previously installed the legacy DevKit @devkit-3.4.5r3-20091110.7z@, its artifacts were extracted into each Ruby installation and need to be manually removed. Remove the @gcc.bat, make.bat, and sh.bat@ stub batch files in @<RUBY_INSTALL_DIR>\bin@ and the @<RUBY_INSTALL_DIR>\devkit@ subdirectory for each Ruby installation using the legacy DevKit.
 
 h3. Installation - Step 2
 
-* Left double-click the self-extracting executable downloaded from Step 1 and choose a directory (without spaces) to install the DevKit artifacts into. For example, @C:\DevKit@. In the instructions that follow, the directory that you selected is identified as @<DEVKIT_INSTALL_DIR>@.
+* The current DevKit is available at the "RubyInstaller download":http://rubyinstaller.org/downloads/ page with older versions available at the "archives":http://rubyinstaller.org/downloads/archives/ page. As backup, check our "GitHub downloads":http://github.com/oneclick/rubyinstaller/downloads/ page.
 
 h3. Installation - Step 3
 
-* @cd <DEVKIT_INSTALL_DIR>@ from Step 2 above.
+* Left double-click the self-extracting executable downloaded from Step 2 and choose a directory (without spaces) to install the DevKit artifacts into. For example, @C:\DevKit@. In the instructions that follow, the directory that you selected is identified as @<DEVKIT_INSTALL_DIR>@.
+
+h3. Installation - Step 4
+
+* @cd <DEVKIT_INSTALL_DIR>@ from Step 3 above.
 * @ruby dk.rb init@ to automagically scan for your installed Rubies.
 * edit the generated @config.yml@ file to include installed Rubies not automagically discovered.
 * @ruby dk.rb review@ to review the list of Rubies to be enhanced to use the DevKit.
 * finally, @ruby dk.rb install@ to DevKit enhance your installed Rubies.
 
-h3. Installation - Step 4
+h3. Installation - Step 5
 
 * Confirm your Ruby environment is correctly using the DevKit by running @gem install rdiscount --platform=ruby@.  RDiscount should install correctly and you should see @Temporarily enhancing PATH to include DevKit...@ in the screen messages.  Next run @ruby -rubygems -e "require 'rdiscount'; puts RDiscount.new('**Hello RubyInstaller**').to_html)"@ to confirm that the rdiscount gem is working.
 
