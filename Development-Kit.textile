@@ -10,17 +10,26 @@ The DevKit not only allows you to use native RubyGems, it is also a fundamental 
 
 Currently the DevKit is available for download as a self-extracting archive and a Windows installer is being planned. Simply download, double-click, choose an installation directory, and run the simple Ruby installation helper script.
 
+h3. Requirements
+
+* Window XP or greater (32 or 64-bit).
+* RubyGems v1.?.? or greater.  Update RubyGems via @gem update --system@ if needed.
+* [optional] For RubyInstaller's previous to @1.9.2-p0@ you may feel more comfortable using the @DevKit-3.4.5-CCYYMMDD-sfx.exe@ as the earlier RubyInstallers were built using MSys/MinGW v3.4.5.  We've currently had no issues reporting problems using the 4.5.0 DevKit with earlier RubyInstaller versions.
+
 h3. Installation Overview
 
 # Download the self-extracting @DevKit-A.B.C-CCYYMMDD-sfx.exe@ archive
 # Extract the DevKit contents into a directory with no spaces, e.g. - @C:\DevKit@
 # Run the DevKit's @dk.rb@ install helper script to enhance all of your installed Rubies
+# Run the quick @gem install rdiscount --platform=ruby@ smoke test to ensure your Ruby environment is set up correctly.
 
 h3. Installation - Step 1
 
 * The current DevKit is available at the "RubyInstaller download":http://rubyinstaller.org/downloads/ page with older versions available at the "archives":http://rubyinstaller.org/downloads/archives/ page. As backup, you can check our "GitHub downloads":http://github.com/oneclick/rubyinstaller/downloads/ page
 
 h3. Installation - Step 2
+
+* Left double-click the self-extracting executable you downloaded from Step 1 and choose a directory (without spaces) to install the DevKit artifacts into. For example, @C:\DevKit@. In the instructions that follow, the directory that you selected will be identified as @<DEVKIT_INSTALL_DIR@.
 
 h3. Installation - Step 3
 
@@ -30,13 +39,23 @@ h3. Installation - Step 3
 * @ruby dk.rb review@ to review which of your Rubies will use the DevKit artifacts
 * @ruby dk.rb install@ to enhance your installed Rubies to use the DevKit 
 
-h3. Example Gem Installations using the DevKit
+h3. Installation - Step 4
 
-%{color:red;font-weight:bold}TODO% show typical @gem install rdiscount --platform=ruby@ install
+* Confirm your Ruby environment is using the DevKit correctly by running @gem install rdiscount --platform=ruby@.  RDiscount should install correctly and you should see @Temporarily enhancing PATH to include DevKit...@ in the screen messages.  Then run @ruby -rubygems -e "require 'rdiscount'; puts RDiscount.new('**Hello RubyInstaller**').to_html)"@ to confirm that the rdiscount gem is working.
 
-%{color:red;font-weight:bold}TODO% show atypical @gem install curb --platform=ruby -- --with-curb-lib="..." --with-curb-include="..."@ install
+h3. Example Native RubyGem Installations using the DevKit
 
-%{color:red;font-weight:bold}TODO% show developer @ruby -rdevkit extconf.rb@ install
+Once you've successfully installed the DevKit you'll discover a few different types of native installation scenarios as described below.
+
+* The Typical Install Scenario - most of the native RubyGems you're likely to encounter can be installed as simply as running the @gem install bson_ext --platform=ruby@ command. It's important to include the @--platform=ruby@ option to force RubyGems to build the native Gem rather than potentially getting confused and installing an incorrect binary gem.
+
+* The Manual Install Scenario - sometimes a native RubyGem requires additional artifacts to be already installed on your system and usable.  One such gem is "curb":http://rubygems.org/gems/curb which requires the native header and library files in order be built and installed.  In this scenario you need to manually tell RubyGems where to find those headers and library files by using a command similar to @gem install curb --platform=ruby -- --with-curb-lib="C:\curl\bin" --with-curb-include="C:\curl\include"@.
+
+* The Hacky Developer Scenario - a developer building native gems wants to be able to quickly test that their @extconf.rb@ file used to create a @Makefile@ for the native library works correctly. To shorten the development cycle, the DevKit enables the developer to run @ruby -rdevkit extconf.rb@.
+
+h3. Accessing the Full MSys/MinGW Environment
+
+%{color:red;font-weight:bold}TODO% Using the @devkitvars.bat@ helper script to update @PATH@ to give access to all the MSys/MinGW tools
 
 h3. Building the DevKit
 
