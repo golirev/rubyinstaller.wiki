@@ -17,10 +17,17 @@ table{font-size:11px}.
 |7/6/09|MySQL|5.0.83|1.3.4|3.4.5r3|Windows 7|OK|source install, see [[tutorials]]|
 |7/15/09|json|??|??|??|??|OK||
 |7/17/09|RedCloth|4.2.2|1.3.4|3.4.5r3|WinXP Home|OK||
-|7/22/09|Yajl-Ruby|0.5.11|1.3.4|4.3.3|WinXP Prof.|OK||
-|7/22/09|Mongodb-mongo|0.9|1.3.4|4.3.3|WinXP Prof.|OK||
+|7/22/09|Yajl-Ruby|0.5.11|1.3.4|4.3.3|WinXP Prof|OK||
+|7/22/09|Mongodb-mongo|0.9|1.3.4|4.3.3|WinXP Prof|OK||
+|7/23/09|sqlite3-ruby|1.2.4.1|1.3.5|NA|WinXP Prof|OK|@gem install --source http://gems.rubyinstaller.org/@|
+|7/23/09|nokogiri|1.3.2|1.3.5|NA|WinXP Prof|OK||
+</div>
+<div style="font-size: 11px">
+*Legend*
+**NA** = Not Applicable.  For example, some native Gems are built in such a way as to not need the DevKit
 </div>
 
+<br>
 
 <!-- Add your results from using OCI 1.8.6 to new rows in the following table -->
 
@@ -29,11 +36,15 @@ h3{background-color:#990000;color:#fff}. &nbsp;One-Click Installer 1.8.6p368
 
 table{font-size:11px}.
 |_. Date|_. Gem|_. Version|_. RubyGems|_. DevKit|_. OS|_. Status|_. Notes|
-|??|eventmachine|??|??|??|??|??|use @gem install --platform=mswin32@|
+|??|eventmachine|??|??|??|??|??|@gem install --platform=mswin32@|
+</div>
+<div style="font-size: 11px">
+*Legend*
+**NA** = Not Applicable.  For example, some native Gems are built in such a way as to not need the DevKit
 </div>
 
 <br>
 <hr>
 
 h4{color:#990000}. Additional Notes
-* RubyInline. Known to not work, though this "fork":http://github.com/rogerdpack/rubyinline/tree/master does: gem install rogerdpack-RubyInline
+* RubyInline. Known to not work, though this "fork":http://github.com/rogerdpack/rubyinline/tree/master does: @gem install rogerdpack-RubyInline@
