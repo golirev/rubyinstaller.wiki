@@ -43,7 +43,7 @@ h4(#dual_install). Q: Using the RubyInstaller, can I install Ruby 1.8 and 1.9 at
 
 h4(#silent_install). Q: How do I do a silent install with the RubyInstaller?
 
-*A:* _in process..._
+*A:* The RubyInstaller currently uses "Inno Setup":http://www.jrsoftware.org/isinfo.php allows two levels of silent installation (*__silent__*, or *__very silent__*) to be selected from the command line.
 
 h4(#pik). Q: If I install both versions, is there some graceful way of selecting which version is active at a given time (e.g., which ruby.exe is invoked, which irb.bat is called, etc.)?
 
