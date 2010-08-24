@@ -61,7 +61,7 @@ h4(#bundled_long). Q: OK, I get the short answer.  But I really want to know why
 
 *A:* This version of Ruby has been built with MinGW (GCC), not the 12 year old compiler in Visual Studio version (VC6) used by the original One-Click Installer.
 
-In the original installers, lot of gems and packages where bundled.  Some of those packages have not been updated in years, some of the packages do not appear to regularly maintained, and some of the packages lack the tests and testing tools needed to ensure they work as expected with this version of Ruby.
+In the original installers, lot of gems and packages were bundled.  Some of those packages have not been updated in years, some of the packages do not appear to regularly maintained, and some of the packages lack the tests and testing tools needed to ensure they work as expected with this version of Ruby.
 
 Instead of investing the RubyInstaller Team's limited time on fixing those packages, we decided to focus on improving the overall user experience on Windows-based systems by providing a rock-solid Ruby baseline installation from which you can build upon based upon your unique needs.
 
