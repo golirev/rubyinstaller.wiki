@@ -1,8 +1,8 @@
 h3. DevKit Overview
 
-The DevKit is a toolkit that makes it easy to build and use native C extensions such as RDiscount and RedCloth for Ruby on Windows.
+The DevKit is a toolkit that makes it easy to build and use native C/C++ extensions such as RDiscount and RedCloth for Ruby on Windows.
 
-Simply download, double-click, choose an installation directory, run the simple Ruby install script and you're ready to start using native Ruby extensions.
+Simply download, double-click, choose an installation directory, run the Ruby install helper script and you're ready to start using native Ruby extensions.
 
 h3. DevKit Background
 
