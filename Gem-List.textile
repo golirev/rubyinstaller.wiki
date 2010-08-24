@@ -42,6 +42,7 @@ table{font-size:11px}.
 |12/12/09|perftools.rb|0.4.0|1.3.5|NA|XP|*{color:red}Broken*|google perf tools' cpu profiler isn't ported to doze yet|
 |12/30/09|mongo_ext|0.18.2|1.3.5|3.4.5r3|Vista Home Premium|*{color:green}OK*||
 |01/14/10|wxruby|2.0.1|1.3.5|NA|XP|*{color:green}OK*| @gem install --no-rdoc --no-ri wxruby-ruby19@|
+|01/25/10|typhoeus|any|1.3.5|3.4.5r3|XP, Vista|*{color:red}Broken*| need libcurl |
 </div>
 <div style="font-size: 11px">
 *Legend*
