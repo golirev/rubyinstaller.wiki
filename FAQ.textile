@@ -19,8 +19,7 @@ In the original installers, lot of gems and packages where bundled.  Some of tho
 
 Instead of investing the RubyInstaller Team's limited time on fixing those packages, we decided to invest our time improving the overall user experience on Windows by focusing on providing a solid Ruby installation for you to build upon based upon your unique needs.
 
-We acknowledge some gems will not work, and some others will not install. That's why we are providing a Development Kit to ease
-process of rebuilding the gems for your Ruby installation.  The Development Kit contains the needed tools to compile or successfully install gems that are not ready for this version of Ruby.
+We acknowledge some gems will not work, and some others will not install. That's why we are providing a Development Kit to ease the process of rebuilding the gems for your Ruby installation.  The Development Kit contains the needed tools to compile or successfully install gems that are not ready for this version of Ruby.
 
 We plan to offer the Development Kit as a gem in the near future.  Please stay tuned for more info.
 
