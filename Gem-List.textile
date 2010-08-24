@@ -15,23 +15,14 @@ h3{background-color:#990000;color:#fff}. &nbsp;RubyInstaller 1.9.1p243
 
 table{font-size:11px}.
 |_. Date|_. Gem|_. Version|_. RubyGems|_. DevKit|_. OS|_. Status|_. Notes|
+|7/6/09|MySQL|5.0.83|1.3.4|3.4.5r3|Windows XP/7|*{color:green}OK*|source install, see [[tutorials]] for links|
+|7/15/09|json|1.1.7|1.3.5|3.4.5r3|XP|*{color:green}OK*||
 |8/17/09|yajl-ruby|0.5.12|1.3.5|4.3.3|WinXP Prof|*{color:green}OK*|built via "TDM-GCC":http://sourceforge.net/projects/tdm-gcc/|
 |8/17/09|sqlite3-ruby|1.2.5|1.3.5|4.3.3|WinXP Prof|*{color:green}OK*|built via "TDM-GCC":http://sourceforge.net/projects/tdm-gcc/|
 |8/17/09|nokogiri|1.3.2|1.3.5|NA|WinXP Prof|*{color:green}OK*||
 |8/17/09|eventmachine|0.12.8|1.3.5|4.3.3|WinXP Prof|*{color:green}OK*|built via "TDM-GCC":http://sourceforge.net/projects/tdm-gcc/ and Roger Pack's patches|
 |8/17/09|thin|1.2.2|1.3.5|4.3.3|WinXP Prof|*{color:green}OK*|built via "TDM-GCC":http://sourceforge.net/projects/tdm-gcc/ and patched Eventmachine 0.12.8|
-
-
-h3{background-color:#990000;color:#fff}. &nbsp;RubyInstaller 1.9.1p129
-
-table{font-size:11px}.
-|_. Date|_. Gem|_. Version|_. RubyGems|_. DevKit|_. OS|_. Status|_. Notes|
-|7/6/09|MySQL|5.0.83|1.3.4|3.4.5r3|Windows 7|*{color:green}OK*|source install, see [[tutorials]] for links|
-|7/15/09|json|1.1.7|1.3.5|3.4.5r3|XP|*{color:green}OK*||
 |7/17/09|RedCloth|4.2.2|1.3.4|3.4.5r3|WinXP Home|*{color:green}OK*||
-|7/22/09|yajl-ruby|0.5.11|1.3.4|4.3.3|WinXP Prof|*{color:green}OK*|built via "TDM-GCC":http://sourceforge.net/projects/tdm-gcc/|
-|7/25/09|sqlite3-ruby|1.2.5|1.3.5|NA|XP/7|*{color:green}OK*||
-|7/23/09|nokogiri|1.3.2|1.3.5|NA|WinXP Prof|*{color:green}OK*||
 |8/4/09|ffi|0.3.5|1.3.5|3.4.5r3|WinXP Pro|*{color:red}Broken*|Works after patch to Ruby win32.h.  See "issue 1884":http://redmine.ruby-lang.org/issues/show/1884|
 |8/6/09|ffi|0.4.0|1.3.5|3.4.5r3|WinXP Pro|*{color:green}OK*||
 |8/8/09|ruby-debug|mark-moseley 0.11.7|1.3.5|3.4.5r3|XP|*{color:green}OK*|See http://wiki.github.com/mark-moseley/ruby-debug|
