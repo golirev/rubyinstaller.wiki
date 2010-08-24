@@ -6,7 +6,7 @@ Fantastic!
 
 And thanks for your interest in the RubyInstaller and your enthusiasm to jump right in and find a way to contribute.
 
-A good place to start is to browse over the "RubyInstaller TODO List":http://gist.github.com/151832 which contains issues that the core developers believe need to be addressed in a timely manner.  You'll find a mix of easy, medium, and challenging issues to sink your teeth into depending upon how much time you have to contribute.
+A good place to start is to browse over the "RubyInstaller TODO List":http://gist.github.com/151832 which contains issues that the core developers believe need to be addressed in a timely manner.  You'll find a mix of easy, medium, and challenging things to sink your teeth into depending upon how much time you have to contribute.
 
 If nothing on the "TODO":http://gist.github.com/151832 list excites you, below are a few other ideas that can really help out.
 
