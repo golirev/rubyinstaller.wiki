@@ -16,7 +16,7 @@ h3. Requirements
 
 * Window XP or greater (32 or 64-bit).
 * RubyGems v1.?.? or greater.  Update RubyGems via @gem update --system@ if needed.
-* [optional] For RubyInstaller's previous to @1.9.2-p0@ you may feel more comfortable using the @DevKit-3.4.5-CCYYMMDD-sfx.exe@ as the earlier RubyInstallers were built using MSys/MinGW v3.4.5.  We've currently had no issues reporting problems using the 4.5.0 DevKit with earlier RubyInstaller versions.
+* [optional] For RubyInstaller's previous to @1.9.2-p0@ you may feel more comfortable using the @DevKit-3.4.5-CCYYMMDD-sfx.exe@ as the earlier RubyInstallers were built using MSys/MinGW v3.4.5.  Currently no issues have been reported when the 4.5.0 DevKit is used with previous RubyInstaller versions.
 
 h3. Installation Overview
 
