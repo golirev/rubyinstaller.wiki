@@ -14,7 +14,7 @@ h3. Installation Overview
 
 # Download the self-extracting @DevKit-A.B.C-CCYYMMDD-sfx.exe@ archive
 # Extract the DevKit contents into a directory with no spaces, e.g. - @C:\DevKit@
-# Run the DevKit's install helper to enhance all of your installed Rubies
+# Run the DevKit's @dk.rb@ install helper script to enhance all of your installed Rubies
 
 h3. Installation - Step 1
 
