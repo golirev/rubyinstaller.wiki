@@ -4,6 +4,6 @@ h2. Proposals:
 
 h3. Silviu Postavaru
 
-I write about the process and decisions "here":http://bellowingandgroaning.com/articles/4-ruby-installer-design-proposal
+I wrote about the process "here":http://bellowingandgroaning.com/articles/4-ruby-installer-design-proposal
 
 The proposal is a webby generated page(haml + sass) and can be seen "here":http://bellowingandgroaning.com/clients/roci/index.html
