@@ -34,6 +34,10 @@ h4(#dual_install). Q: Using the RubyInstaller, can I install Ruby 1.8 and 1.9 at
 
 *A:* Yes.  By using the RubyInstaller, Ruby 1.8 will be installed by default to @C:\Ruby@, while 1.9 will be installed to @C:\Ruby19@. This is by design as Ruby 1.8 and 1.9 offer a different API that may interfere with some RubyGems.
 
+h4(#multiruby). Q: If I install both versions, is there some graceful way of selecting which version is active at a given time (e.g., which ruby.exe is invoked, which irb.bat is called, etc.)?
+
+*A:* ??
+
 h4(#small_install). Q: Why are the installers are so small?
 
 *A:* Because the installers contain just the baseline Ruby environment, the RubyGems package system, key DLLs required to ensure a usable baseline Ruby installation, and important Ruby documentation.  This baseline Ruby installation enables you to quickly begin developing in Ruby and to quickly begin using existing Ruby applications while enabling you to customize your Ruby environment for your unique needs.
