@@ -41,6 +41,7 @@ table{font-size:11px}.
 |11/12/09|ruby-wmi|0.2.2|1.3.5|NA|XP|*{color:red}Broken*|require small "patch":http://betterlogic.com/roger/?p=2296 or use rdp-ruby-wmi|
 |12/12/09|perftools.rb|0.4.0|1.3.5|NA|XP|*{color:red}Broken*|google perf tools' cpu profiler isn't ported to doze yet|
 |12/30/09|mongo_ext|0.18.2|1.3.5|3.4.5r3|Vista Home Premium|*{color:green}OK*||
+|01/14/10|wxruby|2.0.1|1.3.5|NA|XP|*{color:green}OK*| @gem install --no-rdoc --no-ri wxruby-ruby19@|
 </div>
 <div style="font-size: 11px">
 *Legend*
@@ -70,6 +71,7 @@ table{font-size:11px}.
 |02/12/09|ruby-oci8|1.0.7|1.3.5|NA|XP|*{color:green}OK*|@gem install --platform=mswin32@|
 |12/12/09|sys-proctable|0.9.0|1.3.5|3.4.5r3|XP|*{color:green}OK*| @gem install sys-proctable --platform=mswin32@|
 |08/01/10|serialport|0.8.0|1.3.5|3.4.5r3|XP|*{color:green}OK*||
+|01/14/10|wxruby|2.0.1|1.3.5|NA|XP|*{color:green}OK*||
 
 </div>
 <div style="font-size: 11px">
