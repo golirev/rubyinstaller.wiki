@@ -32,7 +32,7 @@ h3. Example Gem Installations using the DevKit
 
 %{color:red;font-weight:bold}TODO% show typical @gem install rdiscount --platform=ruby@ install
 
-%{color:red;font-weight:bold}TODO% show atypical @gem install curb --platform=ruby --with-curb-lib="..." --with-curb-include="..."@ install
+%{color:red;font-weight:bold}TODO% show atypical @gem install curb --platform=ruby -- --with-curb-lib="..." --with-curb-include="..."@ install
 
 %{color:red;font-weight:bold}TODO% show developer @ruby -rdevkit extconf.rb@ install
 
