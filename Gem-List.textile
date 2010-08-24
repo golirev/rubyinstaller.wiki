@@ -2,7 +2,7 @@ This page summarizes some of the RubyGems (using _*native C-based*_ extensions) 
 
 If you have good experiences with other RubyGems in an OCI Ruby environment, we love to hear about it!  Please let us know by adding an entry to the following summary tables.
 
-If you find that a specific RubyGem *doesn't work*, please drop us a line on the "mailing list":http://rubyforge.org/mailman/listinfo/rubyinstaller-devel before updating the summaries.  We may just be able to help you solve the issue, or help confirm that it's a real issue.
+If you find that a specific RubyGem *doesn't work*, please drop us a line on the "mailing list":http://groups.google.com/group/rubyinstaller before updating the summaries.  We may just be able to help you solve the issue, or help confirm that it's a real issue.
 
 Thanks!
 The OCI Team
