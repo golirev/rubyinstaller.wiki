@@ -1,25 +1,25 @@
 *Q: Using the One-Click Installer (OCI), can I install Ruby 1.8 and 1.9 at the same time?*
 
-*A:* Yes, Ruby 1.8 will be installed by default to @C:\Ruby@, while 1.9 will install into @C:\Ruby19@. This is by
-default since 1.8 and 1.9 offer a different API and will interfere with some RubyGems.
+*A:* Yes.  By using the OCI, Ruby 1.8 will be installed by default to @C:\Ruby@, while 1.9 will be installed to @C:\Ruby19@. This is by
+design as Ruby 1.8 and 1.9 offer a different API that may interfere with some RubyGems.
 
 *Q: Why are the installers are so small?*
 
-*A:* Because the installers contain just the baseline Ruby environment, the RubyGems package system, and key DLLs required to ensure a usable base Ruby installation.  This baseline Ruby installation enables you to quickly begin developing in Ruby, to quickly begin using existing Ruby applications while enabling you to customize your Ruby environment for your unique needs.
+*A:* Because the installers contain just the baseline Ruby environment, the RubyGems package system, and key DLLs required to ensure a usable baseline Ruby installation.  This baseline Ruby installation enables you to quickly begin developing in Ruby, to quickly begin using existing Ruby applications while enabling you to customize your Ruby environment for your unique needs.
 
-*Q: When I uninstall the OCI provided Ruby, there are some leftover files in my install directory.  Did OCI not uninstall correctly?  Did I do something wrong?  Should I file a bug?*
+*Q: When I uninstalled the OCI provided Ruby, I saw that there were some leftover files in the installation directory.  Did OCI uninstall incorrectly?  Did I do something wrong?  Should I file a bug?*
 
-*A:* Not to worry, you did nothing wrong and there's no need to file a bug report.  The OCI performed its uninstall process as it was designed to because we built the OCI to uninstall only the files it installed.  Any leftover files in your install directory are most likely there due to you customizing your OCI provided Ruby environment.  We do not want the OCI assuming it can delete any customizations that you may want to keep.
+*A:* Not to worry, you did nothing wrong and there's no need to file a bug report.  The OCI uninstalled correctly as we built the OCI to uninstall only the files it originally installed.  Any leftover files in the installation directory are most likely due to customizations you made to your OCI provided Ruby environment.  We do not want the OCI assuming it should delete any of your customizations.
 
-For example, imagine that you've customized your Ruby installation with a few of your favorite RubyGems via @gem install rake treetop sinatra haml amalgalite@ and you've also created a super cool Ruby script that automates much of your daily monkey work away.  You've also just found out that a new version of OCI is available with the latest and greatest Ruby bug fixes and you'd like to upgrade but *do not* want to go through the hassle of reinstalling all of your RubyGems or losing your super cool Ruby automation script.
+For example, imagine that you've modified your Ruby installation with a few of your favorite RubyGems via @gem install rake treetop sinatra haml amalgalite sequel@ and you've also created a super cool executable Ruby script that automates away much of your daily monkey work.  You've also just found out that a new version of the OCI is available with the latest and greatest Ruby bug fixes and you'd like to upgrade it, but *do not* want to go through the hassle of reinstalling all of your RubyGems or losing your super cool Ruby automation script.
 
-By not deleting everything in the OCI Ruby install directory, all of the RubyGems and files you customized your system with remain after OCI uninstalls.  The OCI will uninstall itself, but will not blindy delete your customization files.  We think you would be very unhappy if we assumed the OCI should delete itself *and* everything you worked so hard to customize.  We believe you're the only one who knows best on how you want to handle your Ruby customizations.
+Since the OCI does not blindly delete everything in the OCI Ruby install directory, all of your RubyGems and custom files that you configured for your Ruby environment with remain after the OCI uninstalls.  The OCI will uninstall itself, but not your customizations.  We think you would be very unhappy if the OCI assumed it could delete itself *and* everything you worked so hard to customize.  We believe you're the only one who knows best when deciding how you to manage your Ruby customizations.
 
 However, if you discover that OCI is not behaving as described, please let us know via the mailing list or the bug tracker listed later in the FAQ.
 
 *Q: What happened to all those nice things that the original One-Click Installer (OCI) bundled in for us?*
 
-*A:* The not-so-short answer is that while many of the original packages are no longer pre-installed by the new One-Click Installers, we believe we've integrated the right amount of core capabilities while enabling you to easily add additional capabilities you may need by utilizing the proven RubyGems packaging system.  As always, there's a longer answer :)
+*A:* The not-so-short answer is that while many of the original packages are no longer pre-installed by the new One-Click Installers, we believe we've integrated the right amount of core features while enabling you to easily add additional capabilities that you may need by utilizing the proven RubyGems packaging system.  As always, there's a longer answer :)
 
 *Q: OK, I get the short answer.  But I really want to know why on earth you didn't bundle all the goodies that the original OCI included?*
 
@@ -37,11 +37,11 @@ For now, the Development Kit can be downloaded from "RubyInstaller Downloads":ht
 
 *Q: Got it, but what if I want those gems to work right now?*
 
-*A:* If they don't work out of the box with Development Kit installed, please contact the gem Author and make them aware of this compatibility issue with their gem.
+*A:* If those gems don't work out of the box with Development Kit installed, please contact the gem author and make them aware of this compatibility issue with their gem.
 
 *Q: I've tried to contact the gem author and she said she doesn't have a Windows system on which to build a binary gem for me.*
 
-*A:* That's understandable. We can't force everyone have a Windows license, a virtual machine and the time to release Windows binaries of those gems.
+*A:* That's understandable. We can't force everyone to get a Windows license, a virtual machine and take the time to develop and release Windows binaries of those gems.
 
 For that purpose, RubyInstaller Team created "rake-compiler" tool available from the following sites:
 
@@ -63,10 +63,10 @@ There are already plenty of other gem authors using rake-compiler, so please giv
 
 *Q: Excellent!  What if I want to contribute to the project or just have a suggestion?*
 
-*A:*  We would love to hear from you!  Documentation updates, patches, how you think we can improve the process, and anything else you would like to contribute are all really appreciated, and requested :)  Please join us on the *rubyinstaller-devel* mailing list at:
+*A:*  We would love to hear from you!  Documentation updates, patches, how you think we can improve the process, and anything else you would like to contribute are all really appreciated, and requested :)
+
+Please join us on the *rubyinstaller-devel* mailing list at:
 
 "http://rubyforge.org/mailman/listinfo/rubyinstaller-devel":http://rubyforge.org/mailman/listinfo/rubyinstaller-devel
 
-Please introduce yourself and share with us what you would like to see improved, implemented or fixed.
-
-We are a friendly bunch of users and developers who are deeply passionate about running Ruby on Windows :-)
+Please introduce yourself and share with us what you would like to see improved, implemented or fixed.  We are a friendly bunch of users and developers who are deeply passionate about running Ruby on Windows :-)
