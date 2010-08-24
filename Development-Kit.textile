@@ -1,1 +1,19 @@
 %{color:red;font-weight:bold;font-size:1.2em}Note:% This page is in the process of being updated to reflect the ease-of-use enhancements made to the current DevKit. For information about the legacy DevKit, please see the legacy [[Development Kit (legacy)]] wiki page.
+
+h3. DevKit Overview
+
+One of the challenges many RubyInstaller for Windows users have is easily using native Ruby extensions from the community such as the "rdiscount":http://rubygems.org/gems/rdiscount or "curb":http://rubygems.org/gems/curb gems. In many cases this isn't an issue because the extension author has provided a binary RubyGem compatible with the MinGW-based RubyInstaller.  In other cases, only the extension source code is available as part of the gem and the user is expected to have a "sane" build environment, typically meaning a system with @make, gcc, sh@ and other typical *nix build tools available.
+
+This expectation of a "sane" build environment is not always the case for Windows users and is the primary reason why the DevKit was created. The DevKit is an easy-to-install and easy-to-use way to quickly set up a "sane" build environment that allows one to painlessly use many of the native Ruby extensions available from the community.
+
+The DevKit is not only an enabler for using native Ruby extensions, it is also a fundamental part of the how we build MRI Ruby and its required dependencies to deliver the RubyInstallers.  Many community members also use the DevKit as a foundation for building other open source software.
+
+h3. Installation Overview
+
+h3. Installation - Step 1
+
+h3. Installation - Step 2
+
+h3. Example Gem Installations using the DevKit
+
+h3. Next Steps
