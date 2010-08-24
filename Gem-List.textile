@@ -17,8 +17,8 @@ table{font-size:11px}.
 |7/6/09|MySQL|5.0.83|1.3.4|3.4.5r3|Windows 7|OK|source install, see [[tutorials]]|
 |7/15/09|json|??|??|??|??|OK||
 |7/17/09|RedCloth|4.2.2|1.3.4|3.4.5r3|WinXP Home|OK||
-|7/22/09|Yajl-Ruby|0.5.11|1.3.4|4.3.3|WinXP Prof|OK||
-|7/22/09|Mongodb-mongo|0.9|1.3.4|4.3.3|WinXP Prof|OK||
+|7/22/09|Yajl-Ruby|0.5.11|1.3.4|4.3.3|WinXP Prof|OK|built via "TDM-GCC":http://sourceforge.net/projects/tdm-gcc/|
+|7/22/09|Mongodb-mongo|0.9|1.3.4|4.3.3|WinXP Prof|OK|built via "TDM-GCC":http://sourceforge.net/projects/tdm-gcc/|
 |7/23/09|sqlite3-ruby|1.2.4.1|1.3.5|NA|WinXP Prof|OK|@gem install --source http://gems.rubyinstaller.org/@|
 |7/23/09|nokogiri|1.3.2|1.3.5|NA|WinXP Prof|OK||
 </div>
