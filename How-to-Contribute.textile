@@ -1,6 +1,6 @@
 You've used the RubyInstaller to get Ruby up and running on your Windows-based system, you love it, and you really want to help keep the RubyInstaller project moving forward.
 
-But you're not quite sure where to start, or maybe you think the only things to help with are writing boring (au contrair, mon ami) installer code.
+But you're not quite sure where to start, or maybe you think the only things to help with are writing boring (au contraire, mon ami) installer code.
 
 Or maybe you only have a teeny bit of time to contribute (aka "Drive-By Contributions").  Or maybe you'd like to contribute some tasty non-code goodies.  Or maybe you'd like to help out with a monetary or other donation.
 
