@@ -1,17 +1,23 @@
-This page summarizes some of the RubyGems (using _*native C-based*_ extensions) various community members have found to be compatible with One-Click Installer (OCI) based Ruby environments using the MSys/MinGW based Development Kit (DevKit).  Both of these are available for download at "rubyinstaller.org":http://rubyinstaller.org/downloads/.
+This page summarizes some of the RubyGems (using _*native C-based*_ extensions) various community members have found to be compatible with RubyInstaller-based Ruby environments using the MSys/MinGW based Development Kit (DevKit).  Both the RubyInstaller and DevKit are available for download at "rubyinstaller.org":http://rubyinstaller.org/
 
-If you have good experiences with other RubyGems in an OCI Ruby environment, we love to hear about it!  Please let us know by adding an entry to the following summary tables.
+If you have good experiences with other RubyGems in a RubyInstaller environment, we love to hear about it!  Please let us know by adding an entry to the following summary tables.
 
 If you find that a specific RubyGem *doesn't work*, please drop us a line on the "mailing list":http://groups.google.com/group/rubyinstaller before updating the summaries.  We may just be able to help you solve the issue, or help confirm that it's a real issue.
 
 Thanks!
-The OCI Team
+The RubyInstaller Team
 
 
-<!-- Add your results from using OCI 1.9.1 to new rows in the following table -->
+<!-- Add your results from using RubyInstaller 1.9.1 to new rows in the following tables -->
 
-<div id="oci191">
-h3{background-color:#990000;color:#fff}. &nbsp;One-Click Installer 1.9.1p129
+<div id="ri191">
+h3{background-color:#990000;color:#fff}. &nbsp;RubyInstaller 1.9.1p243
+
+table{font-size:11px}.
+|_. Date|_. Gem|_. Version|_. RubyGems|_. DevKit|_. OS|_. Status|_. Notes|
+
+
+h3{background-color:#990000;color:#fff}. &nbsp;RubyInstaller 1.9.1p129
 
 table{font-size:11px}.
 |_. Date|_. Gem|_. Version|_. RubyGems|_. DevKit|_. OS|_. Status|_. Notes|
@@ -33,10 +39,10 @@ table{font-size:11px}.
 
 <br>
 
-<!-- Add your results from using OCI 1.8.6 to new rows in the following table -->
+<!-- Add your results from using RubyInstaller 1.8.6 to new rows in the following table -->
 
-<div id="oci186">
-h3{background-color:#990000;color:#fff}. &nbsp;One-Click Installer 1.8.6p368
+<div id="ri186">
+h3{background-color:#990000;color:#fff}. &nbsp;RubyInstaller 1.8.6p368
 
 table{font-size:11px}.
 |_. Date|_. Gem|_. Version|_. RubyGems|_. DevKit|_. OS|_. Status|_. Notes|
