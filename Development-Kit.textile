@@ -1,32 +1,42 @@
-h3. Overview
+h3. DevKit Overview
 
-The "RubyInstaller Devlopment kit":http://rubyforge.org/frs/?group_id=167 is a "MinGW":http://www.mingw.org/ and "MSYS":http://www.mingw.org/wiki/msys based environment for building C extensions.  Rather than having you go to the MinGW site and telling you which packages to install, we've taken the pieces you need and bundled them into a single package.
+The "RubyInstaller Development kit":http://rubyinstaller.org/download.html is a "MinGW":http://www.mingw.org/ and "MSYS":http://www.mingw.org/wiki/msys based environment for building native C extensions for your RubyInstaller environment. It is not a general purpose MSys/MinGW installation.
 
-h3. QuickStart Installation
+Rather than directing you to the MinGW site and telling you which packages to install, we've bundled the required pieces into a single archive so that you can conveniently enable your RubyInstaller installation to build many native C extensions.
 
-To install the Development Kit, you'll need to have "7Zip":http://www.7-zip.org/ installed. 
+h3. Installation Overview
 
-After you've "downloaded":http://rubyforge.org/frs/?group_id=167 and extracted the files, copy the DevKit and bin into your Ruby directory (C:\Ruby for example).  The files in the DevKit's bin directory should be copied into the Ruby's bin directory.  Your ruby directory should then look like this:
+Installing the DevKit is usually a simple two-step process:
 
-<pre><code>        |-- bin
-        |-- devkit
-        |-- include
-        |-- lib
-        `-- share
+# Extract the DevKit contents into your RubyInstaller installation directory
+# Modify DevKit's MSys @/etc/fstab@ configuration file
+
+h3. Installation - Step 1
+
+To install the Development Kit, you'll need to have "7-Zip":http://www.7-zip.org/ installed. 
+
+After you've "downloaded":http://rubyinstaller.org/download.html the DevKit, extract its contents into your RubyInstaller installation directory (@C:\Ruby@ for example).  This process results in the key files from DevKit's @bin@ directory (eg - @gcc.bat@, @make.bat@, @sh.bat@) being extracted into your Ruby installations @bin@ directory and a (potentially partially) configured MSys/MinGW environment. Your RubyInstaller installation directory should now look like:
+
+<pre><code>    |-- bin
+    |-- devkit
+    |-- include
+    |-- lib
+    |-- share
+    |-- INSTALL.txt
 </code></pre>
 
-h3. Details
+h3. Installation - Step 2
 
-If you have ruby installed somewhere other than the default _C:\Ruby_ directory location, you'll need to change @devkit/msys/1.0.11/etc/fstab@ file contents to properly point to the right directories for @/mingw@ and @/usr/local@.  This is usually as easy as replacing the _C:/Ruby_ text with the directory location where you've installed Ruby.
+If you have Ruby installed somewhere other than the default @C:\Ruby@ directory, you'll need to change the @devkit/msys/1.0.11/etc/fstab@ file contents to properly point to the right directories for @/mingw@ and @/usr/local@.  This is usually as easy as replacing the @C:/Ruby@ text within the @fstab@ file with the directory location where you've installed the RubyInstaller.
 
-For example, if you installed Ruby to _D:\ruby19_ you would update your @devkit/msys/1.0.11/etc/fstab@ to look like:
+For example, if you installed RubyInstaller to @D:\ruby19@ you would update your @devkit/msys/1.0.11/etc/fstab@ to look like:
 
 <pre>D:/ruby19/devkit/gcc/3.4.5 /mingw
 D:/ruby19/devkit/msys/1.0.11/usr/local /usr/local
 </pre>
 
-The batch files in @devkit/bin@ allow GCC, make and sh to be used in the extension compilation process without havign to add additional directories into the path.  MsysGit does the same thing with the "git command-line" option.
+The batch files in @devkit/bin@ allow GCC, make and sh to be used in the extension compilation process without having to add additional directories into your PATH.  MsysGit does the same thing with the "git command-line" option.
 
 h3. Potential Issues
 
-Simply having the DevKit installed should allow for many extensions to build without problems.  However, some extensions will require headers and library files to be installed, and still others will need work done to get them to compile under MinGW.
+Simply having the DevKit installed should allow for many native C extensions to build without problems.  However, some extensions may require additional header and library files to also be installed, and still other extensions may need additional work done by the authors in order to get them to compile with the MSys/MinGW based DevKit. If you have problems, please drop us a line at our "RubyInstaller Google Group":http://groups.google.com/group/rubyinstaller
