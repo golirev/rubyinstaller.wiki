@@ -1,0 +1,19 @@
+Here is a list of editors known to have a reasonable experience for authors in windows.  Also lists pros and cons.
+
+h3. Netbeans
+
+Netbeans has an integrated debugger, works in windows.  Somewhat slow and kludgey.
+
+h3. Arcadia
+
+Though still in alpha, this ruby editor works in windows "windows install instructions":http://wiki.github.com/angal/arcadia/windows-users
+pros: written in ruby, has an integrated debugger. cons: still buggy
+
+h3. e-text editor
+
+pros: full featured, compatible with textmate plugins.
+cons: costs $35
+
+h3. 
+
+More are listed "here":http://stackoverflow.com/questions/1013270/developing-in-ruby-on-windows
