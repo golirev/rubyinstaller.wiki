@@ -2,18 +2,42 @@
 
 h3. DevKit Overview
 
-One of the challenges many RubyInstaller for Windows users have is easily using native Ruby extensions from the community such as the "rdiscount":http://rubygems.org/gems/rdiscount or "curb":http://rubygems.org/gems/curb gems. In many cases this isn't an issue because the extension author has provided a binary RubyGem compatible with the MinGW-based RubyInstaller.  In other cases, only the extension source code is available as part of the gem and the user is expected to have a "sane" build environment, typically meaning a system with @make, gcc, sh@ and other typical *nix build tools available.
+One of the challenges many RubyInstaller for Windows users have is easily using native RubyGems from the community such as the "rdiscount":http://rubygems.org/gems/rdiscount or "curb":http://rubygems.org/gems/curb gems. In many cases this isn't an issue because the extension author has provided a binary RubyGem compatible with the MinGW-based RubyInstaller.  In other cases, only the extension source code is available as part of the gem and the user is expected to have a "sane" build environment, typically meaning a system with @make, gcc, sh@ and other typical *nix build tools available.
 
-This expectation of a "sane" build environment is not always the case for Windows users and is the primary reason why the DevKit was created. The DevKit is an easy-to-install and easy-to-use way to quickly set up a "sane" build environment that allows one to painlessly use many of the native Ruby extensions available from the community.
+This expectation of a "sane" build environment is not always the case for Windows users and is the primary reason why the DevKit was created. The DevKit is an easy-to-install and easy-to-use solution for quickly setting up a "sane" build foundation and enabling you to use most of the native RubyGems available from the community.
 
-The DevKit is not only an enabler for using native Ruby extensions, it is also a fundamental part of the how we build MRI Ruby and its required dependencies to deliver the RubyInstallers.  Many community members also use the DevKit as a foundation for building other open source software.
+The DevKit not only allows you to use native RubyGems, it is also a fundamental part of how we build MRI Ruby and the required dependencies needed to deliver the RubyInstaller for Windows.  Additionally, many community members use the DevKit as a foundation for building other native software.
 
 h3. Installation Overview
 
+# Download the self-extracting @DevKit-A.B.C-CCYYMMDD-sfx.exe@ archive
+# Extract the DevKit contents into a directory with no spaces, e.g. - @C:\DevKit@
+# Run the DevKit's install helper to enhance all of your installed Rubies
+
 h3. Installation - Step 1
+
+* The current DevKit is available at the "RubyInstaller download":http://rubyinstaller.org/downloads/ page with older versions available at the "archives":http://rubyinstaller.org/downloads/archives/ page. As backup, you can check our "GitHub downloads":http://github.com/oneclick/rubyinstaller/downloads/ page
 
 h3. Installation - Step 2
 
+h3. Installation - Step 3
+
+* @cd <DEVKIT_INSTALL_DIR>@ from Step 2 above
+* @ruby dk.rb init@ to automagically scan for your installed Rubies
+* edit the generated @config.yml@ file to include any Rubies not automagically discovered
+* @ruby dk.rb review@ to review which of your Rubies will use the DevKit artifacts
+* @ruby dk.rb install@ to enhance your installed Rubies to use the DevKit 
+
 h3. Example Gem Installations using the DevKit
 
+%{color:red;font-weight:bold}TODO% show typical @gem install rdiscount --platform=ruby@ install
+
+%{color:red;font-weight:bold}TODO% show atypical @gem install curb --platform=ruby --with-curb-lib="..." --with-curb-include="..."@ install
+
+%{color:red;font-weight:bold}TODO% show developer @ruby -rdevkit extconf.rb@ install
+
 h3. Next Steps
+
+Now that you've installed the DevKit, you should be able to use many of the native C RubyGems without problems.
+
+However, some extensions may require additional header and library files to also be installed, and still other extensions may need additional work done by the authors in order to get them to compile with the MSys/MinGW based DevKit. If you have problems, please drop us a line at our "RubyInstaller Google Group":http://groups.google.com/group/rubyinstaller
