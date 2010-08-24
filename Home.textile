@@ -2,6 +2,7 @@ Welcome to the One-Click Ruby Installer wiki!
 
     * "Downloads":http://rubyinstaller.org/downloads (preview releases only)
     * "Bug Tracker":http://rubyforge.org/tracker/?atid=715&group_id=167&func=browse
+    * [[Community]]
 
 Our goal, in combination with the official "rubyinstaller.org":http://rubyinstaller.org website, is to provide users and developers working on Windows systems with an easy way to quickly get started using Ruby by providing a Windows installer containing a fully functioning baseline MRI (Matz' Ruby Implementation) "Ruby":http://www.ruby-lang.org/ environment tuned for Windows systems.
 
