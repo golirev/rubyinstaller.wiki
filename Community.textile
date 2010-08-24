@@ -8,4 +8,5 @@
 ** "Luis Lavena":http://blog.mmediasys.com/
 ** "Roger Pack":http://programming-gone-awry.blogspot.com/
 ** "Fabio Akita":http://akitaonrails.com/
+** "Matt Hulse":http://blog.smajn.net/
 ** "The Ruby on Windows blog":http://rubyonwindows.blogspot.com/
