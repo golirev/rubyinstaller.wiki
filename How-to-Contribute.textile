@@ -1,8 +1,10 @@
 You've used the RubyInstaller to get Ruby up and running on your Windows-based system, you love it, and you really want to help keep the RubyInstaller project moving forward.
 
-But you're not quite sure where to start.  Or maybe you only have a teeny bit of time to contribute (aka "Drive-By Contributions").  Or maybe you'd like to contribute some tasty non-code goodies.  Or maybe you'd like to help out with a monetary or other donation.
+But you're not quite sure where to start, or maybe you think the only things to help with are writing boring (au contrair, mon ami) installer code.
 
-Fantastic!  And thanks for your interest in the RubyInstaller and your enthusiasm to jump right in.
+Or maybe you only have a teeny bit of time to contribute (aka "Drive-By Contributions").  Or maybe you'd like to contribute some tasty non-code goodies.  Or maybe you'd like to help out with a monetary or other donation.
+
+Fantastic!  And thanks for your interest in the RubyInstaller and wanting to dive right in.
 
 A good place to start is to browse over the "RubyInstaller TODO List":http://gist.github.com/151832 which contains issues that the core developers believe need to be addressed in a timely manner.  You'll find a mix of easy, medium, and challenging things to sink your teeth into depending upon how much time you have to contribute.
 
@@ -10,7 +12,7 @@ If nothing on the "TODO":http://gist.github.com/151832 list excites you, below a
 
 We accept all contributions covered under the "MIT License":http://opensource.org/licenses/mit-license.php.
 
-Thanks!
+Thanks, and we look forward to you help!
 The RubyInstaller Team
 
 h3. Testing
