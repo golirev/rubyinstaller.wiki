@@ -107,8 +107,8 @@ h4(#mailing_list). Q: Excellent!  What if I want to contribute to the project or
 
 *A:*  We would love to hear from you!  Documentation updates, patches, how you think we can improve the process, and anything else you would like to contribute are all really appreciated, and requested :)
 
-Please join us on the *rubyinstaller-devel* mailing list at:
+Please join us on the *rubyinstaller* group at Google:
 
-"http://rubyforge.org/mailman/listinfo/rubyinstaller-devel":http://rubyforge.org/mailman/listinfo/rubyinstaller-devel
+"http://groups.google.com/group/rubyinstaller":http://groups.google.com/group/rubyinstaller
 
 Please introduce yourself and share with us what you would like to see improved, implemented or fixed.  We are a friendly bunch of users and developers who are deeply passionate about running Ruby on Windows :-)
