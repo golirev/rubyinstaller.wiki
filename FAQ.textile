@@ -1,7 +1,6 @@
 *Q: Using the One-Click Installer (OCI), can I install Ruby 1.8 and 1.9 at the same time?*
 
-*A:* Yes.  By using the OCI, Ruby 1.8 will be installed by default to @C:\Ruby@, while 1.9 will be installed to @C:\Ruby19@. This is by
-design as Ruby 1.8 and 1.9 offer a different API that may interfere with some RubyGems.
+*A:* Yes.  By using the OCI, Ruby 1.8 will be installed by default to @C:\Ruby@, while 1.9 will be installed to @C:\Ruby19@. This is by design as Ruby 1.8 and 1.9 offer a different API that may interfere with some RubyGems.
 
 *Q: Why are the installers are so small?*
 
