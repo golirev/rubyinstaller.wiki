@@ -5,7 +5,7 @@ default since 1.8 and 1.9 offer a different API and will interfere with some Rub
 
 *Q: Why are the installers are so small?*
 
-*A:* Because the installers contain Ruby, the RubyGems package system, and key DLLs required to ensure a usable base Ruby installation.  This baseline Ruby installation enables you to quickly begin developing in Ruby and begin using existing Ruby applications while enabling you to begin customizing your Ruby environment as you see fit.
+*A:* Because the installers contain just the baseline Ruby environment, the RubyGems package system, and key DLLs required to ensure a usable base Ruby installation.  This baseline Ruby installation enables you to quickly begin developing in Ruby and begin using existing Ruby applications while enabling you to begin customizing your Ruby environment as you see fit.
 
 *Q: What happened to all those nice things that the original One-Click Installer (OCI) bundled in for us?*
 
