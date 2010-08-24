@@ -1,0 +1,2 @@
+* "Getting Started With Rails and SQLite3 on Windows":http://blog.mmediasys.com/2009/07/06/getting-started-with-rails-and-sqlite3/ by Luis Lavena
+* "Getting Started With Rails and MySQL on Windows":http://blog.mmediasys.com/2009/07/06/getting-started-with-rails-and-mysql/ by Luis Lavena
