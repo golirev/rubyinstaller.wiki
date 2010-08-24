@@ -1,4 +1,4 @@
-You've used the RubyInstaller to get Ruby up and running on your Windows system, you love it, and you really want to help keep the RubyInstaller project moving forward.
+You've used the RubyInstaller to get Ruby up and running on your Windows-based system, you love it, and you really want to help keep the RubyInstaller project moving forward.
 
 But you're not quite sure where to start.  Or maybe you only have a teeny bit of time to contribute.  Or maybe you'd like to contribute some tasty non-code goodies.  Or maybe you'd like to help out with a monetary or other donation.
 
@@ -14,7 +14,7 @@ h3. Testing
 
 h3. Mailing List Participation
 
-h3. Guerrilla Marketing
+h3. Grass Roots Marketing
 
 h3. Documentation Wrangling
 
@@ -26,6 +26,6 @@ h3. UI &amp; Graphics
 
 h3. Donations
 
-h3{color:#990000}. &lt; Your Cool Idea Here &gt;
+h3{color:#990000}. &lt;&#37;= %{font-family: monospace}your_ideas.each { |i| i.share }% &#37;&gt;
 
 If none of these ideas seems to grab your interest or you have other ideas for contributing, join our mailing list over at the "RubyInstaller Google Group":http://groups.google.com/group/rubyinstaller and drop us a line as to what you're thinking.  If you would like to first share your idea offlist, please sign in to the "RubyInstaller Google Group":http://groups.google.com/group/rubyinstaller click on the *Members* link  and send an email to any one of the group's *Manager's* or *Owner*.
