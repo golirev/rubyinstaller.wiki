@@ -2,6 +2,12 @@ Hey!, designers that want to participate on the "Help One-Click Ruby Installer t
 
 h2. Proposals:
 
+h3. Ben Alpert
+
+I designed and implemented a solution in HTML and CSS based on the colors found in the official _ruby-lang.org_ website. Unlike the other designers, I tried to give my design a very accessible, human feel so that prospective users aren't scared off by a fancy enterprise look. Since I already implemented the web code, little work will be needed to integrate it with Radiant if my design is chosen.
+
+You can view the design "on my website":http://spicyj.pers0nal.info/ri/ (note that both the Get Help and Contribute pages have been written and have content, but the Knowledge Base page includes only placeholder text to illustrate the layout).
+
 h3. Silviu Postavaru
 
 I wrote about the process "here":http://bellowingandgroaning.com/articles/4-ruby-installer-design-proposal
