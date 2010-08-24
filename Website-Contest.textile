@@ -1,1 +1,9 @@
 Hey!, designers that want to participate on the "Help One-Click Ruby Installer to get a New Home!":http://pledgie.com/campaigns/4435 , please feel free to add your own creations here (using textile images). Good luck!
+
+h2. Proposals:
+
+h3. Silviu Postavaru
+
+I write about the process and decisions "here":http://bellowingandgroaning.com/articles/4-ruby-installer-design-proposal
+
+The proposal is a webby generated page(haml + sass) and can be seen "here":http://bellowingandgroaning.com/clients/roci/index.html
