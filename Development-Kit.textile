@@ -37,6 +37,15 @@ D:/ruby19/devkit/msys/1.0.11/usr/local /usr/local
 
 The batch files in @<INSTALL_DIR>/bin@ allow GCC, make and sh to be used in the extension compilation process without having to add additional directories into your PATH.  MsysGit does the same thing with the "git command-line" option.
 
+You can check if you have your path setup by running this command:
+
+<pre>
+C:\installs\devkit-3.4.5r3-20091110\bin>sh which autoconf
+/usr/local/bin/autoconf
+</pre>
+
+(it should say /usr/local/bin/autoconf).  If it says nothing then your paths aren't setup right.
+
 h3. Potential Issues
 
 Simply having the DevKit installed should allow for many native C extensions to build without problems.  However, some extensions may require additional header and library files to also be installed, and still other extensions may need additional work done by the authors in order to get them to compile with the MSys/MinGW based DevKit. If you have problems, please drop us a line at our "RubyInstaller Google Group":http://groups.google.com/group/rubyinstaller
