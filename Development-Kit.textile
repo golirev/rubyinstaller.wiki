@@ -21,13 +21,13 @@ h3. Requirements
 h3. Installation Overview
 
 # Download the self-extracting @DevKit-A.B.C-CCYYMMDD-sfx.exe@ archive.
-# Extract the DevKit contents into a directory with no spaces, e.g. - @C:\DevKit@
+# Extract the DevKit contents into a directory with no spaces, e.g. - @C:\DevKit@.
 # Run the DevKit's @dk.rb@ install helper script to enhance your installed Rubies.
 # Run the @gem install rdiscount --platform=ruby@ smoke test.
 
 h3. Installation - Step 1
 
-* The current DevKit is available at the "RubyInstaller download":http://rubyinstaller.org/downloads/ page with older versions available at the "archives":http://rubyinstaller.org/downloads/archives/ page. As backup, check our "GitHub downloads":http://github.com/oneclick/rubyinstaller/downloads/ page
+* The current DevKit is available at the "RubyInstaller download":http://rubyinstaller.org/downloads/ page with older versions available at the "archives":http://rubyinstaller.org/downloads/archives/ page. As backup, check our "GitHub downloads":http://github.com/oneclick/rubyinstaller/downloads/ page.
 
 h3. Installation - Step 2
 
@@ -49,9 +49,9 @@ h3. Example Native RubyGem Installations using the DevKit
 
 Once you've installed the DevKit you'll discover there are but a few different types of native installation scenarios to deal with.
 
-* The Typical Install Scenario - most of the native RubyGems you're likely to encounter can be installed by running something similar to @gem install bson_ext --platform=ruby@. It's crucial that you include the @--platform=ruby@ option to force RubyGems to build the native Gem rather than potentially installing an incorrect binary gem.
+* The Typical Install Scenario - most of the native RubyGems you're likely to encounter can be installed by running something similar to @gem install bson_ext --platform=ruby@. It's crucial that you include the @--platform=ruby@ option to force RubyGems to build the native gem rather than potentially installing an incorrect binary gem.
 
-* The Manual Install Scenario - sometimes a native RubyGem requires additional artifacts to be already installed on your system and usable.  One such gem is "curb":http://rubygems.org/gems/curb which requires the native header and library files in order be built and installed.  In this scenario you need to manually tell RubyGems where to find those headers and library files by using a command similar to @gem install curb --platform=ruby -- --with-curb-lib="C:\curl\bin" --with-curb-include="C:\curl\include"@.
+* The Manual Install Scenario - sometimes a native RubyGem requires additional artifacts to be already installed on your system and usable.  One such gem is "curb":http://rubygems.org/gems/curb/ which requires "curl's":http://curl.haxx.se/ native header and library files in order be built and installed.  In this scenario you need to manually tell RubyGems where to find those headers and library files by using a command similar to @gem install curb --platform=ruby -- --with-curb-lib="C:\curl\bin" --with-curb-include="C:\curl\include"@.
 
 * The Hacky Developer Scenario - a developer building native gems wants to be able to quickly test that their @extconf.rb@ file used to create a @Makefile@ for the native library works correctly. To shorten the development cycle, the DevKit enables the developer to run @ruby -rdevkit extconf.rb@.
 
