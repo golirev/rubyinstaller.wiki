@@ -43,7 +43,7 @@ h3. Installation - Step 3
 h3. Installation - Step 4
 
 * @cd <DEVKIT_INSTALL_DIR>@ from Step 3 above.
-* @ruby dk.rb init@ to automagically scan for your installed Rubies.
+* @ruby dk.rb init@ to attempt to detect your installed Rubies (only those installed by a RubyInstaller package are detected at present).
 * edit the generated @config.yml@ file to include installed Rubies not automagically discovered.
 * @ruby dk.rb review@ to review the list of Rubies to be enhanced to use the DevKit.
 * finally, @ruby dk.rb install@ to DevKit enhance your installed Rubies. This step installs (or updates) an @operating_system.rb@ file into the relevant directory needed to implement a RubyGems @pre_install@ hook and a @devkit.rb@ helper library file into @<RUBY_INSTALL_DIR>\lib\ruby\site_ruby@.
