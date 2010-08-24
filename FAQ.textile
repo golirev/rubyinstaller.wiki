@@ -36,11 +36,11 @@ h4(#dual_install). Q: Using the RubyInstaller, can I install Ruby 1.8 and 1.9 at
 
 h4(#small_install). Q: Why are the installers are so small?
 
-*A:* Because the installers contain just the baseline Ruby environment, the RubyGems package system, and key DLLs required to ensure a usable baseline Ruby installation.  This baseline Ruby installation enables you to quickly begin developing in Ruby, to quickly begin using existing Ruby applications while enabling you to customize your Ruby environment for your unique needs.
+*A:* Because the installers contain just the baseline Ruby environment, the RubyGems package system, key DLLs required to ensure a usable baseline Ruby installation, and important Ruby documentation.  This baseline Ruby installation enables you to quickly begin developing in Ruby and to quickly begin using existing Ruby applications while enabling you to customize your Ruby environment for your unique needs.
 
-h4(#uninstall_chum). Q: When I uninstalled the RubyInstaller provided Ruby, I saw that there were some leftover files in the installation directory.  Did RubyInstaller uninstall incorrectly?  Did I do something wrong?  Should I file a bug?
+h4(#uninstall_chum). Q: When I uninstalled the RubyInstaller, I saw that there were some leftover files in the installation directory.  Did the RubyInstaller uninstall incorrectly?  Did I do something wrong?  Should I file a bug?
 
-*A:* Not to worry, you did nothing wrong and there's no need to file a bug report.  The RubyInstaller uninstalled correctly as we built the RubyInstaller to uninstall only the files it originally installed.  Any leftover files in the installation directory are most likely due to customizations you made to your RubyInstaller provided Ruby environment.  We do not want the RubyInstaller assuming it should delete any of your customizations.
+*A:* Not to worry, you did nothing wrong and there's no need to file a bug report.  The RubyInstaller uninstalled correctly as we built the RubyInstaller to uninstall only the files it originally installed.  Any leftover files in the installation directory are most likely due to customizations you made to your RubyInstaller-provided Ruby environment.  We do not want the RubyInstaller assuming it should delete any of your customizations.
 
 For example, imagine that you've modified your Ruby installation with a few of your favorite RubyGems via @gem install rake treetop sinatra haml amalgalite sequel@ and you've also created a super cool executable Ruby script that automates away much of your daily monkey work.  You've also just found out that a new version of the RubyInstaller is available with the latest and greatest Ruby bug fixes and you'd like to upgrade it, but *do not* want to go through the hassle of reinstalling all of your RubyGems or losing your super cool Ruby automation script.
 
@@ -50,17 +50,17 @@ However, if you discover that RubyInstaller is not behaving as described, please
 
 h4(#bundled_short). Q: What happened to all those nice things that the original One-Click Installer (OCI) bundled in for us?
 
-*A:* The not-so-short answer is that while many of the original packages are no longer pre-installed by the new RubyInstaller's, we believe we've integrated the right amount of core features while enabling you to easily add additional capabilities that you may need by utilizing the proven RubyGems packaging system.  As always, there's a longer answer :)
+*A:* The not-so-short answer is that while many of the original packages are no longer pre-installed by the new RubyInstaller, we believe we've integrated just the right amount of core features while enabling you to easily add additional capabilities that you may need by utilizing the proven RubyGems packaging system.  As always, there's a longer answer :)
 
 h4(#bundled_long). Q: OK, I get the short answer.  But I really want to know why on earth you didn't bundle all the goodies that the original OCI included?
 
 *A:* This version of Ruby has been built with MinGW (GCC), not the 12 year old compiler in Visual Studio version (VC6) used by the original One-Click Installer.
 
-In the original installers, lot of gems and packages where bundled.  Some of those packages haven't been updated in years, some of the packages don't appear to regularly maintained, and some of the packages lack the tests and testing tools needed to ensure they work as expected with this version of Ruby.
+In the original installers, lot of gems and packages where bundled.  Some of those packages have not been updated in years, some of the packages do not appear to regularly maintained, and some of the packages lack the tests and testing tools needed to ensure they work as expected with this version of Ruby.
 
-Instead of investing the RubyInstaller Team's limited time on fixing those packages, we decided to invest our time improving the overall user experience on Windows by focusing on providing a solid Ruby installation for you to build upon based upon your unique needs.
+Instead of investing the RubyInstaller Team's limited time on fixing those packages, we decided to focus on improving the overall user experience on Windows-based systems by providing a rock-solid Ruby baseline installation from which you can build upon based upon your unique needs.
 
-We acknowledge some gems will not work, and some others will not install. That's why we are providing a Development Kit (DevKit) to ease the process of rebuilding the gems for your Ruby installation.  The DevKit contains the needed tools to compile or successfully install gems that are not ready for this version of Ruby.
+We acknowledge that some gems will not work, and some others will not install. That's why we are providing a Development Kit (DevKit) to ease the process of rebuilding the gems for your Ruby installation.  The DevKit contains the needed tools to compile or successfully install gems that are not ready for this version of Ruby.
 
 We plan to offer the DevKit as a gem in the near future.  Please stay tuned for more info.
 
@@ -73,7 +73,7 @@ h4(#work_now). Q: Got it, but what if I want those gems to work right now?
 
 h3={background-color:#999;color:#fff}. Development and Contributing
 
-h4(#diy_gem). Q: I've tried to contact the gem author and she said she doesn't have a Windows system on which to build a binary gem for me.
+h4(#diy_gem). Q: I've tried to contact the gem author and she said she doesn't have a Windows-based system on which to build a binary gem for me.
 
 *A:* That's understandable. We can't force everyone to get a Windows license, a virtual machine and take the time to develop and release Windows binaries of those gems.
 
@@ -97,7 +97,7 @@ Locating and installing the correct versions of these missing components can be 
 
 h4(#ms_mri). Q: Now that Microsoft is providing its free Visual C++ Express editions and including build tools such as cl, link, nmake, etc as part of the Windows SDK (as of mid-2009), why can't I just download the MRI binary and Visual C++ Express and start developing?  Why would I want a MinGW-based implementation?
 
-*A:* working...
+*A:* _working..._
 
 h4(#bug_submit). Q: Cool, I'm going to test it!  What do I do if I find a bug?
 
