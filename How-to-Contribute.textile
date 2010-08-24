@@ -17,6 +17,16 @@ The RubyInstaller Team
 
 h3. Testing
 
+You love a challenge.  You love to roll up your sleeves, jump in, and see if the code really does what it thinks it can do.  You love to try to make the code fall down and then figure out how to get it standing again.  You love some of the cool Ruby test tools like "Cucumber":http://cukes.info/ and "RSpec":http://rspec.info/
+
+Where have you been all our life!
+
+Even though we're continually trying to improve our testing, we know we can't think of every situation in which you'd like to use RubyInstaller.  That's where you come in.  Put it through its paces in your unique environment and let us know over at the "RubyInstaller Google Group":http://groups.google.com/group/rubyinstaller if something doesn't look quite right.
+
+Maybe you discovered a bug in the RubyInstaller distribution.  Maybe you discovered a bug in the very core of MRI Ruby.  Or maybe you've discovered a configuration issue with your specific setup.  Either way, we'd like to help you figure it out and we appreciate that you've taken the time to test out the RubyInstaller.
+
+Your testing is very important for not only the health of the RubyInstaller project, but also the health and vibrancy of MRI Ruby on Windows.
+
 h3. Mailing List Participation
 
 h3. Grass Roots Marketing
