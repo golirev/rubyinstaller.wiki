@@ -1,16 +1,18 @@
 h3. DevKit Overview
 
-The DevKit is a toolkit that makes it easy to build and use native C extensions such as RDiscount and RedCloth for Ruby on Windows. Instructions for using the legacy DevKit are available at [[Development Kit (legacy)]]
+The DevKit is a toolkit that makes it easy to build and use native C extensions such as RDiscount and RedCloth for Ruby on Windows.
+
+Simply download, double-click, choose an installation directory, run the simple Ruby install script and you're ready to start using native Ruby extensions.
 
 h3. DevKit Background
 
-One of the challenges many Ruby for Windows users have is how to easily use the native RubyGems from the community such as the "rdiscount":http://rubygems.org/gems/rdiscount/ or "curb":http://rubygems.org/gems/curb/ gems. In many cases this isn't an problem for RubyInstaller users because the extension author has provided a binary gem compatible with the MinGW-based RubyInstaller.  In other cases, only the extension source code is available as part of the gem and the user is expected to have a "sane" build environment, typically meaning a system with @make, gcc, sh@ and other typical *nix build tools available.
+One of the challenges many Ruby on Windows users have is how to easily use native RubyGems from the community such as the "rdiscount":http://rubygems.org/gems/rdiscount/ or "curb":http://rubygems.org/gems/curb/ gems. In many cases this isn't a problem because the extension author has provided a binary gem compatible with the users Ruby environment. In other cases, only the extension source code is available in the gem and the user is expected to have a "sane" environment installed and configured in order to build and use the native gem. "Sane" environment is typically means a system with @make, gcc, sh@ and similar *nix build tools installed.
 
-This expectation of a "sane" build environment is not always the case for Windows users and is the primary reason why the DevKit was created. The DevKit is an easy-to-install and easy-to-use solution for quickly setting up a "sane" build foundation and enabling you to use most of the native RubyGems available from the community.
+This expectation of a "sane" build environment is not always true for Windows users and is the primary reason why the DevKit was created. The DevKit, based upon MSYS and MinGW components, is an easy-to-install and easy-to-use solution for quickly setting up a "sane" build environment, enabling you to use most native RubyGems developed by the Ruby community.
 
-The DevKit not only allows you to use native RubyGems, it is also a fundamental part of how we build MRI Ruby and the required dependencies needed to deliver the RubyInstaller for Windows.  Additionally, many community members use the DevKit as a foundation for building other native software.
+We also use the DevKit internally for the RubyInstaller project.  We use the DevKit to build MRI Ruby and the required dependencies needed to deliver the RubyInstaller for Windows.  Many community members also use the DevKit as their "foundation" toolkit for building other native software.
 
-Currently the DevKit is available for download as a self-extracting archive and a Windows installer is being planned. Simply download, double-click, choose an installation directory, and run the simple Ruby installation helper script.
+Currently the DevKit is available for download as a self-extracting archive with a Windows installer in development.
 
 h3. Requirements
 
