@@ -5,15 +5,15 @@ default since 1.8 and 1.9 offer a different API and will interfere with some Rub
 
 *Q: Why are the installers are so small?*
 
-*A:* Because the installers contain just the baseline Ruby environment, the RubyGems package system, and key DLLs required to ensure a usable base Ruby installation.  This baseline Ruby installation enables you to quickly begin developing in Ruby and begin using existing Ruby applications while enabling you to begin customizing your Ruby environment as you see fit.
+*A:* Because the installers contain just the baseline Ruby environment, the RubyGems package system, and key DLLs required to ensure a usable base Ruby installation.  This baseline Ruby installation enables you to quickly begin developing in Ruby, to quickly begin using existing Ruby applications while enabling you to customize your Ruby environment for your unique needs.
 
 *Q: What happened to all those nice things that the original One-Click Installer (OCI) bundled in for us?*
 
-*A:* The not-so-short answer is that while many of the original packages are no longer pre-installed by the new One-Click Installers, we believe we've bundled in the right amount of core capabilities while enabling you to easily add any additional capabilities you may need by utilizing the proven RubyGems packaging system.  As always, there's a longer answer :)
+*A:* The not-so-short answer is that while many of the original packages are no longer pre-installed by the new One-Click Installers, we believe we've integrated the right amount of core capabilities while enabling you to easily add additional capabilities you may need by utilizing the proven RubyGems packaging system.  As always, there's a longer answer :)
 
 *Q: OK, I get the short answer.  But I really want to know why on earth you didn't bundle all the goodies that the original OCI included?*
 
-*A:* This version of Ruby has been built with MinGW (GCC), not Visual Studio (VC6) while the original One-Click Installers used VC6, a 12 year old compiler.
+*A:* This version of Ruby has been built with MinGW (GCC), not the 12 year old compiler in Visual Studio version (VC6) used by the original One-Click Installer.
 
 In the original installers, lot of gems and packages where bundled.  Some of those packages haven't been updated in years, some of the packages don't appear to regularly maintained, and some of the packages lack the tests and testing tools needed to ensure they work as expected with this version of Ruby.
 
@@ -53,7 +53,7 @@ There are already plenty of other gem authors using rake-compiler, so please giv
 
 *Q: Excellent!  What if I want to contribute to the project or just have a suggestion?*
 
-*A:*  We would love to hear from you!  Documentation updates, patches, how you think we can improve the process, and anything else you would like to contribute are all really appreciated, and requested :)  Please join us at rubyinstaller-devel mailing list:
+*A:*  We would love to hear from you!  Documentation updates, patches, how you think we can improve the process, and anything else you would like to contribute are all really appreciated, and requested :)  Please join us on the *rubyinstaller-devel* mailing list at:
 
 "http://rubyforge.org/mailman/listinfo/rubyinstaller-devel":http://rubyforge.org/mailman/listinfo/rubyinstaller-devel
 
