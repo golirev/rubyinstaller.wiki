@@ -1,0 +1,11 @@
+* "Mailing lists":http://rubyforge.org/mail/?group_id=167
+
+* "The RubyInstaller wiki":http://wiki.github.com/oneclick/rubyinstaller
+
+* "Twitter":http://search.twitter.com/search?q=rubyinstaller
+
+* Blogs
+** "Luis Lavena":http://blog.mmediasys.com/
+** "Roger Pack":http://programming-gone-awry.blogspot.com/
+** "Fabio Akita":http://akitaonrails.com/
+** "The Ruby on Windows blog":http://rubyonwindows.blogspot.com/
