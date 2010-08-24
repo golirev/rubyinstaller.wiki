@@ -2,6 +2,12 @@ Hey!, designers that want to participate on the "Help One-Click Ruby Installer t
 
 h2. Proposals:
 
+h3. Thuva Tharma
+
+You can see my submission "here":http://www.webability.ca/previews/ruby_installer/layout_one_preview.gif
+
+I found out about this contest a little late. I only had time to work on the homepage mockup. I focused most of my energy on organizing the content in the simplest way I could. I hope that the community likes the end result.
+
 h3. Ben Alpert
 
 I designed and implemented a solution in HTML and CSS based on the colors found in the official _ruby-lang.org_ website. Unlike the other designers, I tried to give my design a very accessible, human feel so that prospective users aren't scared off by a flashy page that seems to be selling a product. Since I already implemented the web code using the flexible YUI grids system, it renders quite nicely cross-browser (tested in Chrome, Safari, Firefox, and IE!), little work will be needed to finalize it and integrate it with Radiant if my design is chosen.
