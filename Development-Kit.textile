@@ -8,11 +8,12 @@ To install the devkit, you'll need to have "7Zip":http://www.7-zip.org/ installe
 
 After you've "downloaded":http://rubyinstaller.org/downloads/devkit-3.4.5r3-20090411.7z and extracted the files, copy devkit and bin into your Ruby directory (C:\Ruby for example).  The files in the devkit's bin directory should be copied into the Ruby's bin directory.  Your ruby directory should then look like this:
 
-|-- bin
-|-- devkit
-|-- include
-|-- lib
-`-- share
+<pre><code>        |-- bin
+        |-- devkit
+        |-- include
+        |-- lib
+        `-- share
+</code></pre>
 
 h3. Details
 
