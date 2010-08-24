@@ -36,6 +36,13 @@ h3. Example Gem Installations using the DevKit
 
 %{color:red;font-weight:bold}TODO% show developer @ruby -rdevkit extconf.rb@ install
 
+h3. Building the DevKit
+
+As the DevKit is a fundamental part of the RubyInstaller build recipes, you can always build your own DevKit by simply:
+
+# @git clone git://github.com/oneclick/rubyinstaller.git@
+# @rake devkit sfx=1@
+
 h3. Next Steps
 
 Now that you've installed the DevKit, you should be able to use many of the native C RubyGems without problems.
