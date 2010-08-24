@@ -4,7 +4,7 @@ h2. Proposals:
 
 h3. Thuva Tharma
 
-You can see my submission "here":http://www.webability.ca/previews/ruby_installer/layout_one_preview.gif
+You can see my submission "here":http://www.webability.ca/previews/ruby_installer/layout_one_preview.gif.
 
 I found out about this contest a little late. I only had time to work on the homepage mockup. I focused most of my energy on organizing the content in the simplest way I could. I hope that the community likes the end result.
 
