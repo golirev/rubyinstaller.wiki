@@ -1,5 +1,6 @@
 h2{color:#990000}. General FAQs
 
+* "What are goals of this project?":#goals
 * "Can I install both Ruby 1.8 and Ruby 1.9?":#dual_install
 * "Why are the installers so small?":#small_install
 * "Why do I have leftover files after uninstalling?":#uninstall_chum
@@ -10,11 +11,24 @@ h2{color:#990000}. General FAQs
 h2{color:#990000}. Development and Contributing FAQs
 
 * "I've contacted the gem author but she can't build me a Windows binary gem. What now?":#diy_gem
+* "Why can't I just download a binary Ruby distribution from the main ruby lang site?":#mri_binary
+* "I've got a lot of time on my hands. Why can't I download the free Microsoft tools and a binary Ruby distribution from the main ruby lang site instead of the One-Click Installer?":#ms_mri
 * "I think I've found a bug.  Where do I submit it?":#bug_submit
 * "Where do I go to contribute or make a suggestion?":#mailing_list
 
 
-h3={background-color:#F0F0F0}. General
+h3={background-color:#999999;color:#FFFFFF}. General
+
+h4(#goals). Q: What are the goals of this project?  Why does this project exist?
+
+*A:* The One-Click Ruby Installer project aims to provide developers working on Windows systems with a quick and easy way to begin developing with Ruby using an MRI-based (Matz' Ruby Implementation) environment while enabling enhancements through Ruby's standard RubyGems packaging system.
+
+Specifically, the goals of the One-Click Ruby Installer are:
+
+# Provide a easy to use Windows installer for quickly and painlessly installing a fully functioning baseline MRI Ruby environment on Windows platforms.
+# Provide an optional development kit for those interested in building mswin32-compatible Ruby extensions natively on Windows platforms using a MSys/MinGW based toolchain.
+# Provide a build environment via this project and complementary projects like "rake-compiler":http://github.com/luislavena/rake-compiler/tree/master to help developers easily build Ruby and Ruby C extensions from source code.
+# Add value to the growing community of Windows-based Ruby developers by providing a place that summarizes the hard won lessons and issues with building Ruby and Ruby C extensions natively on Windows.
 
 h4(#dual_install). Q: Using the One-Click Installer (OCI), can I install Ruby 1.8 and 1.9 at the same time?
 
@@ -57,7 +71,7 @@ h4(#work_now). Q: Got it, but what if I want those gems to work right now?
 *A:* If those gems don't work out of the box with Development Kit installed, please contact the gem author and make them aware of this compatibility issue with their gem.
 
 
-h3={background-color:#F0F0F0}. Development and Contributing
+h3={background-color:#999999;color:#FFFFFF}. Development and Contributing
 
 h4(#diy_gem). Q: I've tried to contact the gem author and she said she doesn't have a Windows system on which to build a binary gem for me.
 
@@ -74,6 +88,14 @@ With this tool the gem authors can compile and build gems for Windows users from
 There are already plenty of other gem authors using rake-compiler, so please give the following link to the gem author so they can take a look to those implementations for examples of how they might use rake-compiler to update their gems.
 
 "http://wiki.github.com/luislavena/rake-compiler/projects-using-rake-compiler":http://wiki.github.com/luislavena/rake-compiler/projects-using-rake-compiler
+
+h4(#mri_binary). Q: I understand the project goals, but why can't I simply download the latest MRI binary mswin distribution from "ruby lang":ftp://ftp.ruby-lang.org/pub/ruby/binaries/mswin32/ and start developing?
+
+*A:* working...
+
+h4(#ms_mri). Q: Now that Microsoft is providing its free Visual C++ Express editions and including build tools such as cl, link, nmake, etc as part of the Windows SDK (as of mid-2009), why can't I just download the MRI binary and Visual C++ Express and start developing?  Why would I want a MinGW-based implementation?
+
+*A:* working...
 
 h4(#bug_submit). Q: Cool, I'm going to test it!  What do I do if I find a bug?
 
