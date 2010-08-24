@@ -158,7 +158,7 @@ h4(#bug_submit). Q: Cool, I'm going to test it!  What do I do if I find a bug?
 
 *A:* Please submit any bugs you find to the RubyForge bug tracker at:
 
-"http://rubyforge.org/tracker/?group_id=167":http://rubyforge.org/tracker/?group_id=167
+"RubyInstaller GitHub Issues tracker":http://github.com/oneclick/rubyinstaller/issues
 
 h4(#mailing_list). Q: Excellent!  What if I want to contribute to the project or just have a suggestion?
 
