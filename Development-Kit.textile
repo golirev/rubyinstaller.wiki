@@ -33,7 +33,7 @@ h3. Installation - Step 1
 
 h3. Installation - Step 2
 
-* Left double-click the self-extracting executable downloaded from Step 1 and choose a directory (without spaces) to install the DevKit artifacts into. For example, @C:\DevKit@. In the instructions that follow, the directory that you selected is identified as @<DEVKIT_INSTALL_DIR@.
+* Left double-click the self-extracting executable downloaded from Step 1 and choose a directory (without spaces) to install the DevKit artifacts into. For example, @C:\DevKit@. In the instructions that follow, the directory that you selected is identified as @<DEVKIT_INSTALL_DIR>@.
 
 h3. Installation - Step 3
 
