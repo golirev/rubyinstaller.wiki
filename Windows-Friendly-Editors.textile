@@ -11,9 +11,13 @@ pros: written in ruby, has an integrated debugger. cons: still buggy
 
 h3. e-text editor
 
-pros: full featured, compatible with textmate plugins.
+pros: full featured, compatible with textmate plugins (though you're forced to use the cygwin version of ruby for running ruby files)
 cons: costs $35
+"some instructions":http://akitaonrails.com/2009/1/13/the-best-environment-for-rails-on-windows
 
-h3. 
+h3. rubymine
 
-More are listed "here":http://stackoverflow.com/questions/1013270/developing-in-ruby-on-windows
+pros: has ruby refactoring, intelligent tab completion
+cons: costs $79 (free for open source)
+
+More are listed "here":http://stackoverflow.com/questions/1013270/developing-in-ruby-on-windows and "here":http://ifakedit.com/log/2006/01/17/best-ideeditor-for-ruby-on-rails
