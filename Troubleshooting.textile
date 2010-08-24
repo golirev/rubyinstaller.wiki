@@ -1,0 +1,11 @@
+Having a problem when installing or using RubyInstaller? Life is full of _glitches_ and _details_, hehehe.
+
+Here you could find a list of the common issues some users experienced and some guidance to help solve them. Please feel free to add your own experiences and resolutions!
+
+h3. When compiling gems, it complained about missing ruby.h file
+
+We discover that under some scenarios, users that previously had Cygwin installed in the system are affected during installation of gems that require compilation.
+
+Please check that no leftover of your cygwin install remains in your home directory, specially any @.bash_profile@ or @.bashrc@ file.
+
+You can read more about this issue on "this thread":http://groups.google.com/group/rubyinstaller/browse_thread/thread/4a9d77a26b8c55aa
