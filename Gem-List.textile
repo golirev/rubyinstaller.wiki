@@ -8,5 +8,5 @@ Not working:
 Known to work via local compiling
 
 * json
-* mysql 2.8.1
+* mysql 2.8.1 (ok it's not actually a gem--see compile notes on the [[tutorials]] site).
 * eventmachine
