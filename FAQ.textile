@@ -89,9 +89,11 @@ There are already plenty of other gem authors using rake-compiler, so please giv
 
 "http://wiki.github.com/luislavena/rake-compiler/projects-using-rake-compiler":http://wiki.github.com/luislavena/rake-compiler/projects-using-rake-compiler
 
-h4(#mri_binary). Q: I understand the project goals, but why can't I simply download the latest MRI binary mswin distribution from "ruby lang":ftp://ftp.ruby-lang.org/pub/ruby/binaries/mswin32/ and start developing?
+h4(#mri_binary). Q: I understand the project goals, but why can't I simply download the latest MRI binary distributions for Windows from "ruby-lang.org":http://www.ruby-lang.org/en/downloads/?
 
-*A:* working...
+*A:* The binary packages for Windows found on "ruby-lang.org":http://www.ruby-lang.org/en/downloads/ lack several key components, such as OpenSSL, Zlib and Readline, which results in a broken experience for users trying install these binary distributions out-of-the-box. To compound the issue, other extensions are built-in, but lack essential bindings such as Tk and gdbm. 
+
+Locating and installing the correct versions of these missing components can be tricky; RubyInstaller seeks to alleviate these difficulties and make the installation process dead-simple by providing everything you need to get started in one straightforward installation package.
 
 h4(#ms_mri). Q: Now that Microsoft is providing its free Visual C++ Express editions and including build tools such as cl, link, nmake, etc as part of the Windows SDK (as of mid-2009), why can't I just download the MRI binary and Visual C++ Express and start developing?  Why would I want a MinGW-based implementation?
 
