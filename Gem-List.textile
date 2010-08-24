@@ -1,11 +1,37 @@
-Here's a list of compatible and incompatible gems with mingw + the devkit:
+This page summarizes some of the RubyGems (using native C-based extensions) various community members have found to be compatible or incompatible with One-Click Installer based Ruby environments using the MSys/MinGW based Development Kit (DevKit), both available at "rubyinstaller.org":http://rubyinstaller.org/downloads/.
 
-Not working: 
+If you have good experiences with other RubyGems on an OCI Ruby environment, please let us know by contributing to the following summaries.
 
+If you find that a specific RubyGem *doesn't work*, please drop us a line on the "mailing list":http://rubyforge.org/mailman/listinfo/rubyinstaller-devel before updating the summaries.  We may just be able to help you solve the issue, or help confirm that it's a real issue.
+
+Thanks!
+
+
+<!-- Add your results from using OCI 1.9.1 to rows in the following table -->
+
+<div id="oci191">
+h3{background-color:#990000;color:#fff}. &nbsp;One-Click Installer 1.9.1p129
+
+table{font-size:11px}.
+|_. Date|_. Gem|_. Version|_. RubyGems|_. DevKit|_. OS|_. Status|_. Notes|
+|7/6/09|MySQL|5.0.83|1.3.4|3.4.5|Vista|OK|source install, see [[tutorials]]|
+|7/15/09|json|??|??|??|??|OK||
+|7/17/09|RedCloth|4.2.2|1.3.4|3.4.5|WinXP Home|OK||
+</div>
+
+
+<!-- Add your results from using OCI 1.8.6 to rows in the following table -->
+
+<div id="oci186">
+h3{background-color:#990000;color:#fff}. &nbsp;One-Click Installer 1.8.6p368
+
+table{font-size:11px}.
+|_. Date|_. Gem|_. Version|_. RubyGems|_. DevKit|_. OS|_. Status|_. Notes|
+|??|eventmachine|??|??|??|??|??|use @gem install --platform=mswin32@|
+</div>
+
+<br>
+<hr>
+
+h4{color:#990000}. Additional Notes
 * RubyInline. Known to not work, though this "fork":http://github.com/rogerdpack/rubyinline/tree/master does: gem install rogerdpack-RubyInline
-* eventmachine: on 1.8 can run gem install eventmachine --platform=mswin32
-
-Known to work via local compiling
-
-* json
-* mysql 2.8.1 (ok it's not actually a gem--see compile notes on the [[tutorials]] site).
