@@ -2,7 +2,9 @@ Having a problem when installing or using RubyInstaller? Life is full of _glitch
 
 Here you could find a list of the common issues some users experienced and some guidance to help solve them. Please feel free to add your own experiences and resolutions!
 
-h3. When compiling gems, it complained about missing ruby.h file
+* "missing @ruby.h@ file":#ruby_h
+
+h3(#ruby_h). When compiling gems, it complained about missing ruby.h file
 
 We discover that under some scenarios, users that previously had Cygwin installed in the system are affected during installation of gems that require compilation.
 
