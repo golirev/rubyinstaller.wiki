@@ -19,7 +19,7 @@ h3. Testing
 
 You love a challenge.  You love to roll up your sleeves, jump in, and see if the code really does what it thinks it can do.  You love to try to make the code fall down and then figure out how to get it standing again.  You love some of the cool Ruby test tools like "Cucumber":http://cukes.info/ and "RSpec":http://rspec.info/
 
-Where have you been all our life!
+Where have you been all our life!?
 
 Even though we're continually trying to improve our testing, we know we can't think of every situation in which you'd like to use RubyInstaller.  That's where you come in.  Put it through its paces in your unique environment and let us know over at the "RubyInstaller Google Group":http://groups.google.com/group/rubyinstaller if something doesn't look quite right.
 
@@ -42,6 +42,12 @@ Part of keeping a project vibrant is to ensure that bugs are made visible, that 
 We use the "RubyInstaller Tracker":http://rubyforge.org/tracker/?group_id=167 to track and prioritize confirmed RubyInstaller bugs and feature requests.
 
 h3. Contributing Code
+
+To continue baking up our tasty "installers":http://rubyforge.org/frs/?group_id=167 and "7-Zip":http://www.7-zip.org/ treats for Ruby on Windows users, we're always looking for better build recipes.
+
+If you like coding in Ruby, Rake, C, are comfortable with the MinGW tools, and have a cool idea for a new (or updated) recipe, we want to hear from you!  Drop us a note over at the "RubyInstaller Google Group":http://groups.google.com/group/rubyinstaller and share your great idea.  Better yet, fork our GitHub repo and whip up a prototype so we can all check it out.
+
+Oh yeh, our friendly Legal Staff says _*We accept contributions under the "MIT":http://opensource.org/licenses/mit-license.php license.*_
 
 h3. UI &amp; Graphics
 
