@@ -14,8 +14,6 @@ I have uploaded the .jpg preview "here":http://share.betadesignstudio.com/oneCli
 
 The contents can change, i have made some examples. 
 
-The contents can change, i have made some examples. 
-
 h3. Pavel Maček
 
 Hi, I didn't insert mockup images here on GitHub. I uploaded them on my ftp, hope you don't mind. 
