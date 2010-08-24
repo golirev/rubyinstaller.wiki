@@ -12,3 +12,5 @@
 * "Go from Zero to Rails 3 on Windows in 600 seconds":http://matt-hulse.com/articles/2010/01/30/from-zero-to-rails3-on-windows-in-600-seconds/ by Matt Hulse
 
 * "Installing Curb with Ruby 1.9.1 in Windows":http://beginrescue.blogspot.com/2010/07/installing-curb-with-ruby-191-in.html by Pete Higgins
+
+* "Ruby 1.9.1 on Windows with Rails, MS SQL Server and Cucumber":http://blog.lovor.net/ruby-191-on-windows-with-rails-ms-sql-server by Dušan Majkić
