@@ -19,8 +19,7 @@ h3. Pavel Maček
 
 Hi, I didn't insert mockup images here on GitHub. I uploaded them on my ftp, hope you don't mind. 
 
-I did mockup for "homepage":http://www.matcheck.cz/rubyinstaller/rubyinstaller_homepage.png and for one of the subpages, "about page"
-:http://www.matcheck.cz/rubyinstaller/rubyinstaller_about.png with subnavigation, breadcrumbs (maybe not necessesary for this small web)  etc. to show how subpage could look like.
+I did mockup for "homepage":http://www.matcheck.cz/rubyinstaller/rubyinstaller_homepage.png and for one of the subpages, "about page":http://www.matcheck.cz/rubyinstaller/rubyinstaller_about.png with subnavigation, breadcrumbs (maybe not necessesary for this small web)  etc. to show how subpage could look like.
 
 Here you can see, how would the web look like in your browser: "browser preview":http://www.matcheck.cz/rubyinstaller/rubyinstaller_homepage.html It's only preview, no coded pages.
 
