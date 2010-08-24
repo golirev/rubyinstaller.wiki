@@ -1,17 +1,27 @@
 h3. Overview
 
-[what is this thing and what problems does it solve?]
+The "RubyInstaller Devlopment kit":http://rubyinstaller.org/downloads/devkit-3.4.5r3-20090411.7z is a "MinGW":http://www.mingw.org/ and "MSYS":http://www.mingw.org/wiki/msys based environment for building C extensions.  Rather than having you go to the MinGW site and telling you which packages to install, we've taken the pieces you need and bundled them into a single package.
 
 h3. QuickStart Installation
 
-# Step 1
-# Step 2
-# ...
+To install the devkit, you'll need to have "7Zip":http://www.7-zip.org/ installed. 
+
+After you've "downloaded":http://rubyinstaller.org/downloads/devkit-3.4.5r3-20090411.7z and extracted the files, copy devkit and bin into your Ruby directory (C:\Ruby for example).  The files in the devkit's bin directory should be copied into the Ruby's bin directory.  Your ruby directory should then look like this:
+
+|-- bin
+|-- devkit
+|-- include
+|-- lib
+`-- share
 
 h3. Details
 
-...
+If you have ruby installed somewhere other than the default location, you'll need to change devkit/msys/1.0.11/etc/fstab to properly point to the right 
+directories for mingw and /usr/local
+
+The batch files in devkit/bin allow GCC, make and sh to be used in the extension compilation process without havign to add additional directories into 
+the path.  MsysGit does the same thing with the "git command-line" option.
 
 h3. Potential Issues
 
-...
+Simply having the devkit installed should allow for many extensions to build without problems.  However, some extensions will require headers and library files to be installed, and still others will need work done to get them to compile under MinGW.
