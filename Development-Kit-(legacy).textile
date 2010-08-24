@@ -24,7 +24,7 @@ After you've "downloaded":http://rubyinstaller.org/downloads/ the DevKit, extrac
     |-- include/
     |-- lib/
     |-- share/
-    \-- INSTALL.txt
+    `-- INSTALL.txt
 </code></pre>
 
 h3. Installation - Step 2
