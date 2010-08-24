@@ -17,6 +17,8 @@ table{font-size:11px}.
 |7/6/09|MySQL|5.0.83|1.3.4|3.4.5r3|Vista|OK|source install, see [[tutorials]]|
 |7/15/09|json|??|??|??|??|OK||
 |7/17/09|RedCloth|4.2.2|1.3.4|3.4.5r3|WinXP Home|OK||
+|7/22/09|Yajl-Ruby|0.5.11|1.3.4|4.3.3|WinXP Prof.|OK||
+|7/22/09|Mongodb-mongo|0.9|1.3.4|4.3.3|WinXP Prof.|OK||
 </div>
 
 
