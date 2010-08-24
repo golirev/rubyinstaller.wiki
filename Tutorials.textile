@@ -7,3 +7,5 @@
 * "How to install the mingw devkit":http://programming-gone-awry.blogspot.com/2009/05/ruby-19-one-click-installer.html by Roger Pack
 
 * "Installing Ruby 1.9.1 and Development Kit on Windows 7":http://geeksharp.com/2010/01/18/windows-ruby-native-gems-1-9-1/ by Scott W. Anderson
+
+* "Go from Zero to Rails 3 on Windows in 600 seconds":http://matt-hulse.com/articles/2010/01/30/from-zero-to-rails3-on-windows-in-600-seconds/ by Matt Hulse
