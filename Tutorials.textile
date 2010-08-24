@@ -5,4 +5,3 @@
 * "How to build and compile your own sqlite3 gem on windows":http://programming-gone-awry.blogspot.com/2009/05/how-to-install-sqlite3-binaries-on-ruby.html by Roger Pack
 * "How to build and compile your own mysql gem on windows":http://programming-gone-awry.blogspot.com/2009/05/mingw-ruby-1918-how-to-install-mysql.html by Roger Pack
 * "How to install the mingw devkit":http://programming-gone-awry.blogspot.com/2009/05/ruby-19-one-click-installer.html by Roger Pack
-* "Installing Ruby 1.9.1, Rails 2.3.4, sqlite3, and Thin on Windows":http://matt-hulse.com/past/2009/9/16/ruby_191_rails_234_sqlite3_and_thin_on_windows_mingw32/ by Matt Hulse
