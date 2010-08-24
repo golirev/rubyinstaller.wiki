@@ -38,8 +38,8 @@ h3. Installation - Step 3
 * @cd <DEVKIT_INSTALL_DIR>@ from Step 2 above.
 * @ruby dk.rb init@ to automagically scan for your installed Rubies.
 * edit the generated @config.yml@ file to include installed Rubies not automagically discovered.
-* @ruby dk.rb review@ to review your installed Rubies that will use the DevKit.
-* finally, @ruby dk.rb install@ to enhance your installed Rubies to use the DevKit.
+* @ruby dk.rb review@ to review the list of Rubies to be enhanced to use the DevKit.
+* finally, @ruby dk.rb install@ to DevKit enhance your installed Rubies.
 
 h3. Installation - Step 4
 
