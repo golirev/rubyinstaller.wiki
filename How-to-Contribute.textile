@@ -12,7 +12,7 @@ If nothing on the "TODO":http://gist.github.com/151832 list excites you, below a
 
 We accept all contributions covered under the "MIT License":http://opensource.org/licenses/mit-license.php.
 
-Thanks, and we look forward to you help!
+Thanks, and we appreciate your help!
 The RubyInstaller Team
 
 h3. Testing
