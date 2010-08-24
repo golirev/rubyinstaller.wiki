@@ -1,0 +1,31 @@
+You've used the RubyInstaller to get Ruby up and running on your Windows system, you love it, and you really want to help keep the RubyInstaller project moving forward.
+
+But you're not quite sure where to start.  Or maybe you only have a teeny bit of time to contribute.  Or maybe you'd like to contribute some tasty non-code goodies.  Or maybe you'd like to help out with a monetary or other donation.
+
+Fantastic!
+
+And thanks for your interest in the RubyInstaller and your enthusiasm to jump right in and find a way to contribute.
+
+A good place to start is to browse over the "RubyInstaller TODO List":http://gist.github.com/151832 which contains issues that the core developers believe need to be addressed in a timely manner.  You'll find a mix of easy, medium, and challenging issues to sink your teeth into depending upon how much time you have to contribute.
+
+If nothing on the "TODO":http://gist.github.com/151832 list excites you, below are a few other ideas that can really help out.
+
+h3. Testing
+
+h3. Mailing List Participation
+
+h3. Guerrilla Marketing
+
+h3. Documentation Wrangling
+
+h3. Bug Crushing
+
+h3. Contributing Code
+
+h3. UI &amp; Graphics
+
+h3. Donations
+
+h3{color:#990000}. &lt; Your Cool Idea Here &gt;
+
+If none of these ideas seems to grab your interest or you have other ideas for contributing, join our mailing list over at the "RubyInstaller Google Group":http://groups.google.com/group/rubyinstaller and drop us a line as to what you're thinking.  If you would like to first share your idea offlist, please sign in to the "RubyInstaller Google Group":http://groups.google.com/group/rubyinstaller click on the *Members* link  and send an email to any one of the group's *Manager's* or *Owner*.
