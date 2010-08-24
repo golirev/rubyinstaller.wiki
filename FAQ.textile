@@ -1,6 +1,7 @@
 h2{color:#990000}. General FAQs
 
 * "What are goals of this project?":#goals
+* "What Windows versions are currently supported?":#win_ver
 * "Can I install both Ruby 1.8 and Ruby 1.9?":#dual_install
 * "If I install both versions, is there some graceful way of selecting which version is active at a given time?":#pik
 * "Why are the installers so small?":#small_install
@@ -30,6 +31,10 @@ Specifically, the goals of the RubyInstaller are:
 # Provide an optional development kit for those interested in building mswin32-compatible Ruby extensions natively on Windows platforms using a MSys/MinGW based toolchain.
 # Provide a build environment via this project and complementary projects like "rake-compiler":http://github.com/luislavena/rake-compiler/tree/master to help developers easily build Ruby and Ruby C extensions from source code.
 # Add value to the growing community of Windows-based Ruby developers by providing a place that summarizes the hard won lessons and issues with building Ruby and Ruby C extensions natively on Windows.
+
+h4(#win_ver). Q: What versions of Windows does RubyInstaller currently support?
+
+*A:* Currently RubyInstaller explicitly supports Windows XP, Windows Vista, and Windows 7 in both 32 and 64-bit flavors. By "explicit" we mean that we accept bugs discovered on those versions, we perform testing of the installer on those versions, and we use code that supports those versions. This doesn't mean that RubyInstaller may not work on other Windows flavors, it just means that we've had to focus our resources on supporting the more mainstream Windows versions.
 
 h4(#dual_install). Q: Using the RubyInstaller, can I install Ruby 1.8 and 1.9 at the same time?
 
