@@ -3,6 +3,7 @@ h2{color:#990000}. General FAQs
 * "What are goals of this project?":#goals
 * "What Windows versions are currently supported?":#win_ver
 * "Can I install both Ruby 1.8 and Ruby 1.9?":#dual_install
+* "How do I do a silent install with the RubyInstaller?":#silent_install
 * "If I install both versions, is there some graceful way of selecting which version is active at a given time?":#pik
 * "Why are the installers so small?":#small_install
 * "Why do I have leftover files after uninstalling?":#uninstall_chum
@@ -39,6 +40,10 @@ h4(#win_ver). Q: What versions of Windows does RubyInstaller currently support?
 h4(#dual_install). Q: Using the RubyInstaller, can I install Ruby 1.8 and 1.9 at the same time?
 
 *A:* Yes.  By using the RubyInstaller, Ruby 1.8 will be installed by default to @C:\Ruby@, while 1.9 will be installed to @C:\Ruby19@. This is by design as Ruby 1.8 and 1.9 offer a different API that may interfere with some RubyGems.
+
+h4(#silent_install). Q: How do I do a silent install with the RubyInstaller?
+
+*A:* _in process..._
 
 h4(#pik). Q: If I install both versions, is there some graceful way of selecting which version is active at a given time (e.g., which ruby.exe is invoked, which irb.bat is called, etc.)?
 
@@ -107,7 +112,7 @@ Locating and installing the correct versions of these missing components can be 
 
 h4(#ms_mri). Q: Now that Microsoft is providing its free Visual C++ Express editions and including build tools such as cl, link, nmake, etc as part of the Windows SDK (as of mid-2009), why can't I just download the MRI binary and Visual C++ Express and start developing?  Why would I want a MinGW-based implementation?
 
-*A:* _working..._
+*A:* _in process..._
 
 h4(#bug_submit). Q: Cool, I'm going to test it!  What do I do if I find a bug?
 
