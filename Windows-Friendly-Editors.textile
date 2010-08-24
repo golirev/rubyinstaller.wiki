@@ -1,3 +1,11 @@
+RubyInstaller doesn't came with a editor bundled, but nothing stop you install it manually. The following are links to different pages that describe either installation steps to get them working or a list with recommended editors.
+
+h3. SciTE
+
+Marcos Ricardo has published installation steps for Ruby 1.9.1 and configuration of SciTE, which you can take a look "here":http://www.public.marcric.com/installingruby.html
+
+h3. Other editors
+
 Here is a "list of editors":http://spreadsheets.google.com/ccc?key=0Al_hzYODcgxwdG9tUFhqcVVoUDVaLTlqT2YtNjV1N0E&hl=en look for windows compatible, and have fun!
 
 More are listed "here":http://stackoverflow.com/questions/1013270/developing-in-ruby-on-windows and "here":http://ifakedit.com/log/2006/01/17/best-ideeditor-for-ruby-on-rails
