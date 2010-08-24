@@ -9,3 +9,43 @@ We discover that under some scenarios, users that previously had Cygwin installe
 Please check that no leftover of your cygwin install remains in your home directory, specially any @.bash_profile@ or @.bashrc@ file.
 
 You can read more about this issue on "this thread":http://groups.google.com/group/rubyinstaller/browse_thread/thread/4a9d77a26b8c55aa
+
+h3. For some strange reason, it fails to install gems
+
+There might be lot of reasons why it could fail. Either the gem require compilation, which means the installation of [[Development Kit]], the gem is not compatible with the platform (see [[Gem List]] for compatibility) or there is another unknown error.
+
+When installing a gem, if it fail, please take a closer look to the output of @gem env@ command:
+
+<pre>
+RubyGems Environment:
+  - RUBYGEMS VERSION: 1.3.5
+  - RUBY VERSION: 1.8.7 (2010-01-10 patchlevel 249) [i386-mingw32]
+  - INSTALLATION DIRECTORY: C:/Ruby187/lib/ruby/gems/1.8
+  - RUBY EXECUTABLE: C:/Ruby187/bin/ruby.exe
+  - EXECUTABLE DIRECTORY: C:/Ruby187/bin
+  - RUBYGEMS PLATFORMS:
+    - ruby
+    - x86-mingw32
+  - GEM PATHS:
+     - C:/Ruby187/lib/ruby/gems/1.8
+     - C:/Users/Luis/.gem/ruby/1.8
+  - GEM CONFIGURATION:
+     - :update_sources => true
+     - :verbose => true
+     - :benchmark => false
+     - :backtrace => false
+     - :bulk_threshold => 1000
+     - :sources => ["http://rubygems.org"]
+     - "install" => "--no-ri --no-rdoc --env-shebang"
+     - "update" => "--no-ri --no-rdoc --env-shebang"
+  - REMOTE SOURCES:
+     - http://rubygems.org
+</pre>
+
+Specially, pay attention to @INSTALLATION DIRECTORY@ and @GEM PATH@
+
+If you notice a directory with spaces there, it might be because you installed Ruby in a folder with spaces (highly not recommended) or because another environment variable in your system is interfering.
+
+Please check that @HOME@ variable is actually pointing to your home folder. use @GEM_HOME@ and @GEM_PATH@ to alter where RubyGems install gems, read their docs "here":http://docs.rubygems.org/read/chapter/3#page83
+
+See another example of this issue "here":http://rubyforge.org/tracker/?func=detail&atid=715&aid=27978&group_id=167
