@@ -8,6 +8,8 @@ This expectation of a "sane" build environment is not always the case for Window
 
 The DevKit not only allows you to use native RubyGems, it is also a fundamental part of how we build MRI Ruby and the required dependencies needed to deliver the RubyInstaller for Windows.  Additionally, many community members use the DevKit as a foundation for building other native software.
 
+Currently the DevKit is available for download as a self-extracting archive and a Windows installer is being planned. Simply download, double-click, choose an installation directory, and run the simple Ruby installation helper script.
+
 h3. Installation Overview
 
 # Download the self-extracting @DevKit-A.B.C-CCYYMMDD-sfx.exe@ archive
