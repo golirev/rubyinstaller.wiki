@@ -1,12 +1,12 @@
 h3. Overview
 
-The "RubyInstaller Devlopment kit":http://rubyinstaller.org/downloads/devkit-3.4.5r3-20090411.7z is a "MinGW":http://www.mingw.org/ and "MSYS":http://www.mingw.org/wiki/msys based environment for building C extensions.  Rather than having you go to the MinGW site and telling you which packages to install, we've taken the pieces you need and bundled them into a single package.
+The "RubyInstaller Devlopment kit":http://rubyforge.org/frs/download.php/62353/devkit-3.4.5r3-20090411.7z is a "MinGW":http://www.mingw.org/ and "MSYS":http://www.mingw.org/wiki/msys based environment for building C extensions.  Rather than having you go to the MinGW site and telling you which packages to install, we've taken the pieces you need and bundled them into a single package.
 
 h3. QuickStart Installation
 
 To install the devkit, you'll need to have "7Zip":http://www.7-zip.org/ installed. 
 
-After you've "downloaded":http://rubyinstaller.org/downloads/devkit-3.4.5r3-20090411.7z and extracted the files, copy devkit and bin into your Ruby directory (C:\Ruby for example).  The files in the devkit's bin directory should be copied into the Ruby's bin directory.  Your ruby directory should then look like this:
+After you've "downloaded":http://rubyforge.org/frs/download.php/62353/devkit-3.4.5r3-20090411.7z and extracted the files, copy devkit and bin into your Ruby directory (C:\Ruby for example).  The files in the devkit's bin directory should be copied into the Ruby's bin directory.  Your ruby directory should then look like this:
 
 <pre><code>        |-- bin
         |-- devkit
