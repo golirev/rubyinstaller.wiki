@@ -39,7 +39,7 @@ All projects have bugs. Period.
 
 Part of keeping a project vibrant is to ensure that bugs are made visible, that bugs are prioritized, that bugs are continually reviewed and fixed, and that the fixes are peer reviewed before being committed to stable, released code. In addition to fixes done by the core developers, it's crucial that other community members with a desire to keep the project healthy be enabled to help in the ongoing Bug Crush Festival.
 
-We use the "RubyInstaller Tracker":http://rubyforge.org/tracker/?group_id=167 to track and prioritize confirmed RubyInstaller bugs and feature requests.
+We use the "RubyInstaller GitHub Issues":http://github.com/oneclick/rubyinstaller/issues to track and prioritize confirmed RubyInstaller bugs and feature requests.
 
 h3. Contributing Code
 
