@@ -17,7 +17,7 @@ h2{color:#990000}. Development and Contributing FAQs
 * "Where do I go to contribute or make a suggestion?":#mailing_list
 
 
-h3={background-color:#999999;color:#FFFFFF}. General
+h3={background-color:#999;color:#fff}. General
 
 h4(#goals). Q: What are the goals of this project?  Why does this project exist?
 
@@ -71,7 +71,7 @@ h4(#work_now). Q: Got it, but what if I want those gems to work right now?
 *A:* If those gems don't work out of the box with Development Kit installed, please contact the gem author and make them aware of this compatibility issue with their gem.
 
 
-h3={background-color:#999999;color:#FFFFFF}. Development and Contributing
+h3={background-color:#999;color:#fff}. Development and Contributing
 
 h4(#diy_gem). Q: I've tried to contact the gem author and she said she doesn't have a Windows system on which to build a binary gem for me.
 
