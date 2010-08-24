@@ -3,7 +3,7 @@ h2{color:#990000}. General FAQs
 * "What are goals of this project?":#goals
 * "What Windows versions are currently supported?":#win_ver
 * "Can I install both Ruby 1.8 and Ruby 1.9?":#dual_install
-* "How do I do a silent install with the RubyInstaller?":#silent_install
+* "How do I peform a silent install with the RubyInstaller?":#silent_install
 * "If I install both versions, is there some graceful way of selecting which version is active at a given time?":#pik
 * "Why are the installers so small?":#small_install
 * "Why do I have leftover files after uninstalling?":#uninstall_chum
@@ -41,9 +41,25 @@ h4(#dual_install). Q: Using the RubyInstaller, can I install Ruby 1.8 and 1.9 at
 
 *A:* Yes.  By using the RubyInstaller, Ruby 1.8 will be installed by default to @C:\Ruby@, while 1.9 will be installed to @C:\Ruby19@. This is by design as Ruby 1.8 and 1.9 offer a different API that may interfere with some RubyGems.
 
-h4(#silent_install). Q: How do I do a silent install with the RubyInstaller?
+h4(#silent_install). Q: How do I perform a silent install with the RubyInstaller?
 
-*A:* The RubyInstaller currently uses "Inno Setup":http://www.jrsoftware.org/isinfo.php allows two levels of silent installation (*__silent__*, or *__very silent__*) to be selected from the command line.
+*A:* The RubyInstaller currently uses "Inno Setup":http://www.jrsoftware.org/isinfo.php which allows two levels of silent installation (__silent__ with just an install progress window, or __very silent__ without even an install progress window) to be selected using either the *__/silent__* or *__/verysilent__* command line options.
+
+When performing silent installations, you often want to specify where to install the Ruby environment and whether the RubyInstaller should associate .RB/.RBW files and update your *PATH* environment variable to use the newly installed Ruby.
+
+While the "Inno Setup Help":http://www.jrsoftware.org/ishelp/index.php?topic=setupcmdline provides the details, an example shows how easy it is:
+
+bc.. # silent install to default dir with no file associations nor PATH update
+c:\>rubyinstaller.exe /silent
+
+# silent install to custom dir with no file associations nor PATH update
+c:\>rubyinstaller.exe /silent /dir="e:\my_test_ruby"
+
+# very silent install to default dir with file associations but no PATH update
+c:\>rubyinstaller.exe /verysilent /tasks=assocfiles
+
+# very silent install to custom dir with file associations and PATH update
+c:\>rubyinstaller.exe /verysilent /dir="d:\rubyABC" /tasks="assocfiles,modpath"
 
 h4(#pik). Q: If I install both versions, is there some graceful way of selecting which version is active at a given time (e.g., which ruby.exe is invoked, which irb.bat is called, etc.)?
 
