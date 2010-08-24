@@ -6,11 +6,11 @@ Simply download, double-click, choose an installation directory, run the simple 
 
 h3. DevKit Background
 
-One of the challenges many Ruby on Windows users have is how to easily use native RubyGems from the community such as the "rdiscount":http://rubygems.org/gems/rdiscount/ or "curb":http://rubygems.org/gems/curb/ gems. In many cases this isn't a problem because the extension author has provided a binary gem compatible with the users Ruby environment. In other cases, only the extension source code is available in the gem and the user is expected to have a "sane" environment installed and configured in order to build and use the native gem. "Sane" environment is typically means a system with @make, gcc, sh@ and similar *nix build tools installed.
+One of the challenges many Ruby on Windows users have is how to easily use native RubyGems from the community such as the "rdiscount":http://rubygems.org/gems/rdiscount/ or "curb":http://rubygems.org/gems/curb/ gems. In many cases this isn't a problem because the extension author has provided a binary gem compatible with the users Ruby environment. In other cases, only the extension source code is available in the gem and the user is expected to have a "sane" environment installed and configured in order to build and use the native gem. A "sane" environment typically means a system with @make, gcc, sh@ and similar *nix build tools installed.
 
 This expectation of a "sane" build environment is not always true for Windows users and is the primary reason why the DevKit was created. The DevKit, based upon MSYS and MinGW components, is an easy-to-install and easy-to-use solution for quickly setting up a "sane" build environment, enabling you to use most native RubyGems developed by the Ruby community.
 
-We also use the DevKit internally for the RubyInstaller project.  We use the DevKit to build MRI Ruby and the required dependencies needed to deliver the RubyInstaller for Windows.  Many community members also use the DevKit as their "foundation" toolkit for building other native software.
+We use the DevKit internally for the RubyInstaller project.  The DevKit is used to build MRI Ruby and the required dependencies needed to deliver the RubyInstaller for Windows.  Many community members also use the DevKit as their "foundation" toolkit for building other native software.
 
 Currently the DevKit is available for download as a self-extracting archive with a Windows installer in development.
 
