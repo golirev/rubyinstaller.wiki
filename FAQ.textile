@@ -112,9 +112,9 @@ h4(#bug_submit). Q: Cool, I'm going to test it!  What do I do if I find a bug?
 
 h4(#mailing_list). Q: Excellent!  What if I want to contribute to the project or just have a suggestion?
 
-*A:*  We would love to hear from you!  Documentation updates, patches, how you think we can improve the process, and anything else you would like to contribute are all really appreciated, and requested :)
+*A:*  We would love to hear from you!  Documentation updates, patches, tasty graphics creations, how you think we can improve the process, and anything else you would like to contribute are all really appreciated, and requested :)
 
-Please join us on the *rubyinstaller* group at Google:
+First, take a look at our [[How to Contribute]] page, then join us at our  *rubyinstaller* Google Group:
 
 "http://groups.google.com/group/rubyinstaller":http://groups.google.com/group/rubyinstaller
 
