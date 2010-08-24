@@ -13,3 +13,19 @@ h3. Francesco Agnoletto
 I have uploaded the .jpg preview "here":http://share.betadesignstudio.com/oneClick/
 
 The contents can change, i have made some examples. 
+
+The contents can change, i have made some examples. 
+
+h3. Pavel Maček
+
+Hi, I didn't insert mockup images here on GitHub. I uploaded them on my ftp, hope you don't mind. 
+
+I did mockup for homepage "http://www.matcheck.cz/rubyinstaller/rubyinstaller_homepage.png":http://www.matcheck.cz/rubyinstaller/rubyinstaller_homepage.png and for one of the subpages "http://www.matcheck.cz/rubyinstaller/rubyinstaller_about.png":http://www.matcheck.cz/rubyinstaller/rubyinstaller_about.png with subnavigation, breadcrumbs (maybe not necessesary for this small web)  etc. to show how subpage could look like.
+
+I divided web into five sections and each could have own subpages. I include context navigation in footer for quick navigating from bottom of the page.
+
+I apologize to the author of logo for redesigning it. I didn't like little bit the shape of ruby gem and I also adjusted logotype. Of course, original logo can be used, if decided.
+
+All the icons and illustration in the header, is my own work. The wooden box with gems and papers (documentation, code ...) should show, that RubyInstaller package all stuff needed for installation of Ruby.
+
+It was fun doing this. I hope you will like it. Kind regards, Pavel.
