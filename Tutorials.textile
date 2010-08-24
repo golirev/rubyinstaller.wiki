@@ -14,3 +14,5 @@
 * "Installing Curb with Ruby 1.9.1 in Windows":http://beginrescue.blogspot.com/2010/07/installing-curb-with-ruby-191-in.html by Pete Higgins
 
 * "Ruby 1.9.1 on Windows with Rails, MS SQL Server and Cucumber":http://blog.lovor.net/ruby-191-on-windows-with-rails-ms-sql-server by Dušan Majkić
+
+* "Ruby version manager for Windows":http://www.ruby-on-rails-outsourcing.com/2010/07/28/ruby-version-manager-for-windows/
