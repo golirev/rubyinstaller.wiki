@@ -1,6 +1,6 @@
 Welcome to the RubyInstaller wiki!
 
-    * "Downloads":http://rubyforge.org/frs/?group_id=167
+    * "Downloads":http://rubyinstaller.org/downloads/
     * "Bug Tracker":http://rubyforge.org/tracker/?atid=715&group_id=167&func=browse
     * [[Community]]
 
