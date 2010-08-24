@@ -10,4 +10,3 @@
 ** "Fabio Akita":http://akitaonrails.com/
 ** "Matt Haley":http://blog.smajn.net/
 ** "The Ruby on Windows blog":http://rubyonwindows.blogspot.com/
-** "Matt Hulse":http://blog.matt-hulse.com/
