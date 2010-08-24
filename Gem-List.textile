@@ -51,4 +51,4 @@ table{font-size:11px}.
 <hr>
 
 h4{color:#990000}. Additional Notes
-* RubyInline. Known to not work, though this "fork":http://github.com/rogerdpack/rubyinline/tree/master does: @gem install rogerdpack-RubyInline@
+* RubyInline. Might not work, though this "fork":http://github.com/rogerdpack/rubyinline/tree/master might help: @gem install rogerdpack-RubyInline@
