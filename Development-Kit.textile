@@ -37,14 +37,14 @@ D:/ruby19/devkit/msys/1.0.11/usr/local /usr/local
 
 The batch files in @<INSTALL_DIR>/bin@ allow GCC, make and sh to be used in the extension compilation process without having to add additional directories into your PATH.  MsysGit does the same thing with the "git command-line" option.
 
-You can check if you have your path setup by running this command:
+You can check if you have your PATH setup by running this command:
 
 <pre>
-C:\installs\devkit-3.4.5r3-20091110\bin>sh which autoconf
+D:\ruby19\bin>sh which autoconf
 /usr/local/bin/autoconf
 </pre>
 
-(it should say /usr/local/bin/autoconf).  If it says nothing then your paths aren't setup right.
+it should say @/usr/local/bin/autoconf@.  If it says nothing then your PATH environment variable isn't setup correctly.
 
 h3. Potential Issues
 
