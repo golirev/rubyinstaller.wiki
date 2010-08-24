@@ -1,6 +1,6 @@
 h3. DevKit Overview
 
-The "RubyInstaller Development Kit":http://rubyinstaller.org/download.html is a "MinGW":http://www.mingw.org/ and "MSYS":http://www.mingw.org/wiki/msys based environment for building native C extensions for your RubyInstaller environment. It is not a general purpose MSys/MinGW installation.
+The "RubyInstaller Development Kit":http://rubyinstaller.org/downloads/ is a "MinGW":http://www.mingw.org/ and "MSYS":http://www.mingw.org/wiki/msys based environment for building native C extensions for your RubyInstaller environment. It is not a general purpose MSys/MinGW installation.
 
 Rather than directing you to the MinGW site and telling you which packages to install, we've bundled the required pieces into a single archive so that you can conveniently enable your RubyInstaller installation to build many native C extensions.
 
@@ -15,7 +15,7 @@ h3. Installation - Step 1
 
 To install the Development Kit, you'll need to have "7-Zip":http://www.7-zip.org/ installed. 
 
-After you've "downloaded":http://rubyinstaller.org/download.html the DevKit, extract its contents into your RubyInstaller installation directory (@C:\Ruby@ for example).  This process results in the key files from DevKit's @bin@ directory (eg - @gcc.bat@, @make.bat@, @sh.bat@) being extracted into your Ruby installations @bin@ directory and a (potentially partially) configured MSys/MinGW environment. Your RubyInstaller installation directory should now look like:
+After you've "downloaded":http://rubyinstaller.org/downloads/ the DevKit, extract its contents into your RubyInstaller installation directory (@C:\Ruby@ for example).  This process results in the key files from DevKit's @bin@ directory (eg - @gcc.bat@, @make.bat@, @sh.bat@) being extracted into your Ruby installations @bin@ directory and a (potentially partially) configured MSys/MinGW environment. Your RubyInstaller installation directory should now look like:
 
 <pre><code>    |-- bin
     |-- devkit
