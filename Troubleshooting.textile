@@ -69,8 +69,8 @@ See another example of this issue "here":http://rubyforge.org/tracker/?func=deta
 
 h3(#cygwin). Mix and matching of RubyInstaller with cygwin will fail
 
-To be able to install and compile certain RubyGems with RubyInstaller, you need to have the [[Development Kit]] installed. While the DevKit is based on MinGW and MSYS, it is not recommended use a different version than the one used by RubyInstaller.
+To be able to install and compile certain RubyGems with RubyInstaller, you need to have the [[Development Kit]] installed. While the DevKit is based on MinGW and MSYS, it is not recommended use a different version than the one provided by RubyInstaller Team.
 
-Do not confuse MSYS with Cygwin. While Cygwin contains GCC, make and other tools also available in the Development Kit, is not the same and having it in the PATHwill interfere with the correct behavior of RubyInstaller.
+Do not confuse MSYS with Cygwin. While Cygwin contains GCC, make and other tools also available in the Development Kit, is not the same and having it in the @PATH@ will interfere with the correct behavior of RubyInstaller.
 
 At all times *avoid having cygwin in your PATH* when working with RubyInstaller and the Development Kit.
