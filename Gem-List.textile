@@ -7,14 +7,14 @@ If you find that a specific RubyGem *doesn't work*, please drop us a line on the
 Thanks!
 
 
-<!-- Add your results from using OCI 1.9.1 to rows in the following table -->
+<!-- Add your results from using OCI 1.9.1 to new rows in the following table -->
 
 <div id="oci191">
 h3{background-color:#990000;color:#fff}. &nbsp;One-Click Installer 1.9.1p129
 
 table{font-size:11px}.
 |_. Date|_. Gem|_. Version|_. RubyGems|_. DevKit|_. OS|_. Status|_. Notes|
-|7/6/09|MySQL|5.0.83|1.3.4|3.4.5r3|Vista|OK|source install, see [[tutorials]]|
+|7/6/09|MySQL|5.0.83|1.3.4|3.4.5r3|Windows 7|OK|source install, see [[tutorials]]|
 |7/15/09|json|??|??|??|??|OK||
 |7/17/09|RedCloth|4.2.2|1.3.4|3.4.5r3|WinXP Home|OK||
 |7/22/09|Yajl-Ruby|0.5.11|1.3.4|4.3.3|WinXP Prof.|OK||
@@ -22,7 +22,7 @@ table{font-size:11px}.
 </div>
 
 
-<!-- Add your results from using OCI 1.8.6 to rows in the following table -->
+<!-- Add your results from using OCI 1.8.6 to new rows in the following table -->
 
 <div id="oci186">
 h3{background-color:#990000;color:#fff}. &nbsp;One-Click Installer 1.8.6p368
