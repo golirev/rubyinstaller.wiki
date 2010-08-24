@@ -5,6 +5,7 @@ Here you could find a list of the common issues some users experienced and some 
 * "Missing ruby.h file":#ruby_h
 * "Can't install gems under Windows 7":#gems_win7
 * "It fails to install gems":#gems_fails
+* "Do not mix with Cygwin":#cygwin
 
 h3(#ruby_h). When compiling gems, it complained about missing @ruby.h@ file
 
@@ -65,3 +66,11 @@ If you notice a directory with spaces there, it might be because you installed R
 Please check that @HOME@ variable is actually pointing to your home folder. use @GEM_HOME@ and @GEM_PATH@ to alter where RubyGems install gems, read their docs "here":http://docs.rubygems.org/read/chapter/3#page83
 
 See another example of this issue "here":http://rubyforge.org/tracker/?func=detail&atid=715&aid=27978&group_id=167
+
+h3(#cygwin). Mix and matching of RubyInstaller with cygwin will fail
+
+To be able to install and compile certain RubyGems with RubyInstaller, you need to have the [[Development Kit]] installed. While the DevKit is based on MinGW and MSYS, it is not recommended use a different version than the one used by RubyInstaller.
+
+Do not confuse MSYS with Cygwin. While Cygwin contains GCC, make and other tools also available in the Development Kit, is not the same and having it in the PATHwill interfere with the correct behavior of RubyInstaller.
+
+At all times *avoid having cygwin in your PATH* when working with RubyInstaller and the Development Kit.
