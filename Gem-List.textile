@@ -64,7 +64,7 @@ table{font-size:11px}.
 |10/23/09|hitimes|1.0.4|1.3.5|NA|WinXP Pro|*{color:green}OK*||
 |10/23/09|event_hook|1.0.1|1.3.5|NA|WinXP Pro|*{color:green}OK*||
 |10/23/09|open4|1.0.1|1.3.5|NA|WinXP Pro|*{color:red}fail*|proper install instructions not known (if they exist)|
-|01/18/10|ruby-opengl|0.60.1|1.3.5|NA|XP|*{color:red}Broken*|Cannot get to install even with --platform option|
+|01/18/10|ruby-opengl|0.60.1|1.3.5|NA|XP|*{color:red}Broken*|Cannot get to install even with --platform option.  Can download the gem manually from rubyforge and it will install, but then programs fail with a cannot find glut32.dll error.|
 |9/23/09|RubyInline and ParseTree||1.3.5|3.4.5r3|WinXP Pro|*{color:green}OK*||
 |11/11/09|eventmachine|0.12.10|1.3.5|3.4.5r3|XP|*{color:green}OK*||
 |11/11/09|json|1.1.0|1.3.5|3.4.5r3|XP|*{color:green}OK*|@gem install --platform=mswin32@|
