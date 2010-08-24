@@ -35,6 +35,16 @@ h3. Contributing Code
 
 h3. UI &amp; Graphics
 
+Admit it.  Looks matter.
+
+Gone are the days where you could slap up a lame looking web site and blame it on the fact that you were just a code jockey.  Now days many developer focused web sites have taken the time to create a really cool and distinctive look.
+
+They get it.
+
+They realize that the combination of a great look, great code, and a great community are powerful mojo for attracting awesome contributors that keep a project vibrant and growing.
+
+If you've got an talent for creating tasty eye candy and see an area that could use a little help, we'd love to hear from you!  Whip up a rough draft and let us know at the "RubyInstaller Google Group":http://groups.google.com/group/rubyinstaller
+
 h3. Donations
 
 h3{color:#990000}. &lt;&#37;= %{font-family: monospace}your_ideas.each { |i| i.share }% &#37;&gt;
