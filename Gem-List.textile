@@ -45,7 +45,7 @@ table{font-size:11px}.
 </div>
 <div style="font-size: 11px">
 *Legend*
-**NA** = Not Applicable.  For example, some native Gems are built in such a way as to not need the DevKit
+**NA** = Not Applicable.  No compiler needed. For example, some native Gems are built in such a way as to not need the DevKit
 </div>
 
 <br>
@@ -77,5 +77,5 @@ table{font-size:11px}.
 </div>
 <div style="font-size: 11px">
 *Legend*
-**NA** = Not Applicable.  For example, some native Gems are built in such a way as to not need the DevKit
+**NA** = Not Applicable.  No compiler needed. For example, some native Gems are built in such a way as to not need the DevKit
 </div>
