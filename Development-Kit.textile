@@ -12,7 +12,7 @@ This expectation of a "sane" build environment is not always true for Windows us
 
 We use the DevKit internally for the RubyInstaller project.  The DevKit is used to build MRI Ruby and the required dependencies needed to deliver the RubyInstaller for Windows.  Many community members also use the DevKit as their "foundation" toolkit for building other native software.
 
-Currently the DevKit is available for download as a self-extracting archive with a Windows installer in development.
+The DevKit is currently available for download as a self-extracting archive and a Windows installer is in development.
 
 h3. Requirements
 
@@ -22,7 +22,7 @@ h3. Requirements
 
 h3. Installation Overview
 
-# Remove any artifacts installed by the legacy DevKit @devkit-3.4.5r3-20091110.7z@.
+# Remove artifacts installed by the legacy DevKit @devkit-3.4.5r3-20091110.7z@.
 # Download the self-extracting @DevKit-A.B.C-CCYYMMDD-sfx.exe@ archive.
 # Extract the DevKit contents into a directory with no spaces, e.g. - @C:\DevKit@.
 # Run the DevKit's @dk.rb@ install helper script to enhance your installed Rubies.
@@ -46,7 +46,7 @@ h3. Installation - Step 4
 * @ruby dk.rb init@ to automagically scan for your installed Rubies.
 * edit the generated @config.yml@ file to include installed Rubies not automagically discovered.
 * @ruby dk.rb review@ to review the list of Rubies to be enhanced to use the DevKit.
-* finally, @ruby dk.rb install@ to DevKit enhance your installed Rubies.
+* finally, @ruby dk.rb install@ to DevKit enhance your installed Rubies. This step installs (or updates) an @operating_system.rb@ file into the relevant directory needed to implement a RubyGems @pre_install@ hook and a @devkit.rb@ helper library file into @<RUBY_INSTALL_DIR>\lib\ruby\site_ruby@.
 
 h3. Installation - Step 5
 
