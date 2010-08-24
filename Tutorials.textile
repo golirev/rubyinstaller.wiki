@@ -1,5 +1,6 @@
 * "Getting Started With Rails and SQLite3 on Windows":http://blog.mmediasys.com/2009/07/06/getting-started-with-rails-and-sqlite3/ by Luis Lavena
 * "Getting Started With Rails and MySQL on Windows":http://blog.mmediasys.com/2009/07/06/getting-started-with-rails-and-mysql/ by Luis Lavena
+* "Installing Ruby 1.9.1, Rails 2.3.2, and Postgres":http://blog.smajn.net/2009/07/installing-ruby-191-rails-232-and.html
 
 * "How to build and compile your own sqlite3 gem on windows":http://programming-gone-awry.blogspot.com/2009/05/how-to-install-sqlite3-binaries-on-ruby.html by Roger Pack
 * "How to build and compile your own mysql gem on windows":http://programming-gone-awry.blogspot.com/2009/05/mingw-ruby-1918-how-to-install-mysql.html by Roger Pack
