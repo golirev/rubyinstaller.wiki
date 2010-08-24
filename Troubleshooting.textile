@@ -27,6 +27,10 @@ Another alternative, while radical, is format the NTFS harddrive where Ruby is i
 
 This is not a Ruby or RubyInstaller issue but instead one from incorrect filesystem permissions.
 
+Another source of this issue could be the installation of either Cygwin or E-Text Editor, as described "here":http://groups.google.com/group/rubyinstaller/browse_thread/thread/df7b7c217ad7d882 and better findings "here":http://groups.google.com/group/rubyinstaller/msg/74927a248cb5691e 
+
+Looks like `VirtualStore` folder looses the proper permissions and is locking out any 32bits application running on Windows x64 bits due the automatic file redirection.
+
 h3(#gems_fails). For some strange reason, it fails to install gems
 
 There might be lot of reasons why it could fail. Either the gem require compilation, which means the installation of [[Development Kit]], the gem is not compatible with the platform (see [[Gem List]] for compatibility) or there is another unknown error.
