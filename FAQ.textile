@@ -1,0 +1,61 @@
+*Q: Using the One-Click Installer (OCI), can I install Ruby 1.8 and 1.9 at the same time?*
+
+*A:* Yes, Ruby 1.8 will be installed by default to @C:\Ruby@, while 1.9 will install into @C:\Ruby19@. This is by
+default since 1.8 and 1.9 offer a different API and will interfere with some RubyGems.
+
+*Q: Why are the installers are so small?*
+
+*A:* Because the installers contain Ruby, the RubyGems package system, and key DLLs required to ensure a usable base Ruby installation.  This baseline Ruby installation enables you to quickly begin developing in Ruby and begin using existing Ruby applications while enabling you to begin customizing your Ruby environment as you see fit.
+
+*Q: What happened to all those nice things that the original One-Click Installer (OCI) bundled in for us?*
+
+*A:* The not-so-short answer is that while many of the original packages are no longer pre-installed by the new One-Click Installers, we believe we've bundled in the right amount of core capabilities while enabling you to easily add any additional capabilities you may need by utilizing the proven RubyGems packaging system.  As always, there's a longer answer :)
+
+*Q: OK, I get the short answer.  But I really want to know why on earth you didn't bundle all the goodies that the original OCI included?*
+
+*A:* This version of Ruby has been built with MinGW (GCC), not Visual Studio (VC6) while the original One-Click Installers used VC6, a 12 year old compiler.
+
+In the original installers, lot of gems and packages where bundled.  Some of those packages haven't been updated in years, some of the packages don't appear to regularly maintained, and some of the packages lack the tests and testing tools needed to ensure they work as expected with this version of Ruby.
+
+Instead of investing the RubyInstaller Team's limited time on fixing those packages, we decided to invest our time improving the overall user experience on Windows by focusing on providing a solid Ruby installation for you to build upon based upon your unique needs.
+
+We acknowledge some gems will not work, and some others will not install. That's why we are providing a Development Kit to ease
+process of rebuilding the gems for your Ruby installation.  The Development Kit contains the needed tools to compile or successfully install gems that are not ready for this version of Ruby.
+
+We plan to offer the Development Kit as a gem in the near future.  Please stay tuned for more info.
+
+For now, the Development Kit can be downloaded from "RubyInstaller Downloads":http://rubyinstaller.org/downloads/
+
+*Q: Got it, but what if I want those gems to work right now?*
+
+A: If they don't work out of the box with Development Kit installed, please contact the gem Author and make them aware of this compatibility issue with their gem.
+
+*Q: I've tried to contact the gem author and she said she doesn't have a Windows system on which to build a binary gem for me.*
+
+*A:* That's understandable. We can't force everyone have a Windows license, a virtual machine and the time to release Windows binaries of those gems.
+
+For that purpose, RubyInstaller Team created "rake-compiler" tool available from the following sites:
+
+"rake-compiler on RubyForge":http://rubyforge.org/projects/rake-compiler
+
+"rake-compiler on GitHub":http://github.com/luislavena/rake-compiler
+
+With this tool the gem authors can compile and build gems for Windows users from Linux or Mac OSX operating systems.
+
+There are already plenty of other gem authors using rake-compiler, so please give the following link to the gem author so they can take a look to those implementations for examples of how they might use rake-compiler to update their gems.
+
+"http://wiki.github.com/luislavena/rake-compiler/projects-using-rake-compiler":http://wiki.github.com/luislavena/rake-compiler/projects-using-rake-compiler
+
+*Q: Cool, I'm going to test it!  What do I do if I find a bug?*
+*A:* Please submit any bugs you find to the RubyForge bug tracker at:
+
+"http://rubyforge.org/tracker/?group_id=167":http://rubyforge.org/tracker/?group_id=167
+
+*Q: Excellent!  What if I want to contribute to the project or just have a suggestion?*
+*A:*  We would love to hear from you!  Documentation updates, patches, how you think we can improve the process, and anything else you would like to contribute are all really appreciated, and requested :)  Please join us at rubyinstaller-devel mailing list:
+
+"http://rubyforge.org/mailman/listinfo/rubyinstaller-devel":http://rubyforge.org/mailman/listinfo/rubyinstaller-devel
+
+Please introduce yourself and share with us what you would like to see improved, implemented or fixed.
+
+We are a friendly bunch of users and developers who are deeply passionate about about Ruby on Windows :-)
