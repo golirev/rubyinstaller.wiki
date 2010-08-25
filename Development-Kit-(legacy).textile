@@ -1,4 +1,4 @@
-%{color:red;font-weight:bold;font-size:1.2em}Note:% This information is valid only for the legacy DevKit @devkit-3.4.5r3-20091110.7z@ available from the "RubyInstaller Archives":http://rubyinstaller.org/downloads/archives. For more information on the current DevKit, please refer to the [[Development Kit]] page.
+*Note:* This information is valid only for the legacy DevKit @devkit-3.4.5r3-20091110.7z@ available from the "RubyInstaller Archives":http://rubyinstaller.org/downloads/archives. For more information on the current DevKit, please refer to the [[Development Kit]] page.
 
 h3. DevKit Overview
 
