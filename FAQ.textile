@@ -18,6 +18,10 @@ h2{color:#990000}. DevKit (SFX) FAQs
 * "How do I uninstall the legacy DevKit?":#legacy_dk
 * "How do I upgrade the SFX DevKit when a new version becomes available?":#upgrade_dk
 
+h2{color:#990000}. DevKit Installer FAQs
+
+* "I love the RubyInstaller, but where's the DevKit installer?":#dk_installer_status
+
 h2{color:#990000}. Development and Contributing FAQs
 
 * "How should I configure MSysGit before contributing or trying to use the project build recipes?":#git_config
@@ -122,7 +126,7 @@ h4(#work_now). Q: Got it, but what if I want those gems to work right now?
 
 *A:* If those gems don't work out of the box with DevKit installed, please contact the gem author and make them aware of this compatibility issue with their gem.
 
-h3={background-color:#999;color:#fff}. DevKit (SFX)
+h3={background-color:#999;color:#fff}. DevKit Self-Extracting Executable (SFX)
 
 h4(#legacy_dk). Q: How do I uninstall the legacy DevKit?
 
@@ -130,7 +134,21 @@ h4(#legacy_dk). Q: How do I uninstall the legacy DevKit?
  
 h4(#upgrade_dk). Q: How do I upgrade the SFX DevKit when a new version becomes available?
 
-*A:* _answer in progress_
+*A:* The self-extracting executable (SFX) DevKit version does not require one to separately download the 7-Zip tool in order to install it. Simply download the executable, double-click, choose an install directory and extract. While you'll need to do a bit of [[configuration|Development Kit]], installation is straight forward. However, as the SFX is not a full-featured installer, upgrading the SFX DevKit to a newer version requires some manual work, but not too much.
+
+A typical update can be as simple as:
+
+1. Open up the directory where you originally installed the DevKit.  Let's call that @<DEVKIT_INSTALL_DIR>@
+2. Delete all the @<DEVKIT_INSTALL_DIR>@ subdirectories and files except for @config.yml@. If you've made any customizations to the MSYS shell you may also want to keep files in the @etc@ and @home@ subdirectories.
+3. Extract the new SFX DevKit into the same @<DEVKIT_INSTALL_DIR>@ that you just cleaned up.
+4. Review your @config.yml@ file to ensure it contains the root directories of all the installed Rubies you want enhanced to use the DevKit.
+5. From a Command Prompt, @cd@ into the @<DEVKIT_INSTALL_DIR>@ directory and run @ruby dk.rb install --force@. This will cause all your installed Rubies listed in @config.yml@ to use the updated SFX DevKit when building native gems *and* update the DevKit's helper scripts (@devkit.rb@ and @operating_system.rb@) with any new functionality. For safety, the original helper scripts are timestamp archived beside the new helper scripts. It's always a good idea to review the two versions (and potentially make modifications) to ensure configuration specific to your system still works as expected.
+
+h3={background-color:#999;color:#fff}. DevKit Installer
+
+h4(#dk_installer_status). Q: I love the RubyInstaller, but where's the DevKit installer?
+
+*A:* Glad to hear you like it! We're working on creating a DevKit installer that's just as easy to use as the RubyInstaller. If you'd like to help speed things along, drop by the [[RubyInstaller Google Group|http://groups.google.com/group/rubyinstaller]] and let us know how you'd like to help.
 
 h3={background-color:#999;color:#fff}. Development and Contributing
 
