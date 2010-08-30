@@ -16,7 +16,7 @@ h2{color:#990000}. General FAQs
 h2{color:#990000}. DevKit (SFX) FAQs
 
 * "How do I uninstall the legacy DevKit?":#legacy_dk
-* "How do I upgrade my DevKit when a new version becomes available?":#upgrade_dk
+* "How do I upgrade the SFX DevKit when a new version becomes available?":#upgrade_dk
 
 h2{color:#990000}. Development and Contributing FAQs
 
@@ -126,8 +126,11 @@ h3={background-color:#999;color:#fff}. DevKit (SFX)
 
 h4(#legacy_dk). Q: How do I uninstall the legacy DevKit?
 
-h4(#upgrade_dk). Q: How do I upgrade my DevKit when a new version becomes available?
+*A:* The legacy Devkit @devkit-3.4.5r3-20091110.7z@ extracted @gcc.bat, make.bat, sh.bat@ batch helper scripts to a specific Ruby installation into the Ruby's @<RUBY_INSTALL_DIR>\bin@ and its core files into @<RUBY_INSTALL_DIR>\devkit@. To uninstall the legacy DevKit, simply delete the batch helper scripts and the @<RUBY_INSTALL_DIR>\devkit@ subdirectory and double check that your @PATH@ environment variable does not contain any references to what you deleted.
+ 
+h4(#upgrade_dk). Q: How do I upgrade the SFX DevKit when a new version becomes available?
 
+*A:* _answer in progress_
 
 h3={background-color:#999;color:#fff}. Development and Contributing
 
