@@ -13,6 +13,11 @@ h2{color:#990000}. General FAQs
 * "Where is SciTE editor that was bundled before? I want it back!":#bundled_scite
 * "I want gem X to work right now!":#work_now
 
+h2{color:#990000}. DevKit (SFX) FAQs
+
+* "How do I uninstall the legacy DevKit?":#legacy_dk
+* "How do I upgrade my DevKit when a new version becomes available?":#upgrade_dk
+
 h2{color:#990000}. Development and Contributing FAQs
 
 * "How should I configure MSysGit before contributing or trying to use the project build recipes?":#git_config
@@ -116,6 +121,12 @@ If you want to read Luis Lavena's personal statement about this decision, please
 h4(#work_now). Q: Got it, but what if I want those gems to work right now?
 
 *A:* If those gems don't work out of the box with DevKit installed, please contact the gem author and make them aware of this compatibility issue with their gem.
+
+h3={background-color:#999;color:#fff}. DevKit (SFX)
+
+h4(#legacy_dk). Q: How do I uninstall the legacy DevKit?
+
+h4(#upgrade_dk). Q: How do I upgrade my DevKit when a new version becomes available?
 
 
 h3={background-color:#999;color:#fff}. Development and Contributing
