@@ -7,6 +7,7 @@ h2{color:#990000}. General FAQs
 * "How do I peform a silent install with the RubyInstaller?":#silent_install
 * "If I install both versions, is there some graceful way of selecting which version is active at a given time?":#pik
 * "Why are the installers so small?":#small_install
+* "What happened to all those nice things that the original One-Click Installer (OCI) bundled in for us?":#bundled_short
 * "Why do I have leftover files after uninstalling?":#uninstall_chum
 * "Where are all the bundled goodies from the original (short)?":#bundled_short
 * "Where are all the bundled goodies from the original (long)?":#bundled_long
