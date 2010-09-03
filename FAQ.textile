@@ -116,7 +116,7 @@ For now, the Development Kit can be downloaded from "RubyInstaller Downloads":ht
 
 h4(#bundled_scite). Q: Where is SciTE editor that was bundled before? I want it back!
 
-Like you, other would like other editor instead of SciTE, or event better no editor at all. The approach of RubyInstaller project is not dictate any preference over users or usage, giving freedom to users choose what tool they want to work with.
+Like you, some users would like RubyInstaller to bundle SciTE, other users might want some other editor, and still others no editor at all. The approach of the RubyInstaller project is to not dictate any preference over users or usage, giving users the freedom to choose what tool they want to work with.
 
 As RubyInstaller do not try to take over user's installation, we don't want to take over user's preference for editors. You can refer to [[Windows Friendly Editors]] for instructions on how to use RubyInstaller with different editors, including SciTE.
 
