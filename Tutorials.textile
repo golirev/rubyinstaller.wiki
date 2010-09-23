@@ -11,6 +11,7 @@
 
 * "Go from Zero to Rails 3 on Windows in 600 seconds":http://matt-hulse.com/articles/2010/01/30/from-zero-to-rails3-on-windows-in-600-seconds/ by Matt Hulse
 * "Rails RC and Ruby 1.9.2 on Windows using RubyInstaller":http://skim.la/2010/08/21/rails-3-rc-on-windows-using-rubyinstaller-192/ by skim
+* "Running Rails 3 on Windows":http://accidentaltechnologist.com/ruby-on-rails/running-rails-3-on-windows/ by Rob Bazinet
 
 * "Installing Curb with Ruby 1.9.1 in Windows":http://beginrescue.blogspot.com/2010/07/installing-curb-with-ruby-191-in.html by Pete Higgins
 
