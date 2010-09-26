@@ -27,6 +27,7 @@ h3. Installation Overview
 # Extract the DevKit contents into a directory with no spaces, e.g. - @C:\DevKit@.
 # Run the DevKit's @dk.rb@ install helper script to enhance your installed Rubies.
 # Run the @gem install rdiscount --platform=ruby@ smoke test.
+# Did previous step fail? Please let us know!
 
 h3. Installation - Step 1
 
@@ -51,6 +52,12 @@ h3. Installation - Step 4
 h3. Installation - Step 5
 
 * Confirm your Ruby environment is correctly using the DevKit by running @gem install rdiscount --platform=ruby@.  RDiscount should install correctly and you should see @Temporarily enhancing PATH to include DevKit...@ in the screen messages.  Next run @ruby -rubygems -e "require 'rdiscount'; puts RDiscount.new('**Hello RubyInstaller**').to_html"@ to confirm that the rdiscount gem is working.
+
+h3. Installation - Issues
+
+While we have extensively tested the DevKit, we still see some users have issues with it. Because of that, we would like to get more details on your environment to help us determine the root issue and better document it in the future.
+
+Please fill in "this form":https://spreadsheets.google.com/viewform?formkey=dG1DajlXc0luLTNKdUhYOWRlZ2FleVE6MQ with the details of your installation. It will help us to help you.
 
 h3. Example Native RubyGem Installations using the DevKit
 
