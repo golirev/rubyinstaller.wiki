@@ -25,9 +25,9 @@ h3. Installation Overview
 # Remove artifacts installed by the legacy DevKit @devkit-3.4.5r3-20091110.7z@.
 # Download the self-extracting @DevKit-A.B.C-CCYYMMDD-sfx.exe@ archive.
 # Extract the DevKit contents into a directory with no spaces, e.g. - @C:\DevKit@.
-# Run the DevKit's @dk.rb@ install helper script to enhance your installed Rubies.
+# Run the DevKit's @dk.rb@ init and install helper scripts to generate @config.yml@ and enhance your installed Rubies.
 # Run the @gem install rdiscount --platform=ruby@ smoke test.
-# Did previous step fail? Please let us know!
+# Did previous step fail? Please "let us know!":http://groups.google.com/group/rubyinstaller
 
 h3. Installation - Step 1
 
