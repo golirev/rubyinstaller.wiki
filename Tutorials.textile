@@ -6,6 +6,7 @@
 * "Getting Started With Rails and MySQL on Windows":http://blog.mmediasys.com/2009/07/06/getting-started-with-rails-and-mysql/ by Luis Lavena
 * "Installing Ruby 1.9.1, Rails 2.3.2, and Postgres":http://blog.smajn.net/2009/07/installing-ruby-191-rails-232-and.html by Matt Haley
 
+* "Installing latest RMagick using RubyInstaller and DevKit":http://phosphor-escence.blogspot.com/2010/10/install-rmagick-on-mingw-and-msys.html by Youhei Kondou
 * "How to build and compile your own sqlite3 gem on windows":http://programming-gone-awry.blogspot.com/2009/05/how-to-install-sqlite3-binaries-on-ruby.html by Roger Pack
 * "How to build and compile your own mysql gem on windows":http://programming-gone-awry.blogspot.com/2009/05/mingw-ruby-1918-how-to-install-mysql.html by Roger Pack
 * "RubyInstaller: Getting mysql gem to build its native extensions":http://humanzz.spaces.live.com/blog/cns!82322F9506CB0449!1744.entry?&_c02_vws=1 by Ahmed Sobhi
