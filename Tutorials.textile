@@ -23,3 +23,5 @@
 * "Ruby 1.9.1 on Windows with Rails, MS SQL Server and Cucumber":http://blog.lovor.net/ruby-191-on-windows-with-rails-ms-sql-server by Dušan Majkić
 
 * "Ruby version manager for Windows":http://www.ruby-on-rails-outsourcing.com/2010/07/28/ruby-version-manager-for-windows/ by William Notowidagdo (Kiranatama)
+
+* "Installing Ruby on Rails on Windows 2008 x64 with IIS7.0 and SQLServer":http://www.10pines.com/content/deploy-ruby-rails-windows-2008-server-and-iis-70 by Emilio Gutter (10Pines)
