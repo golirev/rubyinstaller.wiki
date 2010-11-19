@@ -23,7 +23,7 @@ h3. Requirements
 h3. Installation Overview
 
 # Remove artifacts installed by the legacy DevKit @devkit-3.4.5r3-20091110.7z@.
-# Download the self-extracting @DevKit-A.B.C-CCYYMMDD-sfx.exe@ archive.
+# Download the self-extracting @DevKit-<vendor>-<bits>-<version>-CCYYMMDD-HHMM-sfx.exe@ archive.
 # Extract the DevKit contents into a directory with no spaces, e.g. - @C:\DevKit@.
 # Run the DevKit's @dk.rb@ init and install helper scripts to generate @config.yml@ and enhance your installed Rubies.
 # Run the @gem install rdiscount --platform=ruby@ smoke test.
