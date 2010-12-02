@@ -18,11 +18,11 @@ h3. Requirements
 
 * Window XP or greater (32 or 64-bit).
 * A Ruby installation from RubyInstaller. This is important as it will not work with any other version of Ruby (e.g. old One-Click)
-* _*[optional]*_ For RubyInstaller's previous to @1.9.2-p0@ you may feel more comfortable using the @DevKit-3.4.5-CCYYMMDD-sfx.exe@ as the earlier RubyInstallers were built using MSys/MinGW v3.4.5.  Currently no issues have been reported when the 4.5.0 DevKit is used with previous RubyInstaller versions.
+* _*[optional]*_ For RubyInstaller's previous to @1.9.2-p0@ you may feel more comfortable using the @DevKit-3.4.5-CCYYMMDD-sfx.exe@ as the earlier RubyInstallers were built using MSys/MinGW v3.4.5.  Currently no issues have been reported when either the 4.5.0 or 4.5.1 DevKit's are used with previous RubyInstaller versions.
 
 h3. Installation Overview
 
-# Remove artifacts installed by the legacy DevKit @devkit-3.4.5r3-20091110.7z@.
+# Remove artifacts extracted by any of the legacy DevKit's.
 # Download the self-extracting @DevKit-<vendor>-<bits>-<version>-CCYYMMDD-HHMM-sfx.exe@ archive.
 # Extract the DevKit contents into a directory with no spaces, e.g. - @C:\DevKit@.
 # Run the DevKit's @dk.rb@ init and install helper scripts to generate @config.yml@ and enhance your installed Rubies.
@@ -32,6 +32,8 @@ h3. Installation Overview
 h3. Installation Detail - Step 1
 
 * If you previously installed the legacy DevKit @devkit-3.4.5r3-20091110.7z@, its artifacts were extracted into each Ruby installation and need to be manually removed. Remove the @gcc.bat, make.bat, and sh.bat@ stub batch files in @<RUBY_INSTALL_DIR>\bin@ and the @<RUBY_INSTALL_DIR>\devkit@ subdirectory for each Ruby installation using the legacy DevKit.
+
+* If you previously installed one of the legacy self-extracting DevKit's, follow the "SFX DevKit upgrade":http://github.com/oneclick/rubyinstaller/wiki/FAQ#upgrade_dk instructions.
 
 h3. Installation Detail - Step 2
 
@@ -47,7 +49,7 @@ h3. Installation Detail - Step 4
 * @ruby dk.rb init@ to generate the @config.yml@ file to be used later in this Step. Your installed Rubies will be listed there (only those installed by a RubyInstaller package are detected at present).
 * edit the generated @config.yml@ file to include installed Rubies not automagically discovered or remove Rubies you do not want to use the DevKit with.
 * _*[optional]*_ @ruby dk.rb review@ to review the list of Rubies to be enhanced to use the DevKit and verify the changes you made to it are correct.
-* finally, @ruby dk.rb install@ to DevKit enhance your installed Rubies. This step installs (or updates) an @operating_system.rb@ file into the relevant directory needed to implement a RubyGems @pre_install@ hook and a @devkit.rb@ helper library file into @<RUBY_INSTALL_DIR>\lib\ruby\site_ruby@.
+* finally, @ruby dk.rb install@ to DevKit enhance your installed Rubies. This step installs (or updates) an @operating_system.rb@ file into the relevant directory needed to implement a RubyGems @pre_install@ hook and a @devkit.rb@ helper library file into @<RUBY_INSTALL_DIR>\lib\ruby\site_ruby@. *NOTE:* you may need to use the @--force@ option to update (with backup of the originals) the above mentioned files as discussed at the "SFX DevKit upgrade":https://github.com/oneclick/rubyinstaller/wiki/FAQ#upgrade_dk FAQ entry.
 
 h3. Installation Detail - Step 5
 
@@ -71,7 +73,7 @@ Once you've installed the DevKit you'll discover there are but a few different t
 
 h3. Accessing the Full MSys/MinGW Environment
 
-To access all of the MSYS/MinGW tools from a Command Prompt shell, run the @devkitvars.bat@ helper script (lives in @<DEVKIT_INSTALL_DIR>@) to update the shell's @PATH@ environment variable.
+To access all of the MSYS/MinGW tools from a Command Prompt shell, run the @devkitvars.bat@ helper script (lives in @<DEVKIT_INSTALL_DIR>@) to update the shell's @PATH@ environment variable. Similarly, if you're using PowerShell, run the @devkitvars.ps1@ helper script.
 
 h3. Building the DevKit
 
