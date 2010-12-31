@@ -33,4 +33,4 @@
 
 * "Installing Thin/EventMachine on Ruby 1.9.2 on Windows":http://phrogz.net/building-thin-on-windows-ruby-1.9.2 by Gavin Kistner (phrogz.net)
 
-* "Basic Ruby 1.9.2 Install on Windows 7 with RubyInstaller (screencast)":http://www.youtube.com/watch?v=Bnav4Hw7NdY by Peter Cooper (rubyinside.com).
+* "Video: Basic Ruby 1.9.2 Install on Windows 7 with RubyInstaller":http://www.youtube.com/watch?v=Bnav4Hw7NdY by Peter Cooper (rubyinside.com).
