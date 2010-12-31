@@ -32,3 +32,5 @@
 * "Installing Ruby on Rails on Windows 2008 x64 with IIS7.0 and SQLServer":http://www.10pines.com/content/deploy-ruby-rails-windows-2008-server-and-iis-70 by Emilio Gutter (10Pines)
 
 * "Installing Thin/EventMachine on Ruby 1.9.2 on Windows":http://phrogz.net/building-thin-on-windows-ruby-1.9.2 by Gavin Kistner (phrogz.net)
+
+* "Basic Ruby 1.9.2 Install on Windows 7 with RubyInstaller (screencast)":http://www.youtube.com/watch?v=Bnav4Hw7NdY by Peter Cooper (rubyinside.com).
