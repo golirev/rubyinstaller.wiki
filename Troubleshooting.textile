@@ -9,7 +9,7 @@ Here you'll find a list of the common issues some users have experienced and som
 
 h2. Troubleshooting Details
 
-h3. <a name="ruby_h">When compiling gems, it complained about missing @ruby.h@ file</a>
+h3. <a name="ruby_h"></a>When compiling gems, it complained about missing @ruby.h@ file
 
 We discovered that under some scenarios, users that previously had Cygwin installed in the system are affected during installation of gems that require compilation.
 
@@ -17,7 +17,7 @@ Please check that no leftover of your cygwin install remains in your home direct
 
 You can read more about this issue on "this thread":http://groups.google.com/group/rubyinstaller/browse_thread/thread/4a9d77a26b8c55aa
 
-h3. <a name="gems_win7">Can't install gems due `Errno::EEXIST` errors under Windows 7</a>
+h3. <a name="gems_win7"></a>Can't install gems due `Errno::EEXIST` errors under Windows 7
 
 There has been reports of users unable to install any gem unless UAC is disabled or the command prompt is executed as Administrator.
 
@@ -33,7 +33,7 @@ Another source of this issue could be the installation of either Cygwin or E-Tex
 
 Looks like @VirtualStore@ folder looses the proper permissions and is locking out any 32bits application running on Windows x64 bits due the automatic file redirection.
 
-h3. <a name="gems_fails">For some strange reason, it fails to install gems.</a>
+h3. <a name="gems_fails"></a>For some strange reason, it fails to install gems.
 
 There might be lot of reasons why it could fail. Either the gem require compilation, which means the installation of [[Development Kit]], the gem is not compatible with the platform (see [[Gem List]] for compatibility) or there is another unknown error.
 
@@ -73,7 +73,7 @@ Please check that @HOME@ variable is actually pointing to your home folder. use 
 
 See another example of this issue "here":http://rubyforge.org/tracker/?func=detail&atid=715&aid=27978&group_id=167
 
-h3. <a name="cygwin">Mix and matching of RubyInstaller with cygwin will fail.</a>
+h3. <a name="cygwin"></a>Mix and matching of RubyInstaller with cygwin will fail.
 
 To be able to install and compile certain RubyGems with RubyInstaller, you need to have the [[Development Kit]] installed. While the DevKit is based on MinGW and MSYS, it is not recommended use a different version than the one provided by RubyInstaller Team.
 
