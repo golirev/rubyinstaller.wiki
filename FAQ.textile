@@ -42,7 +42,7 @@ h4. <a name="goals">Q:</a> What are the goals of this project?  Why does this pr
 Specifically, the goals of the RubyInstaller are:
 
 # Provide a easy to use Windows installer for quickly and painlessly installing a fully functioning baseline MRI Ruby environment on Windows platforms.
-# Provide an optional development kit for those interested in building mswin32-compatible Ruby extensions natively on Windows platforms using a MSys/MinGW based toolchain.
+# Provide an optional [[Development Kit]] for those interested in building mswin32-compatible Ruby extensions natively on Windows platforms using a MSys/MinGW based toolchain.
 # Provide a build environment via this project and complementary projects like "rake-compiler":http://github.com/luislavena/rake-compiler/tree/master to help developers easily build Ruby and Ruby C extensions from source code.
 # Add value to the growing community of Windows-based Ruby developers by providing a place that summarizes the hard won lessons and issues with building Ruby and Ruby C extensions natively on Windows.
 
