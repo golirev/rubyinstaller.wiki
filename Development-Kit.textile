@@ -41,7 +41,7 @@ h3. Installation Detail - Step 2
 
 h3. Installation Detail - Step 3
 
-* Left double-click the self-extracting executable downloaded from Step 2 and choose a directory (without spaces) to install the DevKit artifacts into. For example, @C:\DevKit@. In the instructions that follow, the directory that you selected is identified as @<DEVKIT_INSTALL_DIR>@.
+* Left double-click the self-extracting executable (SFX) downloaded from Step 2 and choose a directory (without spaces) to install the DevKit artifacts into. For example, @C:\DevKit@. *NOTE:* the SFX is really a 7-Zip archive with a bit of embedded magic. If you already have "7-Zip":http://7-zip.org/ installed, you can simply right-click it and extract it's contents as you would a normal 7z archive. In the instructions that follow, the directory that you selected is identified as @<DEVKIT_INSTALL_DIR>@.
 
 h3. Installation Detail - Step 4
 
