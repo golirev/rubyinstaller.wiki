@@ -108,11 +108,9 @@ In the original installers, lot of gems and packages were bundled.  Some of thos
 
 Instead of investing the RubyInstaller Team's limited time on fixing those packages, we decided to focus on improving the overall user experience on Windows-based systems by providing a rock-solid Ruby baseline installation from which you can build upon based upon your unique needs.
 
-We acknowledge that some gems will not work, and some others will not install. That's why we are providing a Development Kit (DevKit) to ease the process of rebuilding the gems for your Ruby installation.  The DevKit contains the needed tools to compile or successfully install gems that are not ready for this version of Ruby.
+We acknowledge that some gems will not work, and some others will not install. That's why we provide a Development Kit (DevKit) to ease the process of rebuilding the gems for your Ruby installation.  The DevKit contains the needed tools to compile or successfully install gems that are not ready for this version of Ruby.
 
-We plan to offer the DevKit as a gem in the near future.  Please stay tuned for more info.
-
-For now, the Development Kit can be downloaded from "RubyInstaller Downloads":http://rubyinstaller.org/downloads/
+The Development Kit can be downloaded from "RubyInstaller Downloads":http://rubyinstaller.org/downloads/
 
 h4. <a name="bundled_scite">Q:</a> Where is SciTE editor that was bundled before? I want it back!
 
@@ -135,7 +133,7 @@ h4. <a name="legacy_dk">Q:</a> How do I uninstall the legacy DevKit?
  
 h4. <a name="upgrade_dk">Q:</a> How do I upgrade the SFX DevKit when a new version becomes available?
 
-*A:* The self-extracting executable (SFX) DevKit version does not require one to separately download the 7-Zip tool in order to install it. Simply download the executable, double-click, choose an install directory and extract. While you'll need to do a bit of [[configuration|Development Kit]], installation is straight forward. However, as the SFX is not a full-featured installer, upgrading the SFX DevKit to a newer version requires some manual work, but not too much.
+*A:* The self-extracting executable (SFX) DevKit version does not require one to separately download the 7-Zip tool in order to install it. Simply download the executable, double-click, choose an install directory and extract. While you'll need to do a bit of [[configuration|Development Kit]], installation is straight forward. However, as the SFX is not a full-featured installer, upgrading the SFX DevKit to a newer version requires some manual work, but not too much. *NOTE:* the SFX is really a 7-Zip archive with a bit of embedded magic. If you already have 7-Zip installed, you can simply right-click it and extract it’s contents as you would a normal 7z archive.
 
 A typical update can be as simple as:
 
@@ -149,7 +147,7 @@ h3=. DevKit Installer
 
 h4. <a name="dk_installer_status">Q:</a> I love the RubyInstaller, but where's the DevKit installer?
 
-*A:* Glad to hear you like it! We're working on creating a DevKit installer that's just as easy to use as the RubyInstaller. If you'd like to help speed things along, drop by the [[RubyInstaller Google Group|http://groups.google.com/group/rubyinstaller]] and let us know how you'd like to help.
+*A:* Glad to hear you like it! We're started the work to create a DevKit installer that's just as easy to use as the RubyInstaller. However, there hasn't been much demand for the DevKit installer. However, if you'd like to help speed things along, drop by the [[RubyInstaller Google Group|http://groups.google.com/group/rubyinstaller]] and let us know how you'd like to help.
 
 h3=. Development and Contributing
 
