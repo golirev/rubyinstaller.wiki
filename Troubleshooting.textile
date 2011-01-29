@@ -6,6 +6,7 @@ Here you'll find a list of the common issues some users have experienced and som
 * "Can't install gems under Windows 7":#gems_win7
 * "It fails to install gems":#gems_fails
 * "Do not mix with Cygwin":#cygwin
+* "All installed fine but can't compile gems under Vista":#gems_fails_vista
 
 h2. Troubleshooting Details
 
@@ -80,3 +81,33 @@ To be able to install and compile certain RubyGems with RubyInstaller, you need 
 Do not confuse MSYS with Cygwin. While Cygwin contains GCC, make and other tools also available in the Development Kit, is not the same and having it in the @PATH@ will interfere with the correct behavior of RubyInstaller.
 
 At all times *avoid having cygwin in your PATH* when working with RubyInstaller and the Development Kit.
+
+h3. <a name="gems_fails_vista"></a>All installed fine but can't compile gems under Vista
+
+Under certain versions of Windows Vista, you might find unable to compile gems even after correct installation of RubyInstaller and the DevKit.
+
+If you receive this message:
+
+<pre>
+C:/Ruby192/lib/ruby/1.9.1/mkmf.rb:368:in `try_do': The complier failed
+to generate an executable file. (RuntimeError)
+You have to install development tools first.
+</pre>
+
+And you dig into @mkmf.log@ (found inside the gem directory) you will see something like this:
+
+<pre>"gcc -o conftest -IC:/Ruby192/include/ruby-1.9.1/i386-mingw32 -IC:/Ruby192/include/ruby-1.9.1/ruby/backward
+-IC:/Ruby192/include/ruby-1.9.1 -I.     -O3 -g -Wextra -Wno-unused-parameter -Wno-parentheses -Wpointer-arith 
+-Wwrite-strings -Wno-missing-field-initializers -Wno-long-long conftest.c  -L. -LC:/Ruby192/lib -L.      
+-lmsvcrt-ruby191-static  -lshell32 -lws2_32  "
+gcc: CreateProcess: No such file or directory</pre>
+
+Which indicates an error of GCC to invoke one of it's internal processes. A simple workaround to this issue will be add an special directory to the @PATH@, like this:
+
+<pre>SET PATH=%PATH%;C:\DevKit\mingw\libexec\gcc\mingw32\4.5.1</pre>
+
+Please adjust @C:\DevKit@ accordingly to your DevKit installation directory and @4.5.1@ to the version of the DevKit you installed (e.g. 3.4.5, 4.5.1).
+
+This is a known bug of GCC on Windows Vista and a request for better message "already exist":http://sourceforge.net/tracker/?func=detail&aid=3092806&group_id=2435&atid=102435 for MinGW project.
+
+You can find all the details of this issue in "this thread":http://groups.google.com/group/rubyinstaller/browse_thread/thread/0c3d6e5e39464bc8 on our group.
