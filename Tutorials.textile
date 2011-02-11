@@ -8,8 +8,8 @@
 * "Installing Ruby 1.9.1, Rails 2.3.2, and Postgres":http://blog.smajn.net/2009/07/installing-ruby-191-rails-232-and.html by Matt Haley
 * "Installing Rails on Windows – The complete tutorial – Part 1: Installing Ruby and rubygems":http://blog.revocab.com/2010/11/13/installing-rails-on-windows-the-complete-tutorial-part-1-installing-ruby-and-rubygems/ by Máté Solymosi
 * "Installing Rails on Windows – The complete tutorial – Part 2: Installing Rails and gems for MySQL and SQLite":http://blog.revocab.com/2010/11/13/installing-rails-on-windows-the-complete-tutorial-part-2-installing-rails/ by Máté Solymosi
-* "Installing latest RMagick using RubyInstaller and DevKit with ruby 1.9.x" :http://www.waydotnet.com/blog/2010/02/rmagick-on-ruby-1-9-1-i386-mingw32-work-d/
-* "Installing latest RMagick using RubyInstaller and DevKit" :http://phosphor-escence.blogspot.com/2010/10/install-rmagick-on-mingw-and-msys.html by Youhei Kondou
+* "Installing latest RMagick using RubyInstaller and DevKit with ruby 1.9.x":http://www.waydotnet.com/blog/2010/02/rmagick-on-ruby-1-9-1-i386-mingw32-work-d/ by Carlo Bertini
+* "Installing latest RMagick using RubyInstaller and DevKit":http://phosphor-escence.blogspot.com/2010/10/install-rmagick-on-mingw-and-msys.html by Youhei Kondou
 * "How to build and compile your own sqlite3 gem on windows":http://programming-gone-awry.blogspot.com/2009/05/how-to-install-sqlite3-binaries-on-ruby.html by Roger Pack
 * "How to build and compile your own mysql gem on windows":http://programming-gone-awry.blogspot.com/2009/05/mingw-ruby-1918-how-to-install-mysql.html by Roger Pack
 * "RubyInstaller: Getting mysql gem to build its native extensions":http://humanzz.spaces.live.com/blog/cns!82322F9506CB0449!1744.entry?&_c02_vws=1 by Ahmed Sobhi
