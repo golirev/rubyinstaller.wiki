@@ -1,4 +1,4 @@
-Having a problem when installing or using RubyInstaller? Life is full of _glitches_ and _details_, hehehe.
+Having a problem when installing or using RubyInstaller? Life is full of _glitches_ and _details_, we all know that.
 
 Here you'll find a list of the common issues some users have experienced and some guidance to help solve them. Please feel free to add your own experiences and resolutions!
 
@@ -8,6 +8,7 @@ Here you'll find a list of the common issues some users have experienced and som
 * "Do not mix with Cygwin":#cygwin
 * "All installed fine but can't compile gems under Vista":#gems_fails_vista
 * "No such file or directory -- extconf.rb":#gems_fails_autorun
+* "Executing gem or Ruby generates random segfaults":#dep_segfault
 
 h2. Troubleshooting Details
 
@@ -149,3 +150,19 @@ The columns of information are _Key_, _Type_ and _Value_. If you see a key named
 <pre>REG DELETE "HKCU\Software\Microsoft\Command Processor" /v AutoRun</pre>
 
 Once you're done, try opening a new command prompt and executing gem installation again.
+
+h3. <a name="dep_segfault"></a>Executing gem or Ruby generates random segfaults
+
+Under certain versions of Windows, specially on Server editions, you might encounter that Ruby generates random segfaults attempting to use extensions like @zlib@ or @openssl@, which are normal when using RubyGems.
+
+Symptom: invoking @gem install@ will produce something like the following:
+
+<pre>C:\Users\sysadmin>gem install mysql
+C:/Ruby186/lib/ruby/1.8/i386-mingw32/openssl.so: [BUG] Segmentation fault
+ruby 1.8.6 (2010-02-04) [i386-mingw32]</pre>
+
+If that is the case, DEP(Data Execution Prevention) might be interfering with Ruby extension loading mechanism. DEP is on by default in the Server editions of Windows.
+
+This is covered by "KB875352":http://support.microsoft.com/kb/875352 which provides you details on different modes of execution.
+
+At this time, Ruby executable needs to be added to DEP exclusion list for it to work properly. Please see your Operating System documentation (or the above Knowledge Base article).
