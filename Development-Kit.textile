@@ -49,9 +49,7 @@ h4. Test Installation
 
 h4. Troubleshooting
 
-While we have extensively tested the DevKit, we still see some users have issues with it. Because of that, we would like to get more details on your environment to help us determine the root issue and better document it in the future.
-
-Please fill in "this form":https://spreadsheets.google.com/viewform?formkey=dG1DajlXc0luLTNKdUhYOWRlZ2FleVE6MQ with the details of your installation. It will help us to help you.
+Please refer to [[Troubleshooting]] for known issues or "RubyInstaller Google Group":http://groups.google.com/group/rubyinstaller for further help.
 
 h3. Example Native RubyGem Installations using the DevKit
 
