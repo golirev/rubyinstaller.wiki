@@ -2,6 +2,8 @@ Having a problem when installing or using RubyInstaller? Life is full of _glitch
 
 Here you'll find a list of the common issues some users have experienced and some guidance to help solve them. Please feel free to add your own experiences and resolutions!
 
+For further help, refer to the "rubyinstaller email group":http://groups.google.com/group/rubyinstaller/topics
+
 * "Missing ruby.h file":#ruby_h
 * "Can't install gems under Windows 7":#gems_win7
 * "It fails to install gems":#gems_fails
