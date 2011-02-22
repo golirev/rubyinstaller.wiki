@@ -11,6 +11,7 @@ For further help, refer to the "rubyinstaller email group":http://groups.google.
 * "All installed fine but can't compile gems under Vista":#gems_fails_vista
 * "No such file or directory -- extconf.rb":#gems_fails_autorun
 * "Executing gem or Ruby generates random segfaults":#dep_segfault
+* "error: patch failed:":#patch_failed
 
 h2. Troubleshooting Details
 
@@ -168,3 +169,9 @@ If that is the case, DEP(Data Execution Prevention) might be interfering with Ru
 This is covered by "KB875352":http://support.microsoft.com/kb/875352 which provides you details on different modes of execution.
 
 At this time, Ruby executable needs to be added to DEP exclusion list for it to work properly. Please see your Operating System documentation (or the above Knowledge Base article).
+
+h3. <a name="patch_failed"></a>error: patch failed
+
+If you see a message like "error: patch failed: sandbox/src-openssl/e_os2.h:264", then you have git set up incorrectly. The 'autocrlf' setting will screw up the white space in the patches, and they'll fail to apply.
+
+To fix this, run `git config --global core.autocrlf false`. To make sure it worked, run `git config core.autocrlf` and it should respond with `false`. Then _re-clone_ rubyinstaller, and all should be well.
