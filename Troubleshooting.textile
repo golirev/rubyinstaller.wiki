@@ -172,6 +172,6 @@ At this time, Ruby executable needs to be added to DEP exclusion list for it to 
 
 h3. <a name="patch_failed"></a>error: patch failed
 
-If you see a message like "error: patch failed: sandbox/src-openssl/e_os2.h:264", then you have git set up incorrectly. The 'autocrlf' setting will screw up the white space in the patches, and they'll fail to apply.
+If you see a message like @error: patch failed: sandbox/src-openssl/e_os2.h:264@, then you have @git@ set up incorrectly. The @autocrlf@ setting will screw up the white space in the patches, and they'll fail to apply.
 
-To fix this, run `git config --global core.autocrlf false`. To make sure it worked, run `git config core.autocrlf` and it should respond with `false`. Then _re-clone_ rubyinstaller, and all should be well.
+To fix this, run @git config --global core.autocrlf false@. To make sure it worked, run @git config core.autocrlf@ and it should respond with @false@. Then _re-clone_ rubyinstaller, and all should be well.
