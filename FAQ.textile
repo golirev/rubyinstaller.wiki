@@ -26,6 +26,7 @@ h2. DevKit Installer FAQs
 h2. Development and Contributing FAQs
 
 * "How should I configure MSysGit before contributing or trying to use the project build recipes?":#git_config
+* "How do I build a GDB-friendly Ruby with the build recipes?":#dbg_build
 * "I've contacted the gem author but he/she can't build me a Windows binary gem. What now?":#diy_gem
 * "Why can't I just download a binary Ruby distribution from the main ruby-lang site?":#mri_binary
 * "Why should I use the RubyInstaller environment rather than downloading the free Microsoft tools and a binary Ruby distribution from the ruby-lang site?":#ms_mri
@@ -153,11 +154,24 @@ h3=. Development and Contributing
 
 h4. <a name="git_config">Q:</a> How should I configure MSysGit before contributing or trying to use the project build recipes?
 
-*A:* Ensure your global configuration contains at least the following settings, ensure cygwin is *not* on your *PATH*, and no strange variables in your @.bashrc@ or @.bash_profile@ hidden in your *HOME* directory.
+*A:* Ensure your global configuration contains at least the following settings, ensure cygwin is *not* on your @PATH@, and no strange variables in your @.bashrc@ or @.bash_profile@ hidden in your @HOME@ directory.
 
 bc. C:\>git config --global --list
 core.autocrlf=false
 push.default=current
+
+h4. <a name="dbg_build">Q:</a> How do I build a GDB-friendly Ruby with the build recipes?
+
+*A:* By default, all RubyInstaller downloads are already GDB-friendly as they are built with the @-g@ option. For performance reasons they're also optimized with the @-O3@ option that can interfere with debugging. For intense debugging sessions, your Ruby should be built with @-ggdb3 -O0@ and the easiest way to do this is to override the default build configuration by placing a @.rb@ file in the @override@ subdirectory of your RubyInstaller clone similar to the following. Finally, run something similar to @rake ruby19 debug_build=1@ and look in the @sandbox/ruby19_mingw@ subdir for your new GDB-friendlier RubyInstaller build.
+
+bc.. # file: override/debug_build.rb
+if ENV['DEBUG_BUILD'] then
+  puts '[INFO] Generating debug optimized build...'
+
+  # enable debug 1.9.x builds
+  RubyInstaller::Ruby19.configure_options << "optflags='-O0'"
+  RubyInstaller::Ruby19.configure_options << "debugflags='-ggdb3'"
+end
 
 h4. <a name="diy_gem">Q:</a> I've tried to contact the gem author and he/she said doesn't have a Windows-based system on which to build a binary gem for me.
 
