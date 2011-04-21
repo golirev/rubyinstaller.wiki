@@ -11,6 +11,7 @@ For further help, refer to the "rubyinstaller email group":http://groups.google.
 * "All installed fine but can't compile gems under Vista":#gems_fails_vista
 * "No such file or directory -- extconf.rb":#gems_fails_autorun
 * "Executing gem or Ruby generates random segfaults":#dep_segfault
+* "Cannot install mysql or mysql2 gem with my system MySQL":#gems_mix_bits
 * "error: patch failed:":#patch_failed
 
 h2. Troubleshooting Details
@@ -169,6 +170,22 @@ If that is the case, DEP(Data Execution Prevention) might be interfering with Ru
 This is covered by "KB875352":http://support.microsoft.com/kb/875352 which provides you details on different modes of execution.
 
 At this time, Ruby executable needs to be added to DEP exclusion list for it to work properly. Please see your Operating System documentation (or the above Knowledge Base article).
+
+h3. <a name="gems_mix_bits"></a>Cannot install mysql or mysql2 gem with my system MySQL
+
+This issue normally happens under 64bits editions of Windows with 64bits installations of MySQL server (5.0, 5.1 or 5.5)
+
+RubyInstaller, at this time is provided *only* in 32bits, meaning that it cannot link or use 64bits libraries like @libmysql.dll@ present in a 64bits installation of MySQL.
+
+To workaround this issue, you need to download a 32bits version of these libraries and use them during gem installation:
+
+<pre>gem install mysql -- --with-mysql-include=X:\include --with-mysql-lib=X:\lib\opt</pre>
+
+Where @X:\@ needs to be replaced with a path *without* spaces where the 32bits version of MySQL was extracted.
+
+If you can't find a 32bits version of MySQL, I recommend you download "MySQL Connector/C":http://dev.mysql.com/downloads/connector/c/, which is an independent version of @libmysql.dll@ that do not tie you to a version specific MySQL API.
+
+Once compiled and installed, copy @libmysql.dll@ from @lib@ into your Ruby's @bin@ directory.
 
 h3. <a name="patch_failed"></a>error: patch failed
 
