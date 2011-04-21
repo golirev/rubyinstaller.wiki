@@ -179,9 +179,9 @@ RubyInstaller, at this time is provided *only* in 32bits, meaning that it cannot
 
 To workaround this issue, you need to download a 32bits version of these libraries and use them during gem installation:
 
-<pre>gem install mysql -- --with-mysql-include=X:\include --with-mysql-lib=X:\lib\opt</pre>
+<pre>gem install mysql --platform=ruby -- --with-mysql-include=X:\include --with-mysql-lib=X:\lib\opt</pre>
 
-Where @X:\@ needs to be replaced with a path *without* spaces where the 32bits version of MySQL was extracted.
+Where @X:\@ needs to be replaced with a path *without* spaces where the 32bits version of MySQL was extracted. @--platform=ruby@ will force the compilation and avoid the installation of the binary version of the gem. Remember to uninstall any previous version using @gem uninstall mysql --all@ before.
 
 If you can't find a 32bits version of MySQL, I recommend you download "MySQL Connector/C":http://dev.mysql.com/downloads/connector/c/, which is an independent version of @libmysql.dll@ that do not tie you to a version specific MySQL API.
 
