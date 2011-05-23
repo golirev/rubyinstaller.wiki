@@ -1,5 +1,9 @@
 RubyInstaller doesn't came with a editor bundled, but nothing stop you install it manually. The following are links to different pages that describe either installation steps to get them working or a list with recommended editors.
 
+h3. vim
+
+You should try it, at least.
+
 h3. SciTE
 
 Marcos Ricardo has published installation steps for Ruby 1.9.1 and configuration of SciTE, which you can take a look "here":http://www.public.marcric.com/installingruby.html
