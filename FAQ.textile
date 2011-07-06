@@ -26,6 +26,7 @@ h2. DevKit Installer FAQs
 h2. GUIs and the RubyInstaller FAQs
 
 * "I see the RubyInstaller can optionally install the Tcl/Tk GUI toolkit. Tell me more!":#tcltk_intro
+* "Will the RubyInstaller's Tcl/Tk conflict with an existing Tcl/Tk?":#tcltk_noconflict
 * "Where can I learn more about building GUIs in Ruby with Tcl/Tk?":#tcltk_tuts
 * "Can I build GUIs in Ruby with GTK+?":#gtk_intro
 
