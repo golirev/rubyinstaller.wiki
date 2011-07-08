@@ -40,6 +40,7 @@ h2. Development and Contributing FAQs
 * "I think I've found a bug.  Where do I submit it?":#bug_submit
 * "Where do I go to contribute or make a suggestion?":#mailing_list
 
+***
 
 h3=. General
 
@@ -79,6 +80,9 @@ c:\>rubyinstaller.exe /silent
 
 # silent install to custom dir with no file associations nor PATH update
 c:\>rubyinstaller.exe /silent /dir="e:\my_test_ruby"
+
+# silent install to default dir with private Tcl/Tk library installation
+c:\>rubyinstaller.exe /silent /tasks=addtk
 
 # very silent install to default dir with file associations but no PATH update
 c:\>rubyinstaller.exe /verysilent /tasks=assocfiles
@@ -133,6 +137,8 @@ h4. <a name="work_now">Q:</a> Got it, but what if I want those gems to work righ
 
 *A:* If those gems don't work out of the box with DevKit installed, please contact the gem author and make them aware of this compatibility issue with their gem.
 
+***
+
 h3=. DevKit self-extracting executable (SFX)
 
 h4. <a name="legacy_dk">Q:</a> How do I uninstall the legacy DevKit?
@@ -151,11 +157,35 @@ A typical update can be as simple as:
 4. Review your @config.yml@ file to ensure it contains the root directories of all the installed Rubies you want enhanced to use the DevKit.
 5. From a Command Prompt, @cd@ into the @<DEVKIT_INSTALL_DIR>@ directory and run @ruby dk.rb install --force@. This will cause all your installed Rubies listed in @config.yml@ to use the updated SFX DevKit when building native gems *and* update the DevKit's helper scripts (@devkit.rb@ and @operating_system.rb@) with any new functionality. For safety, the original helper scripts are timestamp archived beside the new helper scripts. It's always a good idea to review the two versions (and potentially make modifications) to ensure configuration specific to your system still works as expected.
 
+***
+
 h3=. DevKit Installer
 
 h4. <a name="dk_installer_status">Q:</a> I love the RubyInstaller, but where's the DevKit installer?
 
 *A:* Glad to hear you like it! We're started the work to create a DevKit installer that's just as easy to use as the RubyInstaller. However, there hasn't been much demand for the DevKit installer. However, if you'd like to help speed things along, drop by the [[RubyInstaller Google Group|http://groups.google.com/group/rubyinstaller]] and let us know how you'd like to help.
+
+***
+
+h3=. GUIs and the RubyInstaller
+
+h4. <a name="tcltk_intro">Q:</a> I see the RubyInstaller can optionally install the Tcl/Tk GUI toolkit. Tell me more!
+
+*A:* _in process_
+
+h4. <a name="tcltk_noconflict">Q:</a> Will the RubyInstaller's Tcl/Tk conflict with an existing Tcl/Tk?
+
+*A:* No. The (optional) Tcl/Tk support is private to the RubyInstaller and will not conflict with an existing Tcl/Tk installation you may already have installed. If the RubyInstaller's private copy does conflict, we've overlooked something and it's a bug that *must* be fixed. Please let us know ASAP if this ever happens.
+
+h4. <a name="tcltk_tuts">Q:</a> Where can I learn more about building GUIs in Ruby with Tcl/Tk?
+
+*A:* While Google is your friend for this one, this "Ruby Tk tutorial":http://www.tkdocs.com/tutorial/index.html is a fantastic first step. 
+
+h4. <a name="gtk_intro">Q:</a> Can I build GUIs in Ruby with GTK+?
+
+*A:* Absolutely. The "Ruby-GNOME2 project":http://ruby-gnome2.sourceforge.jp/ provides a 1.8/1.9 native Rubygem for RubyInstaller environments that includes all required dependencies. To get started simply type @gem install gtk2@ and start building your next GUI in Ruby! Check out their "tutorial":http://ruby-gnome2.sourceforge.jp/hiki.cgi?tut-gtk for more info.
+
+***
 
 h3=. Development and Contributing
 
