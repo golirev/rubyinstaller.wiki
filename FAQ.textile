@@ -171,7 +171,11 @@ h3=. GUIs and the RubyInstaller
 
 h4. <a name="tcltk_intro">Q:</a> I see the RubyInstaller can optionally install the Tcl/Tk GUI toolkit. Tell me more!
 
-*A:* _in process_
+*A:* Both the *.exe* installers and *.7z* archives include the libraries required to develop GUI applications in Ruby using the integrated Tcl/Tk toolkit. The Tcl/Tk toolkit is integrated with the RubyInstaller in such a way so as to not conflict with existing Tcl/Tk installations (e.g. - ActiveState's ActiveTcl) you may have installed on your system.
+
+If you install Ruby using the *.exe* installers, the Tcl/Tk installation is optional. Simply opt-in by selecting a checkbox in the GUI or specify the *addtk* task if installing silently from the command line. If you don't want Tcl/Tk support, there's nothing extra you need to do.
+
+If you install Ruby by extracting from the *.7z* archives, Tcl/Tk support is already integrated and ready to use without further configuration from you.
 
 h4. <a name="tcltk_noconflict">Q:</a> Will the RubyInstaller's Tcl/Tk conflict with an existing Tcl/Tk?
 
@@ -179,7 +183,7 @@ h4. <a name="tcltk_noconflict">Q:</a> Will the RubyInstaller's Tcl/Tk conflict w
 
 h4. <a name="tcltk_tuts">Q:</a> Where can I learn more about building GUIs in Ruby with Tcl/Tk?
 
-*A:* While Google is your friend for this one, this "Ruby Tk tutorial":http://www.tkdocs.com/tutorial/index.html is a fantastic first step. 
+*A:* While Google is your friend for this one, this "Ruby Tk tutorial":http://www.tkdocs.com/tutorial/index.html is a fantastic first step. As the installers and archives include the required Tcl/Tk libraries and Ruby's Tk extension, you can skip the tutorial's installation section and jump directly to the examples.
 
 h4. <a name="gtk_intro">Q:</a> Can I build GUIs in Ruby with GTK+?
 
