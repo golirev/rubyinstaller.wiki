@@ -26,7 +26,9 @@ h2. DevKit Installer FAQs
 h2. GUIs and the RubyInstaller FAQs
 
 * "I see the RubyInstaller can optionally install the Tcl/Tk GUI toolkit. Tell me more!":#tcltk_intro
+* "Why was Tcl/Tk selected as the GUI toolkit to be bundled with the RubyInstaller?":#tcltk_why 
 * "Will the RubyInstaller's Tcl/Tk conflict with an existing Tcl/Tk?":#tcltk_noconflict
+* "Can I use an existing Tcl/Tk installation with the RubyInstaller Ruby?":#tcltk_alts
 * "Where can I learn more about building GUIs in Ruby with Tcl/Tk?":#tcltk_tuts
 * "Can I build GUIs in Ruby with GTK+?":#gtk_intro
 
@@ -177,9 +179,17 @@ If you install Ruby using the *.exe* installers, the Tcl/Tk installation is opti
 
 If you install Ruby by extracting from the *.7z* archives, Tcl/Tk support is already integrated and ready to use without further configuration from you.
 
+h4. <a name="tcltk_why">Q:</a> Why was Tcl/Tk selected as the GUI toolkit to be bundled with the RubyInstaller?
+
+*A:* _*in process*_
+
 h4. <a name="tcltk_noconflict">Q:</a> Will the RubyInstaller's Tcl/Tk conflict with an existing Tcl/Tk?
 
 *A:* No. The (optional) Tcl/Tk support is private to the RubyInstaller and will not conflict with an existing Tcl/Tk installation you may already have installed. If the RubyInstaller's private copy does conflict, we've overlooked something and it's a bug that *must* be fixed. Please let us know ASAP if this ever happens.
+
+h4. <a name="tcltk_alts">Q:</a> Can I use an existing Tcl/Tk installation with the RubyInstaller Ruby?
+
+*A:* No. _*in process*_
 
 h4. <a name="tcltk_tuts">Q:</a> Where can I learn more about building GUIs in Ruby with Tcl/Tk?
 
