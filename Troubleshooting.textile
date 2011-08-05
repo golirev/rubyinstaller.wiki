@@ -9,7 +9,7 @@ For further help, refer to the "rubyinstaller email group":http://groups.google.
 * "It fails to install gems":#gems_fails
 * "Do not mix with Cygwin":#cygwin
 * "All installed fine but can't compile gems under Vista":#gems_fails_vista
-* "No such file or directory -- extconf.rb":#gems_fails_autorun
+* "ERROR: Failed to build gem native extension":#gems_fails
 * "Executing gem or Ruby generates random segfaults":#dep_segfault
 * "Cannot install mysql or mysql2 gem with my system MySQL":#gems_mix_bits
 * "error: patch failed:":#patch_failed
@@ -118,7 +118,7 @@ This is a known bug of GCC on Windows Vista and a request for better message "al
 
 You can find all the details of this issue in "this thread":http://groups.google.com/group/rubyinstaller/browse_thread/thread/0c3d6e5e39464bc8 on our group.
 
-h3. <a name="gems_fails_autorun"></a>No such file or directory -- extconf.rb
+h3. <a name="gems_fails"></a>ERROR: Failed to build gem native extension
 
 You've installed both RubyInstaller and DevKit following "the instructions":http://github.com/oneclick/rubyinstaller/wiki/Development-Kit but during gem installation, you receive a message like this:
 
@@ -132,9 +132,28 @@ C:/ruby/bin/ruby.exe extconf.rb
 C:/ruby/bin/ruby.exe: No such file or directory -- extconf.rb
 (LoadError)</pre>
 
-This has been "reported to our group":http://groups.google.com/group/rubyinstaller/browse_thread/thread/9cf78aa97fe7dbd3 and after a long back and forth investigation, we found the root of the issue.
+Or sometimes just this:
 
-Using a command prompt, invoke the following commands:
+<pre><code>ERROR:  Error installing rdiscount:
+       ERROR: Failed to build gem native extension.
+
+       C:/Ruby187/bin/ruby.exe extconf.rb</code></pre>
+
+This has been reported to our group "here":http://groups.google.com/group/rubyinstaller/browse_thread/thread/9cf78aa97fe7dbd3 and "here":http://groups.google.com/group/rubyinstaller/browse_thread/thread/7fd94dce56e9b72c
+
+After a long back and forth investigation, we found two possible causes for this issue: AutoRun registry setting and @COMSPEC@ environment variable.
+
+Using a command prompt, invoke the following command:
+
+<pre>SET COMSPEC</pre>
+
+If in the output you see something different than @cmd.exe@ as value for that variable, then please adjust it to use @cmd.exe@
+
+Some tools might change your command processor command, which interferes with Ruby invoking child processes.
+
+Change that and try to install the gem again.
+
+If the problem persist, invoke the following commands in the same command prompt:
 
 <pre>REG QUERY "HKCU\Software\Microsoft\Command Processor"
 REG QUERY "HKLM\Software\Microsoft\Command Processor"</pre>
