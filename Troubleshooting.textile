@@ -139,11 +139,11 @@ Or sometimes just this:
 
        C:/Ruby187/bin/ruby.exe extconf.rb</code></pre>
 
-This has been reported to our group "here":http://groups.google.com/group/rubyinstaller/browse_thread/thread/9cf78aa97fe7dbd3 and "here":http://groups.google.com/group/rubyinstaller/browse_thread/thread/7fd94dce56e9b72c, and are described below as Scenario A and B.
+This has been reported to our group "here":http://groups.google.com/group/rubyinstaller/browse_thread/thread/9cf78aa97fe7dbd3 and "here":http://groups.google.com/group/rubyinstaller/browse_thread/thread/7fd94dce56e9b72c.
+
+After a long back and forth investigation, we found two possible causes for this issue: @COMSPEC@ environment variable (scenario A) and AutoRun registry setting (scenario B), both described below:
 
 _*Scenario A*_
-
-After a long back and forth investigation, we found two possible causes for this issue: AutoRun registry setting and @COMSPEC@ environment variable.
 
 Using a command prompt, invoke the following command:
 
