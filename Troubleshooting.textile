@@ -139,7 +139,9 @@ Or sometimes just this:
 
        C:/Ruby187/bin/ruby.exe extconf.rb</code></pre>
 
-This has been reported to our group "here":http://groups.google.com/group/rubyinstaller/browse_thread/thread/9cf78aa97fe7dbd3 and "here":http://groups.google.com/group/rubyinstaller/browse_thread/thread/7fd94dce56e9b72c
+This has been reported to our group "here":http://groups.google.com/group/rubyinstaller/browse_thread/thread/9cf78aa97fe7dbd3 and "here":http://groups.google.com/group/rubyinstaller/browse_thread/thread/7fd94dce56e9b72c, and are described below as Scenario A and B.
+
+_*Scenario A*_
 
 After a long back and forth investigation, we found two possible causes for this issue: AutoRun registry setting and @COMSPEC@ environment variable.
 
@@ -152,6 +154,8 @@ If in the output you see something different than @cmd.exe@ as value for that va
 Some tools might change your command processor command, which interferes with Ruby invoking child processes.
 
 Change that and try to install the gem again.
+
+_*Scenario B*_
 
 If the problem persist, invoke the following commands in the same command prompt:
 
