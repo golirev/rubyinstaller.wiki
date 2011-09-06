@@ -12,7 +12,6 @@ For further help, refer to the "rubyinstaller email group":http://groups.google.
 * "ERROR: Failed to build gem native extension":#gems_fails_comspec_autorun
 * "Executing gem or Ruby generates random segfaults":#dep_segfault
 * "Cannot install mysql or mysql2 gem with my system MySQL":#gems_mix_bits
-* "error: patch failed:":#patch_failed
 
 h2. Troubleshooting Details
 
@@ -209,9 +208,3 @@ Where @X:\@ needs to be replaced with a path *without* spaces where the 32bits v
 If you can't find a 32bits version of MySQL, I recommend you download "MySQL Connector/C":http://dev.mysql.com/downloads/connector/c/, which is an independent version of @libmysql.dll@ that do not tie you to a version specific MySQL API.
 
 Once compiled and installed, copy @libmysql.dll@ from @lib@ into your Ruby's @bin@ directory.
-
-h3. <a name="wiki-patch_failed"></a>error: patch failed
-
-If you see a message like @error: patch failed: sandbox/src-openssl/e_os2.h:264@, then you have @git@ set up incorrectly. The @autocrlf@ setting will screw up the white space in the patches, and they'll fail to apply.
-
-To fix this, run @git config --global core.autocrlf false@. To make sure it worked, run @git config core.autocrlf@ and it should respond with @false@. Then _re-clone_ rubyinstaller, and all should be well.
