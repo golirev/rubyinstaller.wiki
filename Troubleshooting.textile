@@ -208,3 +208,5 @@ Where @X:\@ needs to be replaced with a path *without* spaces where the 32bits v
 If you can't find a 32bits version of MySQL, I recommend you download "MySQL Connector/C":http://dev.mysql.com/downloads/connector/c/, which is an independent version of @libmysql.dll@ that do not tie you to a version specific MySQL API.
 
 Once compiled and installed, copy @libmysql.dll@ from @lib@ into your Ruby's @bin@ directory.
+
+You can find a complete walk-through of both MySQL Server installation and the gem installation on "this post":http://blog.mmediasys.com/2011/07/07/installing-mysql-on-windows-7-x64-and-using-ruby-with-it/
