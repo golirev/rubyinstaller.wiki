@@ -6,7 +6,7 @@ For further help, refer to the "rubyinstaller email group":http://groups.google.
 
 * "Missing ruby.h file":#ruby_h
 * "Can't install gems under Windows 7":#gems_win7
-* "It fails to install gems":#gems_fails
+* "Failing to install gems":#gems_fails
 * "Do not mix with Cygwin":#cygwin
 * "All installed fine but can't compile gems under Vista":#gems_fails_vista
 * "ERROR: Failed to build gem native extension":#gems_fails_comspec_autorun
@@ -73,9 +73,32 @@ RubyGems Environment:
 
 Specially, pay attention to @INSTALLATION DIRECTORY@ and @GEM PATH@
 
-If you notice a directory with spaces there, it might be because you installed Ruby in a folder with spaces (highly not recommended) or because another environment variable in your system is interfering.
+If you notice those directories contain spaces, it might be because you installed Ruby in a folder with spaces (highly not recommended) or because another environment variable in your system is interfering. Directories with spaces often cause problems for the DevKit's GCC compiler.
 
-Please check that @HOME@ variable is actually pointing to your home folder. use @GEM_HOME@ and @GEM_PATH@ to alter where RubyGems install gems, read their docs "here":http://docs.rubygems.org/read/chapter/3#page83
+For example, when trying to smoke test the DevKit install by trying to install the rdiscount gem, investigation of the `mkmf.log` file shows that GCC can't find files required to build if Ruby is installed to a directory containing spaces (@C:\bad ruby192@ in this example.)
+
+<pre>
+# file: C:\bad ruby192\lib\ruby\gems\1.9.1\gems\rdiscount-1.6.8\ext\mkmf.log
+
+"gcc -o conftest -IC:/bad ruby192/include/ruby-1.9.1/i386-mingw32 -I"C:/bad ruby192/include/ruby-1.9.1"/ruby/backward
+-I"C:/bad ruby192/include/ruby-1.9.1" -I.     -O3 -g -Wextra -Wno-unused-parameter -Wno-parentheses -Wpointer-arith
+-Wwrite-strings -Wno-missing-field-initializers -Wno-long-long conftest.c  -L. -LC:/bad ruby192/lib -L.
+-lmsvcrt-ruby191-static  -lshell32 -lws2_32  "
+
+gcc: error: ruby192/include/ruby-1.9.1/i386-mingw32: No such file or directory
+gcc: error: ruby192/lib: No such file or directory
+
+checked program was:
+/* begin */
+1: #include "ruby.h"
+2: 
+3: #include <winsock2.h>
+4: #include <windows.h>
+5: int main() {return 0;}
+/* end */
+</pre>
+
+Also check that @HOME@ variable is actually pointing to your home folder. Use @GEM_HOME@ and @GEM_PATH@ to alter where RubyGems install gems, read their docs "here":http://docs.rubygems.org/read/chapter/3#page83
 
 See another example of this issue "here":http://rubyforge.org/tracker/?func=detail&atid=715&aid=27978&group_id=167
 
