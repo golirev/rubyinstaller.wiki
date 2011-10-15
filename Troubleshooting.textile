@@ -12,6 +12,7 @@ For further help, refer to the "rubyinstaller email group":http://groups.google.
 * "ERROR: Failed to build gem native extension":#gems_fails_comspec_autorun
 * "Executing gem or Ruby generates random segfaults":#dep_segfault
 * "Cannot install mysql or mysql2 gem with my system MySQL":#gems_mix_bits
+* "Gem commands fails if HOME maps to a network drive":#network_drive_home
 
 h2. Troubleshooting Details
 
@@ -233,3 +234,24 @@ If you can't find a 32bits version of MySQL, I recommend you download "MySQL Con
 Once compiled and installed, copy @libmysql.dll@ from @lib@ into your Ruby's @bin@ directory.
 
 You can find a complete walk-through of both MySQL Server installation and the gem installation on "this post":http://blog.mmediasys.com/2011/07/07/installing-mysql-on-windows-7-x64-and-using-ruby-with-it/
+
+h3. <a name="wiki-network_drive_home"></a>Gem commands fails if HOME maps to a network drive
+
+Setup:
+* Windows 7
+* Users home directory is set to a mapped network drive (e.g. H: is mapped to a network drive, environment variable HOMEDRIVE=H:)
+* The network drive is not currently accessible (such as only being accessible on a company network)
+* Fresh install of RailsInstaller 2.0.0
+
+Symptoms:
+* Upon creating an application "rails new APP", the last step "bundle install" fails with the following error message
+<pre>C:/RailsInstaller/Ruby1.9.2/lib/ruby/site_ruby/1.9.1/rubygems/spec_fetcher.rb:54
+:in `stat': No such file or directory - H:/ (Errno::ENOENT)
+  from C:/RailsInstaller/Ruby1.9.2/lib/ruby/site_ruby/1.9.1/rubygems/spec_fetcher.rb:54
+:in `initialize'</pre>
+
+Cause:
+* If HOME environment variable is not set, Ruby tries to use a combination of HOMEDRIVE and HOMEPATH (e.g. the unaccessible network drive) and fails.
+
+Workaround:
+* On the command line, execute "SET HOME=%USERPROFILE%", which will tell Ruby to use your user profile directory (C:\Users\xyz) as the home directory.
