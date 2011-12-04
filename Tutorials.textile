@@ -2,6 +2,7 @@
 * "Ruby1.9.2, Rails 3, SQLite3 and msysGit":http://www.wiki.devchix.com/index.php?title=Windows_-_Rails_3 by DevChix
 (just avoid msysGit @autocrlf@, set it to @false@)
 * "Ruby 1.9.2 and MongoDB experience under Windows":http://www.richardfawcett.net/2010/10/08/installing-ruby-for-mongodb-use-on-windows/ by Richard Fawcett
+* "Instalando Ruby 1.9.2 y Rails en Windows":https://github.com/rubyperu/rubyperu.github.com/wiki/Instalacion-en-Windows by Ruby-Peru group (Spanish)
 * "Ruby on Windows":http://pinoyrb.org/ruby/ruby-on-windows by Bryan Bibat
 * "Getting Started With Rails and SQLite3 on Windows":http://blog.mmediasys.com/2009/07/06/getting-started-with-rails-and-sqlite3/ by Luis Lavena
 * "Installing MySQL on Windows 7 x64 and using Ruby with it":http://blog.mmediasys.com/2011/07/07/installing-mysql-on-windows-7-x64-and-using-ruby-with-it/ by Luis Lavena
