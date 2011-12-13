@@ -4,7 +4,7 @@ h2. General FAQs
 * "What Windows versions are currently supported?":#win_ver
 * "Should I install to C:\Program Files?":#no_pgmfiles
 * "Can I install both Ruby 1.8 and Ruby 1.9?":#dual_install
-* "How do I peform a silent install with the RubyInstaller?":#wiki-silent_install
+* "How do I perform a silent install with the RubyInstaller?":#wiki-silent_install
 * "If I install both versions, is there some graceful way of selecting which version is active at a given time?":#pik
 * "Why are the installers so small?":#small_install
 * "What happened to all those nice things that the original One-Click Installer (OCI) bundled in for us?":#bundled_short
