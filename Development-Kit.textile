@@ -18,7 +18,8 @@ h3. Requirements
 
 * Window XP or greater (32 or 64-bit).
 * A Ruby installation from RubyInstaller. This is important as it will not work with any other version of Ruby (e.g. old One-Click)
-* _*[optional]*_ For RubyInstaller's previous to @1.9.2-p0@ you may feel more comfortable using the @DevKit-3.4.5-CCYYMMDD-sfx.exe@ as the earlier RubyInstallers were built using MSys/MinGW v3.4.5.  Currently no issues have been reported when either the 4.5.0 or 4.5.1 DevKit's are used with previous RubyInstaller versions.
+* _*[optional]*_ For RubyInstaller's previous to @1.9.2-p0@ you **may feel more comfortable using the @DevKit-3.4.5-CCYYMMDD-sfx.exe@ as the earlier RubyInstallers were built using MSys/MinGW v3.4.5.  Currently no issues have been reported when either the 4.5.0 or 4.5.1 DevKit's are used with previous RubyInstaller versions. 
+**NOTE: if you've installed Ruby 1.8.7 (at least for build 357), don't use the 3.4.5 installation. It will fail and you'll scratch your head for days. Just use the later version.
 
 h3. Installation Instructions
 
