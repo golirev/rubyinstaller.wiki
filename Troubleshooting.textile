@@ -43,7 +43,7 @@ Looks like @VirtualStore@ folder looses the proper permissions and is locking ou
 
 h3. <a name="win8cp_up"></a>After upgrading to Windows 8 Customer Preview, the DevKit doesn't work anymore.
 
-Just re-run the DevKit installation, using the --force switch if necessary to restore DevKit functionality.
+Just re-run the DevKit installation, using the @--force@ switch if necessary to restore DevKit functionality.
 
 h3. <a name="wiki-gems_fails"></a>For some strange reason, it fails to install gems.
 
