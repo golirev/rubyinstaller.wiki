@@ -67,6 +67,8 @@ h3. Accessing the Full MSys/MinGW Environment
 
 To access all of the MSYS/MinGW tools from a Command Prompt shell, run the @devkitvars.bat@ helper script (lives in @<DEVKIT_INSTALL_DIR>@) to update the shell's @PATH@ environment variable. Similarly, if you're using PowerShell, run the @devkitvars.ps1@ helper script.
 
+Alternatively, you can load the DevKit Environment programmatically using @require "devkit"@.
+
 h3. Building the DevKit
 
 As the DevKit is a fundamental part of the RubyInstaller build recipes, you can always build your own DevKit by simply:
