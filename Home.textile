@@ -1,6 +1,7 @@
 Welcome to the RubyInstaller wiki!
 
     * "Downloads":http://rubyinstaller.org/downloads/
+    * [[FAQ]]
     * [[Troubleshooting]]  
     * "Bug Tracker":http://github.com/oneclick/rubyinstaller/issues
     * [[Community]]
