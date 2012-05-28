@@ -94,6 +94,10 @@ c:\>rubyinstaller.exe /silent /dir="e:\my_test_ruby"
 # silent install to default dir with private Tcl/Tk library installation
 c:\>rubyinstaller.exe /silent /tasks=addtk
 
+# use Japanese installer to silently install to default dir with private Tcl/Tk,
+# file associations, and PATH update
+c:\>rubyinstaller.exe /silent /lang=ja /tasks="addtk,assocfiles,modpath"
+ 
 # very silent install to default dir with file associations but no PATH update
 c:\>rubyinstaller.exe /verysilent /tasks=assocfiles
 
