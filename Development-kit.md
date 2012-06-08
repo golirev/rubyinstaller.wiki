@@ -1,12 +1,3 @@
-<div class="page" id="wiki-wrapper">
-<div id="head">
-  <h1 class="instapaper_title">Development Kit</h1>
-  <ul class="wiki-actions readability-extra">
-    <li class="gollum-minibutton"><a class="minibutton bigger action-page-history" href="/oneclick/rubyinstaller/wiki/Development-Kit/_history">
-       <span>Page History</span>
-     </a></li>
-  </ul>
-</div>
 <div id="wiki-content">
   <div class="wrap">
   <div class="gollum-textile-content instapaper_body" id="wiki-body">
@@ -82,5 +73,4 @@
   <p id="last-edit">
     Last edited by minitech, <time title="2012-04-26 16:50:45" datetime="2012-04-26T16:50:45-07:00" class="js-relative-date">April 26, 2012</time>
   </p>
-</div>
 </div>
