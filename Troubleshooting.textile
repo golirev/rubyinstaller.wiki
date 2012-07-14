@@ -249,12 +249,15 @@ Setup:
 * Fresh install of RailsInstaller 2.0.0
 
 Symptoms:
-* Upon creating an application "rails new APP", the last step "bundle install" fails with the following error message
-<pre>C:/RailsInstaller/Ruby1.9.2/lib/ruby/site_ruby/1.9.1/rubygems/spec_fetcher.rb:54
-:in `stat': No such file or directory - H:/ (Errno::ENOENT)
-  from C:/RailsInstaller/Ruby1.9.2/lib/ruby/site_ruby/1.9.1/rubygems/spec_fetcher.rb:54
-:in `initialize'</pre>
+* Upon creating an application `rails new MYAPP`, the last step "bundle install" fails with the following error message
 
+<pre>C:/Ruby/.../rubygems/spec_fetcher.rb:54:in `stat': No such file or directory - H:/ (Errno::ENOENT)
+  from C:/Ruby/.../rubygems/spec_fetcher.rb:54:in `initialize'</pre>
+
+* Or when doing simple `gem install GEMNAME` with the following message:
+
+<pre>ERROR:  While executing gem ... (Errno::EINVAL)
+    Invalid argument - H:/</pre>
 Cause:
 * If HOME environment variable is not set, Ruby tries to use a combination of HOMEDRIVE and HOMEPATH (e.g. the unaccessible network drive) and fails.
 
