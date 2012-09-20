@@ -2,6 +2,7 @@ h2. General FAQs
 
 * "What are goals of this project?":#goals
 * "What Windows versions are currently supported?":#win_ver
+* "Why can't I just download a binary Ruby distribution from the main ruby-lang site?":#mri_binary
 * "How should my Ruby app discover if it's running on Windows?":#win_platform
 * "Should I install to C:\Program Files?":#no_pgmfiles
 * "Can I install both Ruby 1.8 and Ruby 1.9?":#dual_install
@@ -38,7 +39,6 @@ h2. Development and Contributing FAQs
 * "How should I configure MSysGit before contributing or trying to use the project build recipes?":#git_config
 * "How do I build a GDB-friendly Ruby with the build recipes?":#wiki-dbg_build
 * "I've contacted the gem author but he/she can't build me a Windows binary gem. What now?":#diy_gem
-* "Why can't I just download a binary Ruby distribution from the main ruby-lang site?":#mri_binary
 * "Why should I use the RubyInstaller environment rather than downloading the free Microsoft tools and a binary Ruby distribution from the ruby-lang site?":#ms_mri
 * "I think I've found a bug.  Where do I submit it?":#bug_submit
 * "Where do I go to contribute or make a suggestion?":#mailing_list
@@ -61,6 +61,12 @@ Specifically, the goals of the RubyInstaller are:
 h4. <a name="win_ver">Q:</a> What versions of Windows does RubyInstaller currently support?
 
 *A:* Currently RubyInstaller explicitly supports Windows XP, Windows Vista, and Windows 7 in both 32 and 64-bit flavors. By "explicit" we mean that we accept bugs discovered on those versions, we perform testing of the installer on those versions, and we use code that supports those versions. This doesn't mean that RubyInstaller may not work on other Windows flavors, it just means that we've had to focus our resources on supporting the more mainstream Windows versions.
+
+h4. <a name="mri_binary">Q:</a> I understand the project goals, but why can't I simply download the latest MRI binary distributions for Windows from "ruby-lang.org":http://www.ruby-lang.org/en/downloads/?
+
+*A:* The binary packages for Windows found on "ruby-lang.org":http://www.ruby-lang.org/en/downloads/ lack several key components, such as OpenSSL, Zlib and Readline, which results in a broken experience for users trying install these binary distributions out-of-the-box. To compound the issue, other extensions are built-in, but lack essential bindings such as Tk and gdbm. 
+
+Locating and installing the correct versions of these missing components can be tricky; RubyInstaller seeks to alleviate these difficulties and make the installation process dead-simple by providing everything you need to get started in one straightforward installation package.
 
 h4. <a name="win_platform">Q:</a> How should my Ruby app determine if it's running on Windows?
 
@@ -251,12 +257,6 @@ With this tool the gem authors can compile and build gems for Windows users from
 There are already plenty of other gem authors using rake-compiler, so please give the following link to the gem author so they can take a look to those implementations for examples of how they might use rake-compiler to update their gems.
 
 "http://wiki.github.com/luislavena/rake-compiler/projects-using-rake-compiler":http://wiki.github.com/luislavena/rake-compiler/projects-using-rake-compiler
-
-h4. <a name="mri_binary">Q:</a> I understand the project goals, but why can't I simply download the latest MRI binary distributions for Windows from "ruby-lang.org":http://www.ruby-lang.org/en/downloads/?
-
-*A:* The binary packages for Windows found on "ruby-lang.org":http://www.ruby-lang.org/en/downloads/ lack several key components, such as OpenSSL, Zlib and Readline, which results in a broken experience for users trying install these binary distributions out-of-the-box. To compound the issue, other extensions are built-in, but lack essential bindings such as Tk and gdbm. 
-
-Locating and installing the correct versions of these missing components can be tricky; RubyInstaller seeks to alleviate these difficulties and make the installation process dead-simple by providing everything you need to get started in one straightforward installation package.
 
 h4. <a name="ms_mri">Q:</a> Now that Microsoft is providing its free Visual C++ Express editions and including build tools such as cl, link, nmake, etc as part of the Windows SDK (as of mid-2009), why can't I just download the MRI binary and Visual C++ Express and start developing?  Why would I want a MinGW-based implementation?
 
