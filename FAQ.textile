@@ -108,7 +108,7 @@ h4. <a name="pik">Q:</a> If I install both versions, is there some graceful way 
 
 *A:* Pik is excellent for this coordination--"check it out":http://github.com/vertiginous/pik/tree/master
 
-h4. <a name="small_install">Q:</a> Why are the installers are so small?
+h4. <a name="small_install">Q:</a> Why are the installers so small?
 
 *A:* Because the installers contain just the baseline Ruby environment, the RubyGems package system, key DLLs required to ensure a usable baseline Ruby installation, and important Ruby documentation.  This baseline Ruby installation enables you to quickly begin developing in Ruby and to quickly begin using existing Ruby applications while enabling you to customize your Ruby environment for your unique needs.
 
