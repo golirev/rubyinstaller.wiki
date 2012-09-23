@@ -12,6 +12,7 @@ For further help, refer to the "rubyinstaller email group":http://groups.google.
 * "All installed fine but can't compile gems under Vista":#gems_fails_vista
 * "ERROR: Failed to build gem native extension":#gems_fails_comspec_autorun
 * "Executing gem or Ruby generates random segfaults":#dep_segfault
+* "%1 is not a valid Win32 application":#fraps_violation
 * "Cannot install mysql or mysql2 gem with my system MySQL":#gems_mix_bits
 * "Gem commands fails if HOME maps to a network drive":#network_drive_home
 * "DLL conflicts with DevKit cause native gem install failures":#devkit_dll_conflict
@@ -222,6 +223,35 @@ If that is the case, DEP(Data Execution Prevention) might be interfering with Ru
 This is covered by "KB875352":http://support.microsoft.com/kb/875352 which provides you details on different modes of execution.
 
 At this time, Ruby executable needs to be added to DEP exclusion list for it to work properly. Please see your Operating System documentation (or the above Knowledge Base article).
+
+h3. <a name="fraps_violation"></a>%1 is not a valid Win32 application
+
+An attempt to @bundle install@ an application can throw an error like the following:
+
+<pre>C:/Dev/Ruby193/lib/ruby/site_ruby/1.9.1/rubygems/custom_require.rb:36:in `require': 193: %1 is not a valid Win32 application.   - C:/Dev/Ruby193/lib/ruby/1.9.1/i386-mingw32/digest/sha1.so (LoadError)
+        from C:/Dev/Ruby193/lib/ruby/site_ruby/1.9.1/rubygems/custom_require.rb:36:in `require'
+        from C:/Dev/Ruby193/lib/ruby/gems/1.9.1/gems/bundler-1.0.22/lib/bundler/definition.rb:1:in `<top (required)>'
+        from C:/Dev/Ruby193/lib/ruby/gems/1.9.1/gems/bundler-1.0.22/lib/bundler.rb:138:in `definition'
+        from C:/Dev/Ruby193/lib/ruby/gems/1.9.1/gems/bundler-1.0.22/lib/bundler/cli.rb:219:in `install'
+        from C:/Dev/Ruby193/lib/ruby/gems/1.9.1/gems/bundler-1.0.22/lib/bundler/vendor/thor/task.rb:22:in `run'
+        from C:/Dev/Ruby193/lib/ruby/gems/1.9.1/gems/bundler-1.0.22/lib/bundler/vendor/thor/invocation.rb:118:in `invoke_task'
+        from C:/Dev/Ruby193/lib/ruby/gems/1.9.1/gems/bundler-1.0.22/lib/bundler/vendor/thor.rb:263:in `dispatch'
+        from C:/Dev/Ruby193/lib/ruby/gems/1.9.1/gems/bundler-1.0.22/lib/bundler/vendor/thor/base.rb:386:in `start'
+        from C:/Dev/Ruby193/lib/ruby/gems/1.9.1/gems/bundler-1.0.22/bin/bundle:13:in `<top (required)>'
+        from C:/Dev/Ruby193/bin/bundle:19:in `load'
+        from C:/Dev/Ruby193/bin/bundle:19:in `<main>'</pre>
+
+Which seems to be synthetized as:
+
+<pre>require "bundler"
+require "digest/sha1"
+puts Digest::SHA1.hexdigest('Test')</pre>
+
+After investigation, having tools that alter loading DLLs (like FRAPS or Detours) can affect loading Ruby's extensions.
+
+It is recommended you disable/uninstall FRAPS.
+
+This has been reported as "Issue #102":https://github.com/oneclick/rubyinstaller/issues/102
 
 h3. <a name="wiki-gems_mix_bits"></a>Cannot install mysql or mysql2 gem with my system MySQL
 
