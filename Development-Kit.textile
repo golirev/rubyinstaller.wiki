@@ -47,7 +47,7 @@ h4. 4. Run Installation Scripts
 
 h4. 5. Test Installation
 
-* Confirm your Ruby environment is correctly using the DevKit by running @gem install rdiscount --platform=ruby@.  RDiscount should install correctly and you should see @Temporarily enhancing PATH to include DevKit...@ in the screen messages.  Next run @ruby -rubygems -e "require 'rdiscount'; puts RDiscount.new('**Hello RubyInstaller**').to_html"@ to confirm that the rdiscount gem is working.
+* Confirm your Ruby environment is correctly using the DevKit by running @gem install rdiscount --platform=ruby@.  RDiscount should install correctly and you should see @with native extensions@ in the screen messages.  Next run @ruby -rubygems -e "require 'rdiscount'; puts RDiscount.new('**Hello RubyInstaller**').to_html"@ to confirm that the rdiscount gem is working.
 
 h4. Troubleshooting
 
