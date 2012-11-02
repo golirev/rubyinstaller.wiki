@@ -1,4 +1,4 @@
-You've used the RubyInstaller to get Ruby up and running on your Windows-based system, you love it, and you really want to help keep the RubyInstaller project moving forward.
+You've used the RubyInstaller to get Ruby up and running on your Windows-based system (http://rubyforge.org/ site is down!!!), you love it, and you really want to help keep the RubyInstaller project moving forward.
 
 But you're not quite sure where to start, or maybe you think the only things to help with are writing boring (au contraire, mon ami) installer code.
 
