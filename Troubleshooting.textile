@@ -16,6 +16,7 @@ For further help, refer to the "rubyinstaller email group":http://groups.google.
 * "Cannot install mysql or mysql2 gem with my system MySQL":#gems_mix_bits
 * "Gem commands fails if HOME maps to a network drive":#network_drive_home
 * "DLL conflicts with DevKit cause native gem install failures":#devkit_dll_conflict
+* "./configure errors on Windows 7":#wiki-configure_errors
 
 h2. Troubleshooting Details
 
@@ -333,3 +334,26 @@ This failure is due to the native gem compile/install process using a version of
 This can be worked around by searching your computer for the file @libiconv-2.dll@ and renaming, deleting, or otherwise moving any found instances out of the way and re-running the native gem install process. At least one user "has reported":https://github.com/oneclick/rubyinstaller/issues/129 finding a duplicate @libiconv-2.dll@ DLL in the @C:\Windows\SysWOW64@ directory when attempting to install @rdiscount@ on Windows 7 64bit.
 
 It is recommended that if you don't know why or what put the @libiconv-2.dll@ file in the directory in which you found it, that you move it back after you compile whatever gems you need. This will possibly prevent other applications from breaking.
+
+h3. <a name="wiki-configure_errors"></a>./configure errors on Windows 7
+
+On Windows 7, running ./configure in the MinGW terminal gave several of the following errors:
+
+<pre>
+checking size of uint32_t... rm: cannot lstat `conftest.exe': Permission denied
+0
+</pre>
+
+Cause:
+
+This is caused by background locking/activity on the files being created. ./configure phase generates a lot of conftest.exe files and quickly removes it.
+
+
+Solutions:
+* This issue happens when "Application Experience Service" is disabled on a Windows 7 installation.
+See "http://www.blackviper.com/wiki/Application_Experience":http://www.blackviper.com/wiki/Application_Experience for further details.
+It is recommended you enable "Application Experience Service".
+
+* If you have a slow or aggressive antivirus software running, disable your antivirus software and use "rake ruby19" from a plain cmd.exe.
+
+* Place all temporary files on RAMdisk, thus avoiding locking issues of spinning disks.
