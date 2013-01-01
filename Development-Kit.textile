@@ -6,7 +6,7 @@ Simply download, double-click, choose an installation directory, run the Ruby in
 
 h3. Quick start
 
-Download it, run it to extract it somewhere (permanent) then cd to it, run "ruby dk.rb" and "ruby dk.rb install" to bind it to ruby installations in your path.
+Download it, run it to extract it somewhere (permanent) then cd to it, run "ruby dk.rb init" and "ruby dk.rb install" to bind it to ruby installations in your path.
 
 h3. Questions
 
