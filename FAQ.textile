@@ -258,9 +258,9 @@ There are already plenty of other gem authors using rake-compiler, so please giv
 
 "http://wiki.github.com/luislavena/rake-compiler/projects-using-rake-compiler":http://wiki.github.com/luislavena/rake-compiler/projects-using-rake-compiler
 
-h4. <a name="ms_mri">Q:</a> Now that Microsoft is providing its free Visual C++ Express editions and including build tools such as cl, link, nmake, etc as part of the Windows SDK (as of mid-2009), why can't I just download the MRI binary and Visual C++ Express and start developing?  Why would I want a MinGW-based implementation?
+h4. <a name="ms_mri">Q:</a> Now that Microsoft is providing its free Visual C++ Express editions and including build tools such as cl, link, nmake, etc. as part of the Windows SDK (as of mid-2009). Why can't I just download the MRI binary and Visual C++ Express and start developing?  Why would I want a MinGW-based implementation?
 
-*A:* _in process..._
+*A:* Unfortunately, a lot of popular Ruby projects out there still assume that the underlying operating system is going to be a GNU-ish one such as provided by MinGW, so this is still the way to go if you need stable, well-supported code. But if you are a trail-blazing sort and like getting your hands dirty, your help on the "mswin" side of things could make a big difference!
 
 h4. <a name="bug_submit">Q:</a> Cool, I'm going to test it!  What do I do if I find a bug?
 
