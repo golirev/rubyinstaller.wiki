@@ -1,6 +1,6 @@
 h2. General FAQs
 
-* "What are goals of this project?":#goals
+* "What are the goals of this project?":#goals
 * "What Windows versions are currently supported?":#win_ver
 * "Why can't I just download a binary Ruby distribution from the main ruby-lang site?":#mri_binary
 * "How should my Ruby app discover if it's running on Windows?":#win_platform
