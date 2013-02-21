@@ -244,7 +244,7 @@ end
 
 h4. <a name="diy_gem">Q:</a> I've tried to contact the gem author and he/she said doesn't have a Windows-based system on which to build a binary gem for me.
 
-*A:* That's understandable. We can't force everyone to get a Windows license, a virtual machine and take the time to develop and release Windows binaries of those gems.
+*A:* That's understandable. Not all developers have the means to afford a Windows license, and even among those who do, not all have (or are willing to take) the time to set up a virtual machine and develop Windows binaries for their gems.
 
 For that purpose, the RubyInstaller Team created the "rake-compiler" tool available from the following sites:
 
