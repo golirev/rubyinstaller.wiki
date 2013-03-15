@@ -1,0 +1,1 @@
+Hi, this is the installation of rubyonrails
