@@ -42,7 +42,7 @@ h4. 2. Download Files
 
 h4. 3. Extract Files
 
-* Left double-click the self-extracting executable (SFX) downloaded from Step 2 and choose a directory (without spaces) to install the DevKit artifacts into. For example, @C:\DevKit@. *NOTE:* the SFX is really a 7-Zip archive with a bit of embedded magic. If you already have "7-Zip":http://7-zip.org/ installed, you can simply right-click it and extract its contents as you would a normal 7z archive. In the instructions that follow, the directory that you selected is identified as @<DEVKIT_INSTALL_DIR>@.
+* Left double-click the self-extracting executable (SFX) downloaded from Step 2 and choose a directory (without spaces) to install the DevKit artifacts into. For example, @C:\DevKit@. *NOTE:* the SFX is really a 7-Zip archive with a bit of embedded magic. If you already have "7-Zip":http://7-zip.org/ installed, you can simply right-click it and extract its contents as you would a normal 7z archive. In the instructions that follow, the directory that you selected is identified as @<DEVKIT_INSTALL_DIR>@. **NOTE:** Do not rename this directory because once you install in Step 4 the path is hardcoded into the Ruby installation. If you do need to rename the directory re-run Step 4 with the --force option.
 
 h4. 4. Run Installation Scripts
 
