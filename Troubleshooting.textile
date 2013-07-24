@@ -180,9 +180,15 @@ Using a command prompt, invoke the following command:
 
 <pre>SET COMSPEC</pre>
 
-If in the output you see something different than @cmd.exe@ as value for that variable, then please adjust it to use @cmd.exe@
+The default output of that should look like:
+
+<pre>ComSpec=C:\Windows\system32\cmd.exe</pre>
+
+If in the output includes something different than @cmd.exe@ as executable, then please adjust it to use @cmd.exe@. Please note that the variable *must* contain a full path to the @cmd.exe@ executable and relative paths will fail.
 
 Some tools might change your command processor command, which interferes with Ruby invoking child processes.
+
+The non-processed variable (that you will find inside System Properties - Environment variables) is: @%SystemRoot%\system32\cmd.exe@
 
 Change that and try to install the gem again.
 
