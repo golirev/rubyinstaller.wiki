@@ -8,6 +8,8 @@ h3. Quick start
 
 Download it, run it to extract it somewhere (permanent) then cd to it, run "ruby dk.rb init" and "ruby dk.rb install" to bind it to ruby installations in your path.
 
+**These instructions should be placed on the download page as Windows users are expecting stuff to work right after downloading.**
+
 h3. Questions
 
 Questions from the end user: I downloaded DevKit as exe file, unpacked it. Should I place it to some permanent location and then run installation scripts or I can simply run installation script and then delete the unpacked DevKit folder (in a second case I assume that this script injects DevKit into Ruby installation in some way)? - the answer to this question should be placed in first lines of installation guide as it is very important.
