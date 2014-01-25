@@ -4,6 +4,7 @@ Here you'll find a list of the common issues some users have experienced and som
 
 For further help, refer to the "rubyinstaller email group":http://groups.google.com/group/rubyinstaller/topics
 
+* "Not recognized as an internal or external command, operable program or batch file":#ruby_path
 * "Missing ruby.h file":#ruby_h
 * "Can't install gems under Windows 7":#gems_win7
 * "After upgrading to Windows 8 Customer Preview, the DevKit doesn't work anymore.":#win8cp_up
@@ -19,6 +20,16 @@ For further help, refer to the "rubyinstaller email group":http://groups.google.
 * "./configure errors on Windows 7":#wiki-configure_errors
 
 h2. Troubleshooting Details
+
+h3. <a name="wiki-ruby_path"></a>Not recognized as an internal or external command, operable program or batch file
+
+By default, RubyInstaller will not alter the @PATH@ used by the system to find applications/executables. This is done to avoid messing with your installation.
+
+If you want this particular version of Ruby be available everywhere, you will need to select the correct option during installation:
+
+!https://f.cloud.github.com/assets/4182/2002549/185f0d12-85fe-11e3-983e-ec027d1d348b.png(RubyInstaller's options)!
+
+*Note*: Please remember this option will only affect _new_ Command Prompt windows and not existing ones. Close any window you have open first.
 
 h3. <a name="wiki-ruby_h"></a>When compiling gems, it complained about missing @ruby.h@ file
 
