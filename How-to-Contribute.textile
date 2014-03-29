@@ -53,7 +53,7 @@ h3. UI &amp; Graphics
 
 Admit it.  Looks matter.
 
-Gone are the days where you could slap up a lame looking web site and blame it on the fact that you were just a code jockey.  Now days many developer focused web sites have taken the time to create a really cool and distinctive look.
+Gone are the days where you could slap up a lame looking web site and blame it on the fact that you were just a code jockey.  Nowadays many developer-focused web sites have taken the time to create a really cool and distinctive look.
 
 They get it.
 
@@ -65,4 +65,4 @@ h3. Donations
 
 h3{color:#990000}. &lt;&#37;= %{font-family: monospace}your_ideas.each { |i| i.share }% &#37;&gt;
 
-If none of these ideas seems to grab your interest or you have other ideas for contributing, join our mailing list over at the "RubyInstaller Google Group":http://groups.google.com/group/rubyinstaller and drop us a line as to what you're thinking.  If you would like to first share your idea offlist, please sign in to the group, click on the *Members* link,  and send an email to any one of the group's *Manager's* or *Owner*.
+If none of these ideas seems to grab your interest or you have other ideas for contributing, join our mailing list over at the "RubyInstaller Google Group":http://groups.google.com/group/rubyinstaller and drop us a line as to what you're thinking.  If you would like to first share your idea off list, please sign in to the group, click on the *Members* link,  and send an email to any one of the group's *Managers* or *Owner*.
