@@ -87,6 +87,8 @@ As the DevKit is a fundamental part of the RubyInstaller build recipes, you can 
 # @cd rubyinstaller@
 # @rake devkit sfx=1@
 
+Then look in subdirectory, "pkg" for your newly built DevKit.
+
 h3. Next Steps
 
 Now that you've installed the DevKit, you should be able to use many of the native C RubyGems without problems.
