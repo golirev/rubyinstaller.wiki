@@ -208,8 +208,10 @@ _*Scenario B*_
 
 If the problem persist, invoke the following commands in the same command prompt:
 
-<pre>REG QUERY "HKCU\Software\Microsoft\Command Processor"
-REG QUERY "HKLM\Software\Microsoft\Command Processor" /s</pre>
+<pre>REG QUERY "HKCU\Software\Microsoft\Command Processor" /s
+REG QUERY "HKLM\Software\Microsoft\Command Processor" /s
+REG QUERY "HKCU\Software\Wow6432Node\Microsoft\Command Processor" /s
+REG QUERY "HKLM\Software\Wow6432Node\Microsoft\Command Processor" /s</pre>
 
 Execute each line individually. Once you run it, will see something like this:
 
