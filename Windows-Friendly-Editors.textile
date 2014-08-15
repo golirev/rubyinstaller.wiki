@@ -6,7 +6,7 @@ You should try it, at least.
 
 h3. SciTE
 
-Marcos Ricardo has published installation steps for Ruby 1.9.1 and configuration of SciTE, which you can take a look "here":http://www.public.marcric.com/installingruby.html
+Marcos Ricardo has published installation steps for Ruby 1.9.1 and configuration of SciTE, which you can take a look "here":http://web.archive.org/web/20131008055342/http://www.public.marcric.com/installingruby.html
 
 h3. Netbeans
 
