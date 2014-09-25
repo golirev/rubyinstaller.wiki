@@ -18,11 +18,11 @@ For further help, refer to the "rubyinstaller email group":http://groups.google.
 * "Gem commands fails if HOME maps to a network drive":#network_drive_home
 * "DLL conflicts with DevKit cause native gem install failures":#devkit_dll_conflict
 * "conftest.c:1:0: internal compiler error: Illegal instruction":#devkit_old_cpu
-* "./configure errors on Windows 7":#wiki-configure_errors
+* "./configure errors on Windows 7":#configure_errors
 
 h2. Troubleshooting Details
 
-h3. <a name="wiki-ruby_path"></a>Not recognized as an internal or external command, operable program or batch file
+h3. <a name="ruby_path"></a>Not recognized as an internal or external command, operable program or batch file
 
 By default, RubyInstaller will not alter the @PATH@ used by the system to find applications/executables. This is done to avoid messing with your installation.
 
@@ -32,7 +32,7 @@ If you want this particular version of Ruby be available everywhere, you will ne
 
 *Note*: Please remember this option will only affect _new_ Command Prompt windows and not existing ones. Close any window you have open first.
 
-h3. <a name="wiki-ruby_h"></a>When compiling gems, it complained about missing @ruby.h@ file
+h3. <a name="ruby_h"></a>When compiling gems, it complained about missing @ruby.h@ file
 
 We discovered that under some scenarios, users that previously had Cygwin installed in the system are affected during installation of gems that require compilation.
 
@@ -40,7 +40,7 @@ Please check that no leftover of your cygwin install remains in your home direct
 
 You can read more about this issue on "this thread":http://groups.google.com/group/rubyinstaller/browse_thread/thread/4a9d77a26b8c55aa
 
-h3. <a name="wiki-gems_win7"></a>Can't install gems due `Errno::EEXIST` errors under Windows 7
+h3. <a name="gems_win7"></a>Can't install gems due `Errno::EEXIST` errors under Windows 7
 
 There has been reports of users unable to install any gem unless UAC is disabled or the command prompt is executed as Administrator.
 
@@ -60,7 +60,7 @@ h3. <a name="win8cp_up"></a>After upgrading to Windows 8 Customer Preview, the D
 
 Just re-run the DevKit installation, using the @--force@ switch if necessary to restore DevKit functionality.
 
-h3. <a name="wiki-gems_fails"></a>For some strange reason, it fails to install gems.
+h3. <a name="gems_fails"></a>For some strange reason, it fails to install gems.
 
 There might be lot of reasons why it could fail. Either the gem require compilation, which means the installation of [[Development Kit]], the gem is not compatible with the platform (see [[Gem List]] for compatibility) or there is another unknown error.
 
@@ -123,7 +123,7 @@ Also check that @HOME@ variable is actually pointing to your home folder. Use @G
 
 See another example of this issue "here":http://rubyforge.org/tracker/?func=detail&atid=715&aid=27978&group_id=167
 
-h3. <a name="wiki-cygwin"></a>Mix and matching of RubyInstaller with cygwin will fail.
+h3. <a name="cygwin"></a>Mix and matching of RubyInstaller with cygwin will fail.
 
 To be able to install and compile certain RubyGems with RubyInstaller, you need to have the [[Development Kit]] installed. While the DevKit is based on MinGW and MSYS, it is not recommended use a different version than the one provided by RubyInstaller Team.
 
@@ -229,7 +229,7 @@ The columns of information are _Key_, _Type_ and _Value_. If you see a key named
 
 Once you're done, try opening a new command prompt and executing gem installation again.
 
-h3. <a name="wiki-dep_segfault"></a>Executing gem or Ruby generates random segfaults
+h3. <a name="dep_segfault"></a>Executing gem or Ruby generates random segfaults
 
 Under certain versions of Windows, specially on Server editions, you might encounter that Ruby generates random segfaults attempting to use extensions like @zlib@ or @openssl@, which are normal when using RubyGems.
 
@@ -274,7 +274,7 @@ It is recommended you disable/uninstall FRAPS.
 
 This has been reported as "Issue #102":https://github.com/oneclick/rubyinstaller/issues/102
 
-h3. <a name="wiki-gems_mix_bits"></a>Cannot install mysql or mysql2 gem with my system MySQL
+h3. <a name="gems_mix_bits"></a>Cannot install mysql or mysql2 gem with my system MySQL
 
 This issue normally happens under 64bits editions of Windows with 64bits installations of MySQL server (5.0, 5.1 or 5.5)
 
@@ -292,7 +292,7 @@ Once compiled and installed, copy @libmysql.dll@ from @lib@ into your Ruby's @bi
 
 You can find a complete walk-through of both MySQL Server installation and the gem installation on "this post":http://blog.mmediasys.com/2011/07/07/installing-mysql-on-windows-7-x64-and-using-ruby-with-it/
 
-h3. <a name="wiki-network_drive_home"></a>Gem commands fails if HOME maps to a network drive
+h3. <a name="network_drive_home"></a>Gem commands fails if HOME maps to a network drive
 
 Setup:
 * Windows 7
@@ -316,7 +316,7 @@ Cause:
 Workaround:
 * On the command line, execute "SET HOME=%USERPROFILE%", which will tell Ruby to use your user profile directory (C:\Users\xyz) as the home directory.
 
-h3. <a name="wiki-devkit_dll_conflict"></a>DLL conflicts with DevKit cause native gem install failures
+h3. <a name="devkit_dll_conflict"></a>DLL conflicts with DevKit cause native gem install failures
 
 Native gem installations may fail due to a system's existing DLLs conflicting with the DevKit's integrated DLLs. For example, after installing the DevKit you may try to natively compile the @rdiscount@ gem as described in the DevKit tutorial and see an error similar to the following:
 
@@ -371,7 +371,7 @@ If your computer is older than the minimum requirement, you will need to build y
 
 References: "headius/ruby-atomic#36":https://github.com/headius/ruby-atomic/issues/36 and "RubyInstaller thread":https://groups.google.com/d/msg/rubyinstaller/Qb1RIcOTnAA/yglHe_57GfkJ
 
-h3. <a name="wiki-configure_errors"></a>./configure errors on Windows 7
+h3. <a name="configure_errors"></a>./configure errors on Windows 7
 
 On Windows 7, running ./configure in the MinGW terminal gave several of the following errors:
 
