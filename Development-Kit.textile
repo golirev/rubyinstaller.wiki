@@ -40,7 +40,7 @@ h4. 1. Preparation
 * If you previously installed one of the legacy self-extracting DevKit's, follow the "SFX DevKit upgrade":http://github.com/oneclick/rubyinstaller/wiki/FAQ#upgrade_dk instructions.
 
 h4. 2. Download Files
-* The current DevKit is available at the "RubyInstaller download":http://rubyinstaller.org/downloads/ page with older versions available at the "archives":http://rubyinstaller.org/downloads/archives/ page. As backup, check our "GitHub downloads":http://github.com/oneclick/rubyinstaller/downloads/ page.
+* The current DevKit is available at the "RubyInstaller download":http://rubyinstaller.org/downloads/ page with older versions available at the "archives":http://rubyinstaller.org/downloads/archives/ page. As backup, check the "Bintray Downloads":https://bintray.com/oneclick/rubyinstaller/DevKit/view page.
 
 h4. 3. Extract Files
 
