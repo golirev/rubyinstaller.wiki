@@ -83,7 +83,7 @@ h3. Building the DevKit
 
 As the DevKit is a fundamental part of the RubyInstaller build recipes, you can always build your own DevKit by simply:
 
-# @git clone git://github.com/oneclick/rubyinstaller.git@
+# @git clone https://github.com/oneclick/rubyinstaller.git@
 # @cd rubyinstaller@
 # @rake devkit sfx=1@
 
