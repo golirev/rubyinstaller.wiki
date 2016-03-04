@@ -1,4 +1,4 @@
-RubyInstaller doesn't came with a editor bundled, but nothing stop you install it manually. The following are links to different pages that describe either installation steps to get them working or a list with recommended editors.
+RubyInstaller doesn't come with an editor bundled, but nothing is stopping you from installing it manually. The following are links to different pages that describe either installation steps to get them working, or a list with recommended editors.
 
 h3. vim
 
