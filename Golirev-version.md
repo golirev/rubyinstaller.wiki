@@ -17,14 +17,14 @@ RubyInstaller team.
 
     git clone https://github.com/golirev/rubyinstaller.git
     cd rubyinstaller
-    rake devkit 7z=1 DKVER=mingw64-64-5.4.0 MSYS_ADD=1
+    rake devkit 7z=1 DKVER=mingw64-64-6.2.0 MSYS_ADD=1
 
  The MSYS_ADD option is for adding packages for knap-build 
  environment to the devkit.
 
  You'll get below file.
 
-    pkg\DevKit-mingw64-64-5.4.0-20160730-1528.7z
+    pkg\DevKit-mingw64-64-6.2.0-20160912-1528.7z
 
  Unpack this where you want to. ->  DEVKIT_ROOT
 
@@ -63,7 +63,7 @@ RubyInstaller team.
 
  Without using msys2 terminal, you'll get following error.
 
-    aclocal-1.11: aclocal: file `/DevKit-mingw64-64-540/usr/share/aclocal/lt~obsolete.m4' does not exist
+    aclocal-1.11: aclocal: file `/DevKit-mingw64-64-620/usr/share/aclocal/lt~obsolete.m4' does not exist
     autoreconf: aclocal failed with exit status: 1
 
 ## Copy packages to the 'downloads' subfolder
@@ -82,12 +82,12 @@ RubyInstaller team.
  For example, if the options to the RubyInstaller build rake command are following,
 
      DOWNLOADS=C:/msys64/home/tsuyoshi/downloads
-     DKVER=mingw64-64-5.4.0
+     DKVER=mingw64-64-6.2.0
 
- then copy package files to 'C:/msys64/home/tsuyoshi/downloads/540-win32-seh'.
+ then copy package files to 'C:/msys64/home/tsuyoshi/downloads/620-win32-seh'.
 
  Else if you don't specify DOWNLOADS option, then copy them to
- 'rubyinstaller/downloads/540-win32-seh'.
+ 'rubyinstaller/downloads/620-win32-seh'.
 
  See 'knap_path' parameter in rubyinstaller/config/compilers/mingw64.rb.
 
@@ -96,5 +96,5 @@ RubyInstaller team.
 On Windows Command Prompt:
 
     rake clean
-    rake ruby24 DKVER=mingw64-64-5.4.0 TMP=c:\temp DOWNLOADS=C:/msys64/home/tsuyoshi/downloads MAKE_OPT=-j8
-    rake check24 DKVER=mingw64-64-5.4.0 TMP=c:\temp DOWNLOADS=C:/msys64/home/tsuyoshi/downloads
+    rake ruby24 DKVER=mingw64-64-6.2.0 TMP=c:\temp DOWNLOADS=C:/msys64/home/tsuyoshi/downloads MAKE_OPT=-j8
+    rake check24 DKVER=mingw64-64-6.2.0 TMP=c:\temp DOWNLOADS=C:/msys64/home/tsuyoshi/downloads
