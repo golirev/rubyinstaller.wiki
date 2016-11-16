@@ -96,5 +96,7 @@ RubyInstaller team.
 On Windows Command Prompt:
 
     rake clean
-    rake ruby24 DKVER=mingw64-64-6.2.0 TMP=c:\temp DOWNLOADS=C:/msys64/home/tsuyoshi/downloads MAKE_OPT=-j8
-    rake check24 DKVER=mingw64-64-6.2.0 TMP=c:\temp DOWNLOADS=C:/msys64/home/tsuyoshi/downloads
+    rake ruby24 DKVER=mingw64-64-6.2.0 TMP=c:\temp DOWNLOADS=C:/msys64/home/tsuyoshi/downloads MAKE_OPT=-j8 NOTK=1
+    rake check24 DKVER=mingw64-64-6.2.0 TMP=c:\temp DOWNLOADS=C:/msys64/home/tsuyoshi/downloads NOTK=1
+
+Currently, you need to add an option 'NOTK=1' to build Ruby 2.4.
